@@ -87,7 +87,7 @@ NOTE:
 
 🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper  
 
-# DAY 6: Jasper - Easy hike / Backpacking preparation
+# DAY 6: JASPER - Easy hike
 🎒 Organization+ Easy hike
 
 **Morning:**
@@ -392,7 +392,7 @@ Important:
 
 Accommodation: ⛺ Tunnel Mountain Village, Banff
 
-# DEN 15: BANFF - SECOND DAY  LOUISE
+# DEN 15: BANFF - LAKE LOUISE
 **🥾 Plain of Six Glaciers**
 **Morning**:
 
