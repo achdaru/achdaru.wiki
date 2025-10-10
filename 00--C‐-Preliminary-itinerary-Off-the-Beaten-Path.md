@@ -1,6 +1,11 @@
 NOTE: "Banff je turistická past, zejména v létě. Pojďme vytvořit alternativní itinerář zaměřený na klidnější, autentičtější místa s hotely místo kempů"
 English version + odkazy - TBD
 
+
+[MAP](https://mapy.com/s/buletatepo)
+<img width="422" height="473" alt="image" src="https://github.com/user-attachments/assets/709136df-d411-4c76-bf65-08ee6f792336" />
+
+
 # DEN 1-2: WINNIPEG
 Stejné jako předtím
 
