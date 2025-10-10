@@ -2,7 +2,7 @@
 📍 U rodiny
 Program:
 
-Vyzvednutí syna
+Vyzvednutí Ellen
 Organizace zavazadel
 Rodinný čas
 
@@ -10,23 +10,23 @@ Rodinný čas
 ✈️🚗 Let + 360 km (4h) + Elk Island NP
 Timeline:
 
-7:00am - Let Winnipeg → Edmonton (2.5h let)
+7:00am - Let Winnipeg → **Edmonton **(2.5h let)
 9:30am - Přistání Edmonton (místní čas)
 10:30am - Vyzvednutí auta Edmonton Airport
 11:00am - Nákup potravin: Save-On-Foods nebo Superstore
 
-Odpoledne:
+**Odpoledne:**
 12:30pm - Odjezd směr Jasper
 1:30pm - **[ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)** (45 min od Edmontonu)
-<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/08f42b14-1d16-43de-9afa-e92bbc95927c" />
 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/08f42b14-1d16-43de-9afa-e92bbc95927c" />
 
 Zastávka 1-2 hodiny
 Vidět bizony, jeleny v přírodě!
-Krátká procházka: Wood Bison Trail (3 km loop)
+Krátká procházka: **Wood Bison Trail** (3 km loop)
 
 Večer:
-4:00pm - Pokračování do Jasper
+4:00pm - Pokračování do **Jasper**
 6:00pm - Příjezd **Jasper**
 6:30pm - Check-in **Whistlers Campground** 
 7:00pm - Nákup Parks Canada Discovery Pass (145 CAD)
@@ -34,52 +34,49 @@ Večer:
 
 Accommodation: Whistlers Campground, Jasper (32 CAD) (nebo jiné ubytování) 
 
-
 # DEN 4: JASPER - AKLIMATIZACE
-🥾 Maligne Canyon + Pyramid Lake
-Dopoledne:
+🥾 MALIGNE CANYON + Pyramid Lake
 
-8:00am - Snídaně v kempu
-9:00am - MALIGNE CANYON
+**Dopoledne**:
+
+9:00am - MALIGNE CANYON [Maligne Canyon](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a2c2e6d8-9bec-4f90-b75f-72768eb423e7" />
 
 4 km loop přes 6 mostů
 Hloubka až 50m
 2-3 hodiny
-Začněte od Bridge 5 (méně turistů!) a jděte proti směru
 
-
-
-Odpoledne:
+**Odpoledne**:
 
 12:30pm - Oběd v Jasper town
 2:00pm - PYRAMID & PATRICIA LAKES (7 km od města)
+
+<img width="301" height="167" alt="image" src="https://github.com/user-attachments/assets/944eaed1-31bc-44be-8fcc-7988baa5374e" />
 
 Krátká procházka k jezeru
 Fotky s odrazy hor
 Možnost půjčit kánoi (optional, 35 CAD/h)
 
+**Večer**:
 
-
-Večer:
-
-5:00pm - Návrat do města
-6:00pm - Nákup: bear spray rental (pokud ještě nemáte) - 25 CAD
-7:00pm - Příprava na zítřejší velkou túru
-Zkontrolovat počasí
-Sbalit batoh na celý den
+* Příprava na zítřejší velkou túru
+* Zkontrolovat počasí
+* Sbalit batoh na celý den
 
 Accommodation: Whistlers Campground (32 CAD)
 Daily Cost: 35 CAD camp + 30 CAD food + 25 CAD bear spray = 90 CAD
 
-DEN 5: JASPER - MALIGNE LAKE
-🚗 96 km (tam a zpět) + 🥾 Hiking
-Ráno:
+# DEN 5: JASPER - MALIGNE LAKE
 
+🚗 96 km (tam a zpět) + 🥾 Hiking
+**Ráno:**
 7:00am - Časný start
-8:00am - Příjezd MALIGNE LAKE (48 km, 1h jízda)
+8:00am - Příjezd MALIGNE [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)(48 km, 1h jízda)
 
 Nejdelší ledovcové jezero v Rockies
 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/29cc5edd-474a-422b-b948-4f22bd3ea4dc" />
 
 
 Dopoledne - HIKING OPTIONS:
