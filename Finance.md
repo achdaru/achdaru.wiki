@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">ELKOVÝ ROZPOČET - FINÁLNÍ KALKULACE</h2>
+<!--StartFragment--><h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">CELKOVÝ ROZPOČET - FINÁLNÍ KALKULACE</h2>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>FIXNÍ NÁKLADY:</strong></h3>
 <pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
 Položka | Cena (CAD)
