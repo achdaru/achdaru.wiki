@@ -12,6 +12,29 @@ Bear spray rental | 25
 Backcountry permits (2 noci) | 20
 SUBTOTAL FIXNÍ | 1,390-2,090
 
+<html>
+<body>
+<!--StartFragment--><h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>VARIABILNÍ NÁKLADY (19 dní):</strong></h3>
+<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Položka | Cena (CAD)
+-- | --
+Accommodation - camping (15 nocí @ 30) | 450
+Accommodation - backcountry (1 noc) | 10
+Accommodation - hotel (1-2 noci @ 90) | 90-180
+Food (19 dní @ 30-35) | 570-665
+Gas (~1,665 km @ 12L/100km, 1.60/L) | 320
+Hot springs (3x @ 9) | 27
+Royal Tyrrell Museum | 21
+Boat shuttle (Crypt Lake) | 28
+Restaurant (2-3x po backpackingu) | 80-120
+SUBTOTAL VARIABILNÍ | 1,596-2,021
+
+</pre>
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>CELKEM: 2,986-4,111 CAD</strong></h3>
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>S 15% bufferem: 3,435-4,728 CAD</strong></h3><!--EndFragment-->
+</body>
+</html>
+
 </pre>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>CELKEM: 2,986-4,111 CAD</strong></h3>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>S 15% bufferem: 3,435-4,728 CAD</strong></h3>
