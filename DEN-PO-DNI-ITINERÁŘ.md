@@ -1,4 +1,4 @@
-DEN 1-2: WINNIPEG
+# DEN 1-2: WINNIPEG
 📍 U rodiny
 Program:
 
@@ -8,8 +8,7 @@ Přebalení do "horského" módu
 Nákup základních potravin (trvanlivé)
 Rodinný čas
 
-
-DEN 3: WINNIPEG → EDMONTON → JASPER
+# DEN 3: WINNIPEG → EDMONTON → JASPER
 ✈️🚗 Let + 360 km (4h) + Elk Island NP
 Timeline:
 
