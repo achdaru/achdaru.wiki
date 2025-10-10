@@ -1,6 +1,10 @@
 NOTE:
 **This is a maximalist option containing highlights (and there is a risk that there will be a lot of people + it will be expensive).**
 
+[MAP](https://mapy.com/s/rabetumalu)
+<img width="440" height="476" alt="image" src="https://github.com/user-attachments/assets/0ebad51c-655c-4ab3-bfeb-f417376bf0c2" />
+
+
 
 # DAY 1-2: WINNIPEG
 📍 By Family 
