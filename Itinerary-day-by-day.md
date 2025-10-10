@@ -1,340 +1,257 @@
-# DEN 1-2: WINNIPEG
-📍 U rodiny
-Program:
+# DAY 1-2: WINNIPEG
+📍 By Family 
+* Winnipeg sightseeing
+* Human rights muzeum
 
-Vyzvednutí Ellen
-Organizace zavazadel
-Rodinný čas
+🏠 Accommodation: Winnipeg 
 
-# DEN 3: WINNIPEG → EDMONTON → JASPER
-✈️🚗 Let + 360 km (4h) + Elk Island NP
-Timeline:
+# DAY 3: WINNIPEG → EDMONTON → JASPER
+✈️🚗 Flight  + 360 km (4h) + Elk Island NP
 
-7:00am - Let Winnipeg → **Edmonton **(2.5h let)
-9:30am - Přistání Edmonton (místní čas)
-10:30am - Vyzvednutí auta Edmonton Airport
-11:00am - Nákup potravin: Save-On-Foods nebo Superstore
+* 7:00am - flight Winnipeg → **Edmonton **(2.5h let)
+* 10:30am - picking up a car at the airport Edmonton Airport
 
-**Odpoledne:**
-12:30pm - Odjezd směr Jasper
-1:30pm - **[ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)** (45 min od Edmontonu)
-
+**Afternoon:**
+* 12:30pm - driving 
+* 1:30pm - **[ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)** (45 min from Edmonton)
+> * break 1-2 hours
+> * See bison and deer in the wild!
+> * Short walk: **Wood Bison Trail** (3 km loop)
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/08f42b14-1d16-43de-9afa-e92bbc95927c" />
 
-Zastávka 1-2 hodiny
-Vidět bizony, jeleny v přírodě!
-Krátká procházka: **Wood Bison Trail** (3 km loop)
+**Evening:**
+* 4:00pm - Travel to  **Jasper**
+* 6:00pm - Arrival to **Jasper**
 
-Večer:
-4:00pm - Pokračování do **Jasper**
-6:00pm - Příjezd **Jasper**
-6:30pm - Check-in **Whistlers Campground** 
-7:00pm - Nákup Parks Canada Discovery Pass (145 CAD)
-8:00pm - Setup kempu, večeře
+🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper  
 
-Accommodation: Whistlers Campground, Jasper (32 CAD) (nebo jiné ubytování) 
-
-# DEN 4: JASPER - AKLIMATIZACE
+# DEN 4: JASPER - acclimatization
 🥾 MALIGNE CANYON + Pyramid Lake
 
-**Dopoledne**:
+**Morning**:
 
-9:00am - MALIGNE CANYON [Maligne Canyon](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)
-
+9:00am - **MALIGNE CANYON** [Maligne Canyon](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)
+> * 4 km loop over 6 bridges
+> * Deep 50m
+> * 2-3 hours 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a2c2e6d8-9bec-4f90-b75f-72768eb423e7" />
 
-4 km loop přes 6 mostů
-Hloubka až 50m
-2-3 hodiny
 
-**Odpoledne**:
+**Afternoon**:
+* 2:00pm - **PYRAMID & PATRICIA LAKES **(7 km from town)
 
-12:30pm - Oběd v Jasper town
-2:00pm - PYRAMID & PATRICIA LAKES (7 km od města)
-
+> * Short walk to the lake
+> * Photos with mountain reflections
+> * Canoe rental available (optional, CAD 35/hour)
 <img width="301" height="167" alt="image" src="https://github.com/user-attachments/assets/944eaed1-31bc-44be-8fcc-7988baa5374e" />
 
-Krátká procházka k jezeru
-Fotky s odrazy hor
-Možnost půjčit kánoi (optional, 35 CAD/h)
-
-**Večer**:
-
-* Příprava na zítřejší velkou túru
-* Zkontrolovat počasí
-* Sbalit batoh na celý den
-
-Accommodation: Whistlers Campground (32 CAD)
-Daily Cost: 35 CAD camp + 30 CAD food + 25 CAD bear spray = 90 CAD
+🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper  
 
 # DEN 5: JASPER - MALIGNE LAKE
 
-🚗 96 km (tam a zpět) + 🥾 Hiking
-**Ráno:**
-7:00am - Časný start
-8:00am - Příjezd MALIGNE [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)(48 km, 1h jízda)
+🚗 96 km  + 🥾 Hiking
+**Morning:**
+* 7:00am - early wake up
+* 8:00am - Arriva MALIGNE [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)(48 km, 1h driving)
 
-Nejdelší ledovcové jezero v Rockies
-
+* > The longest glacial lake in the Rockies
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/29cc5edd-474a-422b-b948-4f22bd3ea4dc" />
 
 
-Dopoledne - HIKING OPTIONS:
-OPTION A: BALD HILLS TRAIL ⭐⭐⭐⭐⭐ (DOPORUČUJI!)
+## HIKING OPTIONS (check onsite) 
+### OPTION A: BALD HILLS TRAIL [The Bald Hills hike](https://www.hikejasper.com/Hiking-Bald-Hills-in-Jasper.html) ⭐⭐⭐⭐⭐ 
 
-Délka: 10.4 km return
-Převýšení: 495m
-Čas: 4-5 hodin
-Obtížnost: Střední-těžká
-Highlights: 360° výhled na Maligne Lake, alpínské louky, možnost vidět karibou!
+> * Length: 10.4 km return
+> * Elevation: 495m
+> * Time : 4-5 hours 
+> * Difficulty: Moderate-difficult
+> * Highlights: 360° view of Maligne Lake, alpine meadows, chance to see caribou!
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/70711d0a-f0a9-41a6-9012-2d1f26e6b9ec" />
 
-OPTION B: OPAL HILLS LOOP
+### OPTION B: OPAL HILLS LOOP [The hike among Opal Hills](https://www.hikejasper.com/Hiking-Opal-Hills-in-Jasper.html)
 
-Délka: 8.2 km loop
-Převýšení: 460m
-Čas: 3-4 hodiny
-Highlights: Alpínské louky, wildflowers (červenec-srpen)
+> * Length: 8.2 km loop
+> * Elevation: 460m
+> * Time: 3-4 hours
+> * Highlights: Alpine meadows, wildflowers (July-August)
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/98046c1d-82d2-4db9-83ba-fdde7f8cc823" />
 
-Odpoledne:
+**Afternoon:**
+> * 1:30pm - picnic by the lake
+> * SPIRIT ISLAND boat cruise (OPTIONAL - 80 CAD)
 
-1:00pm - Návrat k autu
-1:30pm - Oběd u jezera
-2:30pm - SPIRIT ISLAND boat cruise (OPTIONAL - 80 CAD)
+**Evening:**
+7:00pm -  _preparing for backpacking_
 
-Nejfotografovanější místo v Kanadě
-Pokud ne cruise: odpočinek u jezera
+🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper  
 
 
+# DAY 6: Jasper - Easy hike / Backpacking preparation
+🎒 Organization+ Easy hike
 
-Večer:
+**Morning:**
+> * 8:00am - Rest day before backpacking
+> * 10:00am - Orgnization backpacking gear
 
-5:00pm - Návrat do Jasper
-7:00pm - Večeře, příprava na backpacking
+**Afternoon:**
 
-Accommodation: Whistlers Campground (32 CAD)
-Daily Cost: 35 CAD camp + 35 CAD food = 70 CAD (+ optional 80 CAD cruise)
+1:00pm - Easy hike: **VALLEY OF THE FIVE LAKES* [The Valley of the Five Lakes hike](https://www.hikejasper.com/Hiking-Valley-of-the-Five-Lakes-in-Jasper.html)*
 
-DEN 6: PŘÍPRAVA NA BACKPACKING
-🎒 Organizace + Easy hike
-Dopoledne:
+> * 4.5 km loop
+> * Five colorful lakes
+> * 1.5-2 hours
+> * Easy, relaxing
+<img width="202" height="200" alt="image" src="https://github.com/user-attachments/assets/4fd917d4-0fbe-4284-935a-84a50ce4ec79" />
 
-8:00am - Spát do 8! Rest day před backpackingem
-9:00am - Snídaně
-10:00am - Organizace backpacking gear:
+**Evening:**
+> * 5:00pm - Shopping and packing 
+> * 8:00pm - Go to bed early!
 
-Přebalit do malých batohů
-Zkontrolovat všechno vybavení
-Připravit jídlo na 2 dny (lehké!)
-Checklist: stan, spacáky, karimatky, vařič, jídlo, voda, oblečení, lékárnička
+🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper 
 
 
+# DEN 7-8: BACKPACKING TRIP 🎒⛺
 
-Odpoledne:
+## TONQUIN VALLEY [Tonquin Valley Trail](https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/tonquin)
+**Day 1:**
+> * Trailhead: Astoria River parking
+> * 19 km to Amethyst Lakes
+> * 450 m elevation gain
+> * Highlights: The Ramparts (dramatic peaks), turquoise lakes
+> * Camp by the lake
+Accommodation:  ⛺ Backcountry campsite (10 CAD/person)
+Day 2:
+> * Exploring the surroundings in the morning
+> * Returning the same way
+> * 19 km back
 
-1:00pm - Easy hike: VALLEY OF THE FIVE LAKES
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a851692a-fde5-4892-a4d2-5e83bf3efe5c" />
 
-4.5 km loop
-Pět různobarevných jezer
-1.5-2 hodiny
-Lehký, odpočinkový
+🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper 
 
+# DAY 9: JASPER - RECOVERY
+💆 Relax day
 
+**Morning:** 
+* > relax :-) 
 
-Večer:
+**Afternoon:**
+**OPTION A: MIETTE HOT SPRINGS** [Miette Hot Springs](https://parks.canada.ca/pn-np/ab/jasper/sources-miette-springs) ⭐⭐⭐⭐
 
-4:00pm - Návrat
-5:00pm - Poslední nákup (drobnosti)
-6:00pm - Večeře - pořádná (poslední teplá na 2 dny!)
-7:00pm - Finální příprava gear
-8:00pm - Spát brzy!
+> * 60 km (1 hour drive) from Jasper
+> * The hottest springs in the Rockies (54°C cooled to 40°C)
+> * Admission: CAD 8.50
+> * 2-3 hours of relaxation
+> * Beautiful valley
 
-Accommodation: Whistlers Campground (32 CAD)
-Daily Cost: 35 CAD camp + 25 CAD food = 60 CAD
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ae181676-3b34-44f2-bd83-66cfe77f045c" />
 
-DEN 7-8: BACKPACKING TRIP 🎒⛺
-SKYLINE TRAIL (doporučeno) nebo TONQUIN VALLEY
-OPTION A: SKYLINE TRAIL ⭐⭐⭐⭐⭐
-DEN 7:
-6:00am - Budíček
-7:00am - Odjezd na Maligne Lake (trailhead)
-8:00am - START hike
-Skyline Trail Details:
+**OPTION B: Easy walks v Jasper:**
 
-Celková délka: 44 km (2-day loop)
-Den 1 cíl: Snowbowl Campground (20 km, 1135m gain)
-Obtížnost: Strenuous
+> * Old Fort Point (3.5 km loop, views of Jasper)
+> * Saturday Night Lake Loop (2.5 km)
+> * Annette Lake (swim if warm!)
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/47bf503e-07bf-4e1e-b501-4dcce7b29c0f" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/b243ee79-9df5-4dd5-bcd7-9a9a6efb5273" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/100f8c00-f75b-4ba1-a7c3-e3ebf3847af2" />
 
-Trasa Den 1:
 
-Start: Maligne Lake parking
-Prvních 10 km: Stoupání lesem (boring but necessary)
-Po 10 km: ALPINE ZONE! 🏔️
-Louky, karibou habitat, grizzly territory
-Views: 360° Rockies panorama
-4:00pm - Příjezd Snowbowl Camp
-Setup kempu
-Uvařit večeři
-Uložit jídlo (bear hang nebo bear locker)
-8:00pm - Do spacáků
+**Evening:**
+> * 7:00 p.m. - Pack up for tomorrow's departure
+> * Preparing for ICEFIELDS PARKWAY! 🏔️
 
-Wildlife možnosti: Karibu, grizzly, mountain goats - STAY ALERT!
-DEN 8:
-6:00am - Budíček, snídaně
-7:00am - Sbalit kemp, pokračovat
-Trasa Den 2:
+🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper 
 
-Snowbowl → Shovel Pass → The Notch
-The Notch - nejvyšší bod, nejlepší views!
-Sestup přes Centre Lakes
-2:00pm - Dokončení u Maligne Lake
-3:00pm - Jízda zpět do Jasper
-4:00pm - Check-in zpět Whistlers
-5:00pm - SPRCHA! 🚿
-6:00pm - Restaurace - zasloužená odměna! (40-60 CAD)
 
+# DEN 10: ICEFIELDS PARKWAY → YOHO
 
-OPTION B: TONQUIN VALLEY (lehčí alternativa)
-Den 1:
+🚗 290 km (5-6 hours WITH STOPS) - THE MOST BEAUTIFUL ROAD IN THE WORLD!
 
-Trailhead: Astoria River parking
-19 km do Amethyst Lakes
-450m gain (mnohem míň než Skyline!)
-Highlights: The Ramparts (dramatické štíty), tyrkysová jezera
-Camp u jezera
+> * 7:00am - Check-out 🏠
+**## Stops along the way (north → south)**:
+* 8:00 a.m. - [ATHABASCA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/athabasca) (5 min from Jasper)
+> * Powerful waterfalls
+> * 30 min walk
+> * Multiple viewpoints
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/5f450a90-ce92-47e3-af0f-b52529a708e9" />
 
-Den 2:
+*** 9:00am - [SUNWAPTA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)**
 
-Explorace okolí ráno
-Návrat stejnou cestou
-19 km zpět
+> * 20 min stop
+> * Short trail to the lower waterfalls
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/1a0e6ea6-4cfe-4f92-891f-d53befd4afb6" />
 
 
-Accommodation:
+**10:00am - COLUMBIA ICEFIELD AREA [COLUMBIA ICEFIELD AREA](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)**
+> * Athabasca Glacier viewpoint - FREE! (photos from the parking lot)
+> * ❌ SKIP Glacier Skywalk (35 CAD - not worth it)
+> * ❌ SKIP Ice Explorer (115 CAD - overpriced)
 
-Den 7: Backcountry campsite (10 CAD/person)
-Den 8: Whistlers Campground (32 CAD)
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/14601551-7b21-4ab9-93c6-e27fb12418be" />
 
-Daily Cost (oba dny):
-10+35 CAD camp + 30 CAD food + 50 CAD restaurant = 125 CAD
+**11:00am - BIG BEND**
 
-DEN 9: JASPER - RECOVERY
-💆 Odpočinkový den
-Dopoledne:
+> * Dramatic valley turnaround
+> * 5 min photo stop
 
-8:00am - Spát do osmi!
-9:00am - Lenošit u kempu
-10:00am - Prát prádlo v Jasper
-11:00am - Káva v městě
+**11:30am - WEEPING WALL (drive-by, seasonal)**
 
-Odpoledne:
-OPTION A: MIETTE HOT SPRINGS ⭐⭐⭐⭐
+> * Hundreds of waterfalls from the rock
+> * Stop only if water is flowing
 
-60 km (1h jízda) od Jasper
-Nejteplejší prameny v Rockies (54°C ochlazené na 40°C)
-Vstup: 8.50 CAD
-2-3 hodiny relaxace
-Krásné údolí
+**12:00pm - Lunch : SASKATCHEWAN RIVER CROSSING**
 
-OPTION B: Easy walks v Jasper:
+> * The only restaurant/shop on the route
+> * Or a picnic by the river
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/3e12db88-1b45-415f-82a5-676e43e20888" />
 
-Old Fort Point (3.5 km loop, views of Jasper)
-Saturday Night Lake Loop (2.5 km)
-Annette Lake (swim if warm!)
+**1:00pm -  [MISTAYA CANYON](https://www.banfflakelouise.com/experiences/mistaya-canyon)**
 
-Večer:
+> * 15 min walk do kaňonu
+> * Úžasně vybroušené skalní formace
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/4a1ba78e-5925-4b64-b12d-a8d439a2c8a2" />
 
-5:00pm - Návrat do kempu
-6:00pm - Poslední večer v Jasper - udělat si pěknou večeři
-7:00pm - Sbalit na odjezd zítra
-Příprava na ICEFIELDS PARKWAY! 🏔️
 
-Accommodation: Whistlers Campground (32 CAD)
-Daily Cost: 35 CAD camp + 30 CAD food + 9 CAD hot springs = 74 CAD
+**1:45pm - [PEYTO LAKE VIEWPOINT](https://www.banfflakelouise.com/experiences/peyto-lake) ⭐⭐⭐⭐⭐ MUST-SEE!**
 
-DEN 10: ICEFIELDS PARKWAY → YOHO
-🚗 290 km (5-6 hodin SE ZASTÁVKAMI) - NEJKRÁSNĚJŠÍ SILNICE NA SVĚTĚ!
-7:00am - Check-out z Whistlers, časný start
-Zastávky po cestě (sever → jih):
-8:00am - ATHABASCA FALLS (5 min od Jasper)
+> * 15 min climb to the viewpoint
+> * The most photogenic lake in the Rockies
+> * Shaped like a wolf's head
+> * Incredible turquoise color
+> * 30 min here!
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/7c251a69-8f8d-476a-b2dd-0d9410e0b202" />
 
-Silné vodopády
-30 min procházka
-Multiple viewpoints
 
-9:00am - SUNWAPTA FALLS
+**2:30pm -  [BOW LAKE](https://www.banfflakelouise.com/experiences/bow-lake)**
 
-20 min zastávka
-Krátká stezka k dolním vodopádům
+> * Walk along the lake shore
+> * 20 minutes of relaxation
 
-10:00am - COLUMBIA ICEFIELD AREA
+<img width="200" height="152" alt="image" src="https://github.com/user-attachments/assets/752beaaf-71a9-4e05-8f50-b60494a4adc0" />
 
-Athabasca Glacier viewpoint - ZDARMA! (fotky z parkoviště)
-❌ SKIP Glacier Skywalk (35 CAD - není to worth it)
-❌ SKIP Ice Explorer (115 CAD - overpriced)
+**3:15pm - [CROWFOOT GLACIER viewpoint](https://www.travelalberta.com/listings/crowfoot-glacier-1474)**
+> * 5 min stop
 
-11:00am - BIG BEND
+**5:00pm - Příjezd Field, BC (Yoho NP)**
 
-Dramatický obrat údolí
-5 min foto stop
+> * Check-in at Field (eg.  Kicking Horse Campground (CAD 27) )
+> * Set up camp
+> * Dinner
+> * Relax after a long day
 
-11:30am - WEEPING WALL (drive-by, seasonal)
+Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
 
-Stovky vodopádů ze skály
-Zastavte jen pokud teče voda
 
-12:00pm - OBĚD: SASKATCHEWAN RIVER CROSSING
-
-Jediná restaurace/obchod na trase
-Nebo piknik u řeky
-
-1:00pm - MISTAYA CANYON
-
-15 min walk do kaňonu
-Úžasně vybroušené skalní formace
-
-1:45pm - PEYTO LAKE VIEWPOINT ⭐⭐⭐⭐⭐ MUST-SEE!
-
-15 min stoupání na viewpoint
-Nejfotogeničtější jezero v Rockies
-Tvar vlčí hlavy
-Neuvěřitelná tyrkysová barva
-30 min zde!
-
-2:30pm - BOW LAKE
-
-Procházka po břehu
-20 min relaxace
-
-3:15pm - CROWFOOT GLACIER viewpoint
-
-5 min stop
-
-4:00pm - Příjezd LAKE LOUISE oblast
-ROZHODNUTÍ:
-
-A) Pokračovat přímo do Yoho (Field, BC) - 30 min
-B) Přespat u Lake Louise, Yoho až zítra
-
-Doporučuji A) - pokračovat do Yoho:
-5:00pm - Příjezd Field, BC (Yoho NP)
-
-Check-in Kicking Horse Campground (27 CAD)
-Setup kempu
-Večeře
-Odpočinek po dlouhém dni
-
-Accommodation: Kicking Horse Campground, Yoho (27 CAD)
-Daily Cost: 30 CAD camp + 35 CAD food + 30 CAD gas = 95 CAD
-
-DEN 11: YOHO NP - TAKAKKAW FALLS + ICELINE
+**# DEN 11: YOHO NP - TAKAKKAW FALLS + ICELINE**
 🥾 EPIC HIKE!
-7:00am - Snídaně
-8:00am - Jízda k Takakkaw Falls (27 km od Field)
-8:30am - TAKAKKAW FALLS
+8:00 a.m. - Drive to Takakkaw Falls (27 km from Field)
+8:30 a.m. - **[TAKAKKAW FALLS](https://www.banfflakelouise.com/experiences/takkakaw-falls)**
 
-384m vysoký vodopád (2. nejvyšší v Kanadě!)
-5 min walk z parkoviště
-Fotky, cítit spray!
+> * 384m high waterfall (2nd highest in Canada!)
+> * 5 min walk from the parking lot
+> * Photos, feel the spray!
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/76dab0ef-3196-459e-aba0-6f553d638732" />
+
 
 9:00am - START: ICELINE TRAIL ⭐⭐⭐⭐⭐
 Trail details:
@@ -367,7 +284,7 @@ Můžete udělat full loop nebo out-and-back
 Accommodation: Kicking Horse Campground (27 CAD)
 Daily Cost: 30 CAD camp + 30 CAD food = 60 CAD
 
-DEN 12: YOHO NP - EMERALD LAKE
+# DEN 12: YOHO NP - EMERALD LAKE
 🛶 Relaxační den
 Dopoledne:
 
@@ -408,7 +325,7 @@ Poslední večer v Yoho
 Accommodation: Kicking Horse Campground (27 CAD)
 Daily Cost: 30 CAD camp + 30 CAD food = 60 CAD (+optional 85 CAD canoe)
 
-DEN 13: YOHO → BANFF
+# DEN 13: YOHO → BANFF
 🚗 85 km (1.5h) + Lake Louise afternoon
 Ráno:
 
@@ -455,7 +372,7 @@ Nákup potravin
 Accommodation: Tunnel Mountain Village, Banff (32-39 CAD)
 Daily Cost: 35 CAD camp + 35 CAD food = 70 CAD
 
-DEN 14: BANFF - MORAINE LAKE
+# DEN 14: BANFF - MORAINE LAKE
 🥾 LARCH VALLEY - nejkrásnější hike v Banff!
 5:30am - ⏰ VELMI ČASNÝ BUDÍČEK! (critical!)
 6:00am - Odjezd k Moraine Lake
@@ -507,7 +424,7 @@ Může být hodně lidí - ideální po 4pm
 Accommodation: Tunnel Mountain Village (32-39 CAD)
 Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD
 
-DEN 15: BANFF - DRUHÝ DEN U LOUISE
+# DEN 15: BANFF - DRUHÝ DEN U LOUISE
 🥾 Plain of Six Glaciers
 Ráno:
 
@@ -554,7 +471,7 @@ Nebo jízda zpět a odpočinek v Banff
 Accommodation: Tunnel Mountain Village (32-39 CAD)
 Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD
 
-DEN 16: BANFF - TUNNEL MOUNTAIN + INK POTS
+# DEN 16: BANFF - TUNNEL MOUNTAIN + INK POTS
 🥾 Dva shorter hikes
 Ráno:
 
@@ -594,7 +511,7 @@ Nebo klidná večeře v kempu
 Accommodation: Tunnel Mountain Village (32-39 CAD)
 Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD
 
-DEN 17: BANFF - FLEXIBLE / BACKUP DAY
+# DEN 17: BANFF - FLEXIBLE / BACKUP DAY
 🎯 Reserve day for weather/rest
 Tento den je buffer pro:
 
@@ -640,7 +557,7 @@ Příprava na odjezd zítra do Radium/Waterton
 Accommodation: Tunnel Mountain Village (32-39 CAD)
 Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD (+ optional activities)
 
-DEN 18: BANFF → KOOTENAY → WATERTON
+# DEN 18: BANFF → KOOTENAY → WATERTON
 🚗 130 km Banff→Radium (2h) + 280 km Radium→Waterton (3.5h)
 Ráno:
 
@@ -707,7 +624,7 @@ Lakeshore walk
 Accommodation: Waterton Townsite Campground (27 CAD)
 Daily Cost: 30 CAD camp + 35 CAD food + 40 CAD gas = 105 CAD
 
-DEN 19: WATERTON LAKES NP
+# DEN 19: WATERTON LAKES NP
 🥾 Full day v nejmenším, ale krásném NP!
 Ráno - VELKÝ HIKE (vyberte jeden):
 OPTION A: CRYPT LAKE ⭐⭐⭐⭐⭐ NEJLEPŠÍ HIKE V KANADĚ!
@@ -778,7 +695,7 @@ Sbalit na odjezd zítra
 Accommodation: Waterton Townsite Campground (27 CAD)
 Daily Cost: 30 CAD camp + 40 CAD food + 28 CAD boat = 98 CAD
 
-DEN 20: WATERTON → DRUMHELLER
+# DEN 20: WATERTON → DRUMHELLER
 🚗 380 km (4.5 hodin)
 Ráno:
 
@@ -816,69 +733,41 @@ OR Budget motel (80 CAD) - poslední 2 noci v pohodlí?
 
 
 
-2:00pm - DINOSAUR TRAIL scenic drive (48 km loop)
+**2:00pm - DINOSAUR TRAIL scenic drive (48 km loop)**
 
-Horsethief Canyon Viewpoint ⭐⭐⭐⭐⭐
+**Horsethief Canyon Viewpoint [Horsethief Canyon Viewpoint ](https://www.travelalberta.com/listings/horsethief-canyon-1477) ⭐⭐⭐⭐⭐**
+> * 15 minutes walk
+> * SPECTACULAR views of the wilderness!
+> * Layered colors
+* > Orkney Viewpoint - panorama
+> * Hoodoos Trail - 20 min walk k bizarre rock formations
+> * Bleriot Ferry - free cable ferry across Red Deer River
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/ac35595b-1e70-4b45-95fe-a60dab813e81" />
 
-15 min walk
-SPEKTAKULÁRNÍ badlands views!
-Layered colours
+Accommodation:  🏠 Budget hotel Drumheller
 
-
-Orkney Viewpoint - panorama
-Hoodoos Trail - 20 min walk k bizarre rock formations
-Bleriot Ferry - free cable ferry across Red Deer River
-
-6:00pm - Návrat
-7:00pm - Večeře v Drumheller
-8:00pm - Relaxace
-Accommodation: Drumheller Riverside Camp (30 CAD) nebo motel (80 CAD)
-Daily Cost: 30-80 CAD accommodation + 35 CAD food + 40 CAD gas = 105-155 CAD
-
-DEN 21: DRUMHELLER → CALGARY
+# DEN 21: DRUMHELLER → CALGARY
 🦕 Royal Tyrrell Museum + departure
-Ráno:
+**Morning:**
+**9:00am - [ROYAL TYRRELL MUSEUM ](https://www.tyrrellmuseum.com/)⭐⭐⭐⭐⭐**
 
-8:00am - Snídaně
-9:00am - ROYAL TYRRELL MUSEUM ⭐⭐⭐⭐⭐
+* One of the best dinosaur museums in the world!
+* Admission: CAD 21/adult
+* Plan on spending 3-4 hours!
+* Main attractions:
+> * Dinosaur Hall (more than 40 assembled skeletons!)
+> * Alberta Cretaceous Garden
+> * T-Rex specimens
+> * Burgess Shale fossils
+> * Interactive exhibits
 
-One of world's best dinosaur museums!
-Entry: 21 CAD/adult
-Plánujte 3-4 hodiny!
-Highlights:
+<img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/9d8a2bcd-11a4-4b54-a9f0-d86a9bfda20f" />
 
-Dinosaur Hall (40+ mounted skeletons!)
-Cretaceous Alberta Garden
-T-Rex specimens
-Burgess Shale fossils
-Interactive displays
+**Afternoon**
+**2:30 p.m. - Departure for Calgary**
+🚗  140 km, 1.5 hours
 
-
-
-
-
-1:00pm - Lunch v muzeu nebo Drumheller
-Odpoledne:
-
-2:00pm - Check-out, balení
-2:30pm - Odjezd do Calgary
-Route: Hwy 9 → Hwy 1 West
-140 km, 1.5 hodiny
-
-4:00pm - CALGARY AIRPORT
-
-Vrácení auta
-
-Full tank gas!
-Check for damage
-
-
-Check-in pro mezinárodní let
-
-Depending on flight time:
-
-Večerní let: přímo check-in
-Ranní let (Day 22): hotel u letiště (80-120 CAD)
-
-Daily Cost: 30-80 CAD camp + 35 CAD food + 21 CAD museum + 20 CAD gas = 106-156 CAD
-+ optional 100 CAD hotel pokud let až ráno
+**4:00pm - CALGARY AIRPORT**
+> * Returning the car
+> * Depending on flight time:
+*  Evening flight: direct check-in  OR  Morning flight (Day 22)
