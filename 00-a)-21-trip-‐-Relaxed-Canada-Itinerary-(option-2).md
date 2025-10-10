@@ -2,7 +2,8 @@ NOTE:
 **This is a maximalist option containing highlights (and there is a risk that there will be a lot of people + it will be expensive).**
 
 
-<iframe style="border:none" src="https://mapy.com/s/jolototegu" width="400" height="280" frameborder="0"></iframe>
+Mapy: https://mapy.com/s/cevadoselu
+<img width="434" height="473" alt="image" src="https://github.com/user-attachments/assets/cfb42f18-f448-4ffc-b3a1-498d518072b9" />
 
 
 # DAY 1-2: WINNIPEG
