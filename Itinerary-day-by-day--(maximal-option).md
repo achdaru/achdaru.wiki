@@ -392,7 +392,7 @@ Important:
 
 Accommodation: ⛺ Tunnel Mountain Village, Banff
 
-# DEN 15: BANFF - DRUHÝ DEN U LOUISE
+# DEN 15: BANFF - SECOND DAY  LOUISE
 **🥾 Plain of Six Glaciers**
 **Morning**:
 
