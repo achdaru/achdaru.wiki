@@ -2,6 +2,9 @@ NOTE:
 **This is a maximalist option containing highlights (and there is a risk that there will be a lot of people + it will be expensive).**
 
 
+<iframe style="border:none" src="https://mapy.com/s/jolototegu" width="400" height="280" frameborder="0"></iframe>
+
+
 # DAY 1-2: WINNIPEG
 📍 By Family 
 * Winnipeg sightseeing
