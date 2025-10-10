@@ -502,179 +502,145 @@ Accommodation: ⛺Tunnel Mountain Village, Banff
 
 # DEN 18: BANFF → KOOTENAY → WATERTON
 🚗 130 km Banff→Radium (2h) + 280 km Radium→Waterton (3.5h)
-Ráno:
+**Morning**:
 
 7:00am - Check-out Banff
-7:30am - Odjezd směr Radium Hot Springs
-8:00am - Vstup do KOOTENAY NATIONAL PARK (Hwy 93 South)
+7:30am - Departure towards Radium Hot Springs 
+8:00am - Entry into KOOTENAY NATIONAL PARK (Hwy 93 South)
 
-Zastávky v Kootenay:
-9:00am - MARBLE CANYON ⭐⭐⭐⭐
+**Kootenay:**
+**9:00am - [MARBLE CANYON](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)⭐⭐⭐⭐**
 
-1 km loop (30 min)
-Hluboký vápencový kaňon
-Tyrkysová voda
-Snadný boardwalk
+> * 1 km loop (30 min) 
+> * Deep limestone canyon 
+> * Turquoise water 
+> * Easy boardwalk
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/6740c460-d026-4882-be2f-8b805d350349" />
 
-9:45am - PAINT POTS ⭐⭐⭐⭐
 
-2 km return (45 min)
-Oranžové/červené minerální prameny
-Ochre deposit - Indigenous používali pro barvy
-Unikátní!
+**9:45am -  [PAINT POTS](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)⭐⭐⭐⭐**
 
-10:45am - STANLEY GLACIER (optional, pokud máte čas)
+> * 2 km return (45 min)
+> * Orange/red mineral springs 
+> * Ochre deposit - Indigenous people used for colors Unique
+<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/162ee90f-2ded-4ff1-8db5-2188b67b7f78" />
 
-8.8 km return, 365m gain
-3-4 hodiny
-Ledovcové views
-NEBO pokračujte přímo do Radium
 
 12:00pm - RADIUM HOT SPRINGS (town)
 
-Oběd ve městě
 Optional: Radium Hot Springs Pools (8.50 CAD)
+> * 38-40°C mineral water
+> *  1-2 hours of relaxation
 
-38-40°C minerální voda
-1-2 hodiny relaxace
-Pokud chcete, jinak jeďte dál
+**Afternoon:**
+> * 2:00pm - Departure from Radium → Waterton 
+> * Route: Hwy 93/95 South → Hwy 3 East → Hwy 6 South 
+> * Beautiful drive through prairies and valleys
+ 
+5:30pm - Arrival WATERTON LAKES NATIONAL PARK](https://parks.canada.ca/pn-np/ab/waterton)
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/6950cf69-c86e-4d0b-9339-e09ec213121d" />
 
+**Evening:**
+> * Check in Accommodation ⛺ Campground 
+> * 7:00pm - Walk po Waterton townsite
 
-
-Odpoledne:
-
-2:00pm - Odjezd Radium → Waterton
-Route: Hwy 93/95 South → Hwy 3 East → Hwy 6 South
-Krásná jízda přes prérie a údolí
-5:30pm - Příjezd WATERTON LAKES NATIONAL PARK
-
-Večer:
-
-6:00pm - Check-in Waterton Townsite Campground (27 CAD)
-
-Nebo Crandell Mountain Campground (22 CAD) - 8 km od města
-
-
-7:00pm - Walk po Waterton townsite
-
-Malé, kouzelné městečko
-Prince of Wales Hotel (historic)
-Lakeshore walk
-
-
-8:00pm - Večeře, odpočinek
-
-Accommodation: Waterton Townsite Campground (27 CAD)
-Daily Cost: 30 CAD camp + 35 CAD food + 40 CAD gas = 105 CAD
+Accommodation: Waterton Townsite  - ⛺ Campground
 
 # DEN 19: WATERTON LAKES NP
-🥾 Full day v nejmenším, ale krásném NP!
-Ráno - VELKÝ HIKE (vyberte jeden):
-OPTION A: CRYPT LAKE ⭐⭐⭐⭐⭐ NEJLEPŠÍ HIKE V KANADĚ!
+🥾 Full day in the smallest but beautiful National Park!
+Morning - BIG HIKE 
+## OPTION A: [CRYPT LAKE](https://watertontourism.com/waterton-listing/crypt-lake/) ⭐⭐⭐⭐⭐ BEST HIKE IN CANADA!
 
-Délka: 17.4 km return
-Převýšení: 700m
-Čas: 8-10 hodin
-Obtížnost: Strenuous
-SPECIAL: Potřebujete boat shuttle! (28 CAD return)
+> * Length: 17.4 km return 
+> * Elevation gain: 700m 
+> * Time: 8-10 hours 
+> * Difficulty: Strenuous SPECIAL: 
+> * You need a boat shuttle! (28 CAD return)
+> * First loď: 8:30am nebo 9:00am
+> * Reservation : watertoncruise.com
 
-První loď: 8:30am nebo 9:00am
-Rezervovat: watertoncruise.com
+**Highlights**:
+> * Boat across Upper Waterton Lake 
+> * Climb past waterfalls Tunnel through rock! 
+> * Ladder 
+> * Crypt Lake - cirque lake 
+> * Border with USA (you can touch it!)
+> * Must have: Headlamp (the tunnel is dark) 
+> * Reserve the boat IN ADVANCE!
+
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/7b7a099e-7286-4f36-85bf-b08f68f3a58b" />
 
 
-Highlights:
+**OPTION B: [BERTHA LAKE](https://watertontourism.com/waterton-listing/bertha-lake/)**
 
-Boat přes Upper Waterton Lake
-Stoupání přes vodopády
-Tunel ve skále!
-Ladder
-Crypt Lake - cirque jezero
-Border s USA (můžete se dotknout!)
+> * Length: 11.4 km return 
+> * Elevation gain: 460m 
+> * Time: 4-5 hours 
+> * Difficulty: Moderate 
+> * Beautiful alpine lake 
+> * Popular but less extreme
 
+<img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/07a2bd9f-a605-434a-a8e2-4f5b89bf2693" />
 
-Musíte mít: Hlavová lampa (tunel je tmavý)
-Rezervovat boat PŘEDEM!
+Afternoon (Great for a shorter hike or if you still have energy after!):
+**2:00pm - [RED ROCK CANYON](https://watertontourism.com/waterton-listing/red-rock-canyon-parkway/)**
 
-OPTION B: CARTHEW-ALDERSON TRAIL
+> * 15 km ride from townsite 
+> * Red Rock Canyon Loop: 700m (15 min) 
+> * Red argillite rocks 
+> * Clear creek 
+> * Easy, unique
 
-20 km one-way (potřebujete shuttle)
-650m gain (net down celkem)
-6-8 hodin
-Multiple alpine lakes
-Summit Lake, Carthew Lake
-Končí v Waterton townsite
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/61b38828-dbd6-48e7-8ce0-f95573b7a26f" />
 
-OPTION C: BERTHA LAKE
+3:00pm - [CAMERON LAKE](https://watertontourism.com/waterton-listing/cameron-lakeshore/)
 
-11.4 km return, 460m gain
-4-5 hodin
-Moderate
-Krásné alpínské jezero
-Populární ale méně extrémní
+> * 30-minute drive on scenic road 
+> * At the border with the USA (Glacier NP) 
+> * Walk along the shore
+> * Option to rent paddle boat (30 CAD/hour)
 
-Odpoledne (pokud děláte shorter hike nebo máte energii):
-2:00pm - RED ROCK CANYON
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/165c1d91-4e5d-4e88-bca6-fe7045a47484" />
 
-15 km jízda od townsite
-Red Rock Canyon Loop: 700m (15 min)
-Červené argillite skály
-Clear creek
-Easy, unique
+Evening:
 
-3:00pm - CAMERON LAKE
+6:00pm - Return to Townsite
+8:00pm - Sunset walk lakeshore
+Packing 
 
-30 min jízda scenic road
-Na hranici s USA (Glacier NP)
-Procházka po břehu
-Možnost rent paddle boat (30 CAD/hour)
+Accommodation: Waterton Townsite  - ⛺ Campground
 
-Večer:
-
-6:00pm - Návrat do townsite
-7:00pm - Dinner ve městě (Wieners of Waterton, pizza)
-8:00pm - Sunset walk po lakeshore
-Sbalit na odjezd zítra
-
-Accommodation: Waterton Townsite Campground (27 CAD)
-Daily Cost: 30 CAD camp + 40 CAD food + 28 CAD boat = 98 CAD
 
 # DEN 20: WATERTON → DRUMHELLER
 🚗 380 km (4.5 hodin)
 Ráno:
 
 8:00am - Check-out Waterton
-8:30am - Odjezd do Drumheller
+8:30am - Travel to Drumheller
 Route: Hwy 6 North → Hwy 3 West → Hwy 2 North → Hwy 9
 
 Landscape transformation:
+> * Mountains → foothills → prairie → BADLANDS! 
+> * Dramatic change of scenery
 
-Mountains → foothills → prairie → BADLANDS!
-Dramatická změna scenérie
+**10:30am - HEAD-SMASHED-IN BUFFALO JUMP](https://headsmashedin.ca/) **
 
-Možné zastávky po cestě:
-10:30am - HEAD-SMASHED-IN BUFFALO JUMP (optional)
-
-UNESCO World Heritage Site
-30 min od Waterton
-Indigenous history - buffalo hunting
-Museum: 12 CAD
-1 hour návštěva
-Pokud máte čas a zájem o historii
-
-12:00pm - FORT MACLEOD (lunch stop)
-
-Historické městečko
-Restaurace, benzín
-
-Odpoledne:
-
-1:00pm - Příjezd DRUMHELLER
-1:30pm - Check-in accommodation
-
-Drumheller Riverside Campground (30 CAD)
-OR Budget motel (80 CAD) - poslední 2 noci v pohodlí?
+> * UNESCO World Heritage Site 
+> * 30 minutes from Waterton 
+> * Indigenous history - buffalo hunting
+> *  Museum: 12 CAD 
+> * 1-hour visit
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/75aea995-0026-4a96-8121-84d7583e095c" />
 
 
+**12:00pm - FORT MACLEOD (lunch stop)**
+
+Historic town Restaurants, gas station
+
+A**fternoon:**
+
+1:00pm - Arrival DRUMHELLER
+1:30pm - Check-in accommodation  🏠 Budget motel
 
 **2:00pm - DINOSAUR TRAIL scenic drive (48 km loop)**
 
