@@ -28,16 +28,14 @@
 # DEN 4: JASPER - acclimatization
 🥾 MALIGNE CANYON + Pyramid Lake
 
-**Morning**:
-
+**Morning**
 9:00am - **MALIGNE CANYON** [Maligne Canyon](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)
 > * 4 km loop over 6 bridges
 > * Deep 50m
 > * 2-3 hours 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a2c2e6d8-9bec-4f90-b75f-72768eb423e7" />
 
-
-**Afternoon**:
+**Afternoon**
 * 2:00pm - **PYRAMID & PATRICIA LAKES **(7 km from town)
 
 > * Short walk to the lake
@@ -85,7 +83,6 @@
 
 🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper  
 
-
 # DAY 6: Jasper - Easy hike / Backpacking preparation
 🎒 Organization+ Easy hike
 
@@ -109,9 +106,9 @@
 
 🏠 Accommodation: Jasper  e.g. Whistlers Campground, Jasper 
 
-
 # DEN 7-8: BACKPACKING TRIP 🎒⛺
-
+❓ Would you like to go backpacking? 
+☑️ Check onsite possibilities / weather condition ... 
 ## TONQUIN VALLEY [Tonquin Valley Trail](https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/tonquin)
 **Day 1:**
 > * Trailhead: Astoria River parking
@@ -241,8 +238,7 @@ Day 2:
 
 Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
 
-
-**# DEN 11: YOHO NP - TAKAKKAW FALLS + ICELINE**
+# **# DEN 11: YOHO NP - TAKAKKAW FALLS + ICELINE**
 🥾 EPIC HIKE!
 8:00 a.m. - Drive to Takakkaw Falls (27 km from Field)
 8:30 a.m. - **[TAKAKKAW FALLS](https://www.banfflakelouise.com/experiences/takkakaw-falls)**
@@ -253,272 +249,218 @@ Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
 <img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/76dab0ef-3196-459e-aba0-6f553d638732" />
 
 
-9:00am - START: ICELINE TRAIL ⭐⭐⭐⭐⭐
+**9:00am - ICELINE TRAIL [ICELINE TRAIL](https://backpackers-review.com/trip-reports/yoho-iceline-trail/)⭐⭐⭐⭐⭐**
 Trail details:
 
-Délka: 20 km loop (nebo 12 km out-and-back)
-Převýšení: 690m
-Čas: 7-8 hodin (full loop)
-Obtížnost: Strenuous ale STOJÍ TO ZA TO!
+> * Length: 20 km loop (or 12 km out-and-back)
+> * Elevation gain: 690 m
+> * Time: 7-8 hours (full loop)
+> * Difficulty: Strenuous but WORTH IT!
 
 Highlights:
 
-Stoupání do alpine zone
-Visící ledovce
-Emerald Glacier views
-Daly Glacier
-Wildflowers (červenec-srpen)
-Mountain goats často!
-
-Trail popis:
-
-Prvních 3 km: Strmé! Stoupání 500m
-Pak: Alpine plateau - SPECTACULAR
-Views na všechny strany
-Můžete udělat full loop nebo out-and-back
-
-4:00pm - Návrat k autu
-5:00pm - Jízda zpět Field
-6:00pm - Odpočinek v kempu
-7:00pm - Zasloužená večeře!
-Accommodation: Kicking Horse Campground (27 CAD)
-Daily Cost: 30 CAD camp + 30 CAD food = 60 CAD
-
-# DEN 12: YOHO NP - EMERALD LAKE
-🛶 Relaxační den
-Dopoledne:
-
-9:00am - Jízda k Emerald Lake (10 min od Field)
-9:30am - EMERALD LAKE LOOP
-
-5.2 km kolem jezera
-Flat, easy
-2 hodiny v pohodě
-Neuvěřitelná smaragdová barva
-
-
-
-11:30am - OPTION:
-
-Půjčit kánoi: 85 CAD/hodina (luxus!)
-Nebo jen relax na břehu
-
-Odpoledne:
-OPTION A: HAMILTON LAKE (pokud máte energii)
-
-11 km return, 850m gain
-4-5 hodin
-Krásné alpínské jezero
-
-OPTION B: Easy afternoon (doporučuji po včerejším Iceline!)
-
-Natural Bridge (5 min od Field) - řeka vymlela díru ve skále
-Wapta Falls (5 km return, 1h) - snadný, široký vodopád
-Odpočinek v kempu
-
-Večer:
-
-5:00pm - Sbalit kemp
-6:00pm - Příprava na přesun do Banff zítra
-Poslední večer v Yoho
-
-Accommodation: Kicking Horse Campground (27 CAD)
-Daily Cost: 30 CAD camp + 30 CAD food = 60 CAD (+optional 85 CAD canoe)
-
-# DEN 13: YOHO → BANFF
-🚗 85 km (1.5h) + Lake Louise afternoon
-Ráno:
-
-8:00am - Check-out Yoho
-8:30am - Jízda do Banff (přes Lake Louise)
-
-10:00am - LAKE LOUISE ⭐⭐⭐⭐⭐
-
-Zastávka!
-Fotky ikonického jezera
-Procházka po břehu
-
-10:30am - HIKE: LAKE AGNES TEA HOUSE
-
-Délka: 7 km return
-Převýšení: 400m
-Čas: 2.5-3 hodiny
-Obtížnost: Moderate
-Switchbacky lesem
-Mirror Lake (halfway point)
-Lake Agnes - čajovna (seasonal, může být zavřená)
-Možnost pokračovat na Big Beehive (+2 km, +150m) pro nejlepší views!
-
-2:00pm - Návrat k autu
-2:30pm - Oběd u Lake Louise
-Odpoledne:
-
-3:30pm - Jízda do Banff (60 km, 45 min)
-4:30pm - Check-in Tunnel Mountain Village Campground
-
-Nejlepší kemp v Banff
-Blízko města
-Plné služby
-
-
-5:30pm - Explore Banff town
-
-Bow River procházka
-Nákup potravin
-
-
-7:00pm - Večeře v kempu
-
-Accommodation: Tunnel Mountain Village, Banff (32-39 CAD)
-Daily Cost: 35 CAD camp + 35 CAD food = 70 CAD
-
-# DEN 14: BANFF - MORAINE LAKE
-🥾 LARCH VALLEY - nejkrásnější hike v Banff!
-5:30am - ⏰ VELMI ČASNÝ BUDÍČEK! (critical!)
-6:00am - Odjezd k Moraine Lake
-DŮLEŽITÉ:
-
-Moraine Lake parking plný do 6:30am!
-ALTERNATIVA: Parks Canada shuttle z Lake Louise (rezervovat online!)
-Shuttle cena: ~8 CAD/person
-
-7:00am - MORAINE LAKE ⭐⭐⭐⭐⭐
-
-Nejfotografovanější jezero v Kanadě
-Rockpile viewpoint (5 min climb)
-Fotky při ranním světle
-
-7:30am - START: LARCH VALLEY & SENTINEL PASS
-Trail details:
-
-Do Larch Valley: 9 km return, 535m gain (4 hours)
-Do Sentinel Pass: 11 km return, 725m gain (5-6 hours)
-Obtížnost: Střední-těžká (ale ICONIC!)
+> * Climb into the alpine zone 
+> * Hanging glaciers 
+> * Emerald Glacier views 
+> * Daly Glacier Wildflowers (July-August) 
+> * Mountain goats often!
 
 Trail description:
 
-Strmé stoupání prvních 2 km
-Pak: Alpínské louky (larch trees - zlaté v září!)
-Minnestimma Lakes
-Larch Valley - krásné!
-Pokračování na Sentinel Pass (2611m) - worth it!
-360° views: Ten Peaks, Valley of Ten Peaks
+> * First 3 km: Steep!
+> * Elevation gain of 500m 
+> * Then: Alpine plateau - 
+> * SPECTACULAR Views in all directions You can do a full loop or out-and-back
 
-1:00pm - Návrat k autu
-1:30pm - Oběd u Moraine Lake
-Odpoledne:
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/f7a48bf7-3032-44af-b7e5-e430ff26be30" />
 
-2:30pm - Jízda zpět do Banff
-3:30pm - JOHNSTON CANYON (23 km od Banff)
+4:00pm - Return to car
+5:00pm - Drive back to Field 
+6:00pm - Rest at the campsite
 
-JOHNSTON CANYON:
-
-Lower Falls: 2.4 km return, 1 hour - easy
-Upper Falls: +2.8 km, +1 hour - moderate
-Catwalks po stěnách kaňonu
-Spectacular!
-Může být hodně lidí - ideální po 4pm
-
-6:00pm - Návrat Banff
-7:00pm - Zasloužený odpočinek!
-Accommodation: Tunnel Mountain Village (32-39 CAD)
-Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD
-
-# DEN 15: BANFF - DRUHÝ DEN U LOUISE
-🥾 Plain of Six Glaciers
-Ráno:
-
-7:00am - Odjezd k Lake Louise (beat crowds!)
-7:45am - Příjezd Lake Louise parking
-
-8:00am - PLAIN OF SIX GLACIERS TRAIL ⭐⭐⭐⭐⭐
-Trail details:
-
-Délka: 14 km return
-Převýšení: 365m
-Čas: 5-6 hodin
-Obtížnost: Moderate
-
-Highlights:
-
-Hike podél Lake Louise shoreline
-Postupný výstup s views
-Plain of Six Glaciers Tea House (seasonal)
-
-Historická čajovna (1920s)
-Můžete koupit čaj/polévku/snacks
+Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
 
 
-Pokračovat za Tea House k Victoria Glacier viewpoint
-Blízko ledovce!
-Six glaciers visible (Victoria, Lefroy, Upper Lefroy, Lower Victoria, Pope's, Popes Peak)
+# # DEN 12: YOHO NP - EMERALD LAKE
+🛶 Relax day
+Morning:
 
-1:30pm - Návrat
-2:00pm - Oběd u jezera
-Odpoledne:
-OPTION A: Relaxace u Lake Louise
+* 9:00am - Drive to Emerald Lake (10 minutes from Field) 
+* 9:30am -  [EMERALD LAKE LOOP](https://www.banfflakelouise.com/experiences/emerald-lake)
 
-Jen sedět a užívat views
-Možná swim (voda chladná! 8-10°C)
+> * 5.2 km around the lake 
+> * Flat, easy 2 hours comfortably 
+> * Incredible emerald color
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/fc475cc8-2b4a-4f46-b83e-4e486059b407" />
 
-OPTION B: Krátký hike navíc:
 
-Fairview Lookout (2 km return, 100m gain) - views na jezero
-Nebo jízda zpět a odpočinek v Banff
+**Easy afternoon**
 
-5:00pm - Návrat Banff
-6:00pm - Večeře, relaxace
-Accommodation: Tunnel Mountain Village (32-39 CAD)
-Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD
+> * Natural Bridge (5 minutes from Field) - river carved a hole in the rock 
+> * Wapta Falls (5 km return, 1 hour) - easy, wide waterfall 
+> * Rest at the campsite
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/cfb3a095-1939-49bb-b955-907e42e45eb8" />
 
-# DEN 16: BANFF - TUNNEL MOUNTAIN + INK POTS
+
+Evening 
+
+5:00pm - packing
+Poslední evening on v Yoho
+Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
+
+# # DEN 13: YOHO → BANFF
+🚗 85 km (1.5h) + Lake Louise afternoon
+**Morning:**
+
+8:00am - Check-out Yoho
+8:30am - Travel to Banff (via Lake Louise)
+
+10:00am - [LAKE LOUISE](https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise)⭐⭐⭐⭐⭐
+
+> * Stop!
+> * Photos of the iconic lake
+> * Walk along the shore
+
+**10:30am - HIKE: LAKE AGNES TEA HOUSE**
+
+> * Length: 7 km return 
+> * Elevation gain: 400m 
+> * Time: 2.5-3 hours 
+> * Difficulty: Moderate Switchbacks through the forest Mirror Lake (halfway point) 
+> * Lake Agnes - teahouse (seasonal, may be closed) 
+> * Option to continue to Big Beehive (+2 km, +150m) for the best views!
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/1cac0d93-dad8-474a-a03e-24c3231b3da9" />
+
+Afternoon:
+
+3:30pm - Travel do Banff (60 km, 45 min)
+4:30pm - Check-in  ⛺Tunnel Mountain Village Campground
+
+5:30pm - Explore Banff town
+> * Bow River walk 
+> * Grocery shopping
+
+Accommodation: ⛺ Tunnel Mountain Village, Banff
+
+
+# # DEN 14: BANFF - MORAINE LAKE
+🥾 LARCH VALLEY - the most beautiful hike in Banff!
+5:30am - ⏰ VERY EARLY WAKE-UP! (critical!) 
+6:00am - Departure to Moraine Lake
+Important:
+> * Moraine Lake parking full by 6:30am! 
+> * ALTERNATIVE: Parks Canada shuttle from Lake Louise (reserve online!) Shuttle price: ~8 CAD/person
+
+**7:00am - MORAINE LAKE ⭐⭐⭐⭐⭐**
+
+> * Most photographed lake in Canada 
+> * Rockpile viewpoint (5 min climb) 
+> * Photos in morning light
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/ba92c676-8e43-41d6-892d-eaeabb41d81a" />
+
+7:30am - START: [LARCH VALLEY & SENTINEL PASS](https://www.travelalberta.com/listings/larch-valley-and-sentinel-pass-trail-1205)
+**Trail details:**
+> * To Larch Valley: 9 km return, 535m gain (4 hours) 
+> * To Sentinel Pass: 11 km return, 725m gain (5-6 hours) 
+> * Difficulty: Moderate-hard (but ICONIC!)
+
+**Trail description:**
+> * Steep climb for the first 2 km 
+> * Then: Alpine meadows (larch trees - golden in September!) 
+> * Minnestimma Lakes 
+> * Larch Valley - beautiful! C
+> * ontinuing to Sentinel Pass (2611m) - worth it! 
+> * 360° views: Ten Peaks, Valley of Ten Peaks
+
+**Afternoon**:
+
+2:30pm - Travel to Banff
+3:30pm - [JOHNSTON CANYON](https://www.banfflakelouise.com/experiences/johnston-canyon)(23 km od Banff)
+
+**JOHNSTON CANYON:**
+> * Lower Falls: 2.4 km return, 1 hour - easy 
+> * Upper Falls: +2.8 km, +1 hour - moderate 
+> * Catwalks along canyon walls 
+> * Spectacular! Can be crowded - ideal after 4pm
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/c3895ce9-0fc3-4fd8-9255-0ebe0cdc0a22" />
+
+6:00pm - Return to Banff
+
+Accommodation: ⛺ Tunnel Mountain Village, Banff
+
+# # DEN 15: BANFF - DRUHÝ DEN U LOUISE
+**🥾 Plain of Six Glaciers**
+**Morning**:
+
+7:00am - Travel to  Lake Louise (beat crowds!)
+7:45am - Arrival to Lake Louise parking
+8:00am - [PLAIN OF SIX GLACIERS TRAIL](https://www.banfflakelouise.com/experiences/plain-of-six-glaciers-teahouse) ⭐⭐⭐⭐⭐
+**Trail details:**
+> * Length: 14 km return 
+> * Elevation gain: 365m 
+> * Time: 5-6 hours 
+> * Difficulty: Moderate
+
+**Highlights:**
+> * Hike along Lake Louise shoreline 
+> * Gradual ascent with views 
+> * Plain of Six Glaciers Tea House (seasonal)
+> * Historic tea house (1920s)
+> *  You can buy tea/soup/snacks
+
+> * Continue past the Tea House to Victoria Glacier viewpoint 
+> * Close to the glacier! 
+> * Six glaciers visible (Victoria, Lefroy, Upper Lefroy, Lower Victoria, Pope's, Popes Peak)
+<img width="280" height="180" alt="image" src="https://github.com/user-attachments/assets/aae2b9a1-549e-41e3-a8f5-ce95ecd97479" />
+
+**Afternoon:**
+> * Relaxation at the Lake Louise or Banff
+
+Accommodation: ⛺Tunnel Mountain Village, Banff
+
+#  DEN 16: BANFF - TUNNEL MOUNTAIN + INK POTS
 🥾 Dva shorter hikes
-Ráno:
+**Morning**:
 
-8:00am - TUNNEL MOUNTAIN TRAIL
+**8:00am - [TUNNEL MOUNTAIN TRAIL](https://www.banfflakelouise.com/experiences/tunnel-mountain-summit-trail)**
 
-Starts FROM campground! (convenient!)
-Délka: 4.5 km return
-Převýšení: 300m
-Čas: 2-3 hodiny
-Moderate switchbacks
-360° summit views: Banff, Bow Valley, Rundle, Cascade
-Iconic Banff hike!
+> * Starts FROM campground! (convenient!) 
+> * Length: 4.5 km return 
+> * levation gain: 300m 
+> * Time: 2-3 hours 
+> * Moderate switchbacks 
+> * 360° summit views: Banff, Bow Valley, Rundle, Cascade 
+> * Iconic Banff hike!
+<img width="200" height="154" alt="image" src="https://github.com/user-attachments/assets/86035630-b789-4f10-be18-0bed0bfd9344" />
 
+12:00pm - Return to camp
 
+**Afternoon**:
 
-11:00am - Návrat do kempu
-12:00pm - Oběd
-Odpoledne:
+1:30pm - Travel Johnston Canyon (If you haven't completed the entire Day 14 hike:)
 
-1:30pm - Jízda Johnston Canyon (pokud jste nešli celé Den 14)
+**JOHNSTON CANYON INK POTS:**
 
-JOHNSTON CANYON INK POTS:
+> * Lower Falls: 2.4 km return (you might already see them) 
+> * Upper Falls: +2.8 km 
+> * Ink Pots: +5.4 km further (11.6 km total return) 
+> * Time: 3-4 hours total 
+> * Ink Pots: Seven mineral springs, orange/green colors 
+> * Peaceful, fewer tourists than catwalks
+<img width="271" height="186" alt="image" src="https://github.com/user-attachments/assets/1cf91ea4-4008-40d4-bd77-0a16933a9172" />
 
-Lower Falls: 2.4 km return (už možná vidíte)
-Upper Falls: +2.8 km
-Ink Pots: +5.4 km DALŠÍ (11.6 km total return)
-Čas: 3-4 hours celkem
-Ink Pots: Sedm mineral springs, orange/green barvy
-Klidné, méně turistů than catwalks
+5:30pm - Return Banff
+6:30pm - last Evening in  v Banff!
 
-5:30pm - Návrat Banff
-6:30pm - Poslední večer v Banff!
+Accommodation: ⛺Tunnel Mountain Village, Banff
 
-Možnost jít na pivo do města
-Nebo klidná večeře v kempu
-
-Accommodation: Tunnel Mountain Village (32-39 CAD)
-Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD
-
-# DEN 17: BANFF - FLEXIBLE / BACKUP DAY
+#  DEN 17: BANFF - FLEXIBLE / BACKUP DAY
 🎯 Reserve day for weather/rest
-Tento den je buffer pro:
-
-Špatné počasí z předchozích dní
-Pokud něco vynecháte
-Odpočinek pokud jste vyčerpaní
-Explorace Banff town
+Buffer for :
+> * Bad weather from previous days
+> *  If you skip something 
+> * Rest if you are tired 
+> * Explore Banff town
 
 Možnosti pokud máte energii:
 OPTION A: SULPHUR MOUNTAIN HIKE (instead of gondola!)
