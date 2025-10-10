@@ -1,3 +1,7 @@
+NOTE:
+**This is a maximalist option containing highlights (and there is a risk that there will be a lot of people + it will be expensive).**
+
+
 # DAY 1-2: WINNIPEG
 📍 By Family 
 * Winnipeg sightseeing
@@ -238,7 +242,7 @@ Day 2:
 
 Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
 
-# **# DEN 11: YOHO NP - TAKAKKAW FALLS + ICELINE**
+# **DEN 11: YOHO NP - TAKAKKAW FALLS + ICELINE**
 🥾 EPIC HIKE!
 8:00 a.m. - Drive to Takakkaw Falls (27 km from Field)
 8:30 a.m. - **[TAKAKKAW FALLS](https://www.banfflakelouise.com/experiences/takkakaw-falls)**
@@ -281,7 +285,7 @@ Trail description:
 Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
 
 
-# # DEN 12: YOHO NP - EMERALD LAKE
+# DEN 12: YOHO NP - EMERALD LAKE
 🛶 Relax day
 Morning:
 
@@ -308,7 +312,7 @@ Evening
 Poslední evening on v Yoho
 Accommodation: Yoho  ⛺ Kicking Horse Campground, Yoho (27 CAD)
 
-# # DEN 13: YOHO → BANFF
+# DEN 13: YOHO → BANFF
 🚗 85 km (1.5h) + Lake Louise afternoon
 **Morning:**
 
@@ -343,7 +347,7 @@ Afternoon:
 Accommodation: ⛺ Tunnel Mountain Village, Banff
 
 
-# # DEN 14: BANFF - MORAINE LAKE
+# DEN 14: BANFF - MORAINE LAKE
 🥾 LARCH VALLEY - the most beautiful hike in Banff!
 5:30am - ⏰ VERY EARLY WAKE-UP! (critical!) 
 6:00am - Departure to Moraine Lake
@@ -388,7 +392,7 @@ Important:
 
 Accommodation: ⛺ Tunnel Mountain Village, Banff
 
-# # DEN 15: BANFF - DRUHÝ DEN U LOUISE
+# DEN 15: BANFF - DRUHÝ DEN U LOUISE
 **🥾 Plain of Six Glaciers**
 **Morning**:
 
@@ -450,7 +454,6 @@ Accommodation: ⛺Tunnel Mountain Village, Banff
 <img width="271" height="186" alt="image" src="https://github.com/user-attachments/assets/1cf91ea4-4008-40d4-bd77-0a16933a9172" />
 
 5:30pm - Return Banff
-6:30pm - last Evening in  v Banff!
 
 Accommodation: ⛺Tunnel Mountain Village, Banff
 
@@ -458,46 +461,44 @@ Accommodation: ⛺Tunnel Mountain Village, Banff
 🎯 Reserve day for weather/rest
 Buffer for :
 > * Bad weather from previous days
-> *  If you skip something 
+> * If you skip something 
 > * Rest if you are tired 
 > * Explore Banff town
 
-Možnosti pokud máte energii:
-OPTION A: SULPHUR MOUNTAIN HIKE (instead of gondola!)
+Options if you have energy:
 
-Délka: 11 km return
-Převýšení: 655m
-Čas: 4-5 hodin up, 2-3 down
-Alternativa k gondole (75 CAD) - FREE!
-Summit: panorama views, boardwalk
-Můžete jet gondolou dolů (one-way ticket ~40 CAD)
+## OPTION A: [SULPHUR MOUNTAIN HIKE ](https://www.banfflakelouise.com/experiences/sulphur-mountain-trail) (instead of gondola!)
+> * Length: 11 km return 
+> * Elevation gain: 655m 
+> * Time: 4-5 hours up, 2-3 hours down 
+> * Alternative to the gondola (75 CAD) - FREE! 
+> * Summit: panoramic views, trail 
+> * You can take the gondola down (one-way ticket ~40 CAD
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/b6035fa7-7412-4974-8387-30016fec4928" />
 
-OPTION B: CASTLE JUNCTION AREA
+## **OPTION B: [CASTLE JUNCTION AREA](https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking/1a)**
+> * Boom Lake: 10 km return, 200m gain (2-3h)
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/6c86ca70-d303-4805-9ff2-300cbae97c93" />
 
-Boom Lake: 10 km return, 200m gain (2-3h)
-Rockbound Lake: 16 km return, 760m gain (6-7h) - těžké!
+## **OPTION C: RELAXACE**
+> * Banff Upper Hot Springs: 10 CAD entry 
+> * Town exploration 
+> * Bow Falls 
+> * Cascade Gardens 
+> * Rest before the next section of the journey
 
-OPTION C: RELAXACE
+## **OPTION D: SUNSHINE MEADOWS [text](https://www.travelalberta.com/listings/sunshine-meadows-11185)**
+> * Gondola up (40 CAD) or hike (10 km, 500m gain)
+> * Alpine meadows, wildflowers (peak July-August)
+> * Several trail options at top
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/a089f1a0-88db-45c3-b3be-9e0a7bbe9408" />
 
-Banff Upper Hot Springs: 10 CAD vstup
-Town exploration
-Bow Falls
-Cascade Gardens
-Odpočinek před další sekcí journey
+**Evening:**
+> * Return Banff
+> * Preparation for departure tomorrow to Radium/Waterton
 
-OPTION D: SUNSHINE MEADOWS
+Accommodation: ⛺Tunnel Mountain Village, Banff
 
-Gondola up (40 CAD) nebo hike (10 km, 500m gain)
-Alpine meadows, wildflowers (peak July-August)
-Several trail options at top
-
-Večer:
-
-Sbalit Banff kemp
-Příprava na odjezd zítra do Radium/Waterton
-
-Accommodation: Tunnel Mountain Village (32-39 CAD)
-Daily Cost: 35 CAD camp + 30 CAD food = 65 CAD (+ optional activities)
 
 # DEN 18: BANFF → KOOTENAY → WATERTON
 🚗 130 km Banff→Radium (2h) + 280 km Radium→Waterton (3.5h)
