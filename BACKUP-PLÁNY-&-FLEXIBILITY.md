@@ -1,5 +1,6 @@
 BACKUP PLÁNY & FLEXIBILITY
 Pokud je špatné počasí:
+
 V Jasper (dny 4-9):
 
 > * Jasper SkyTram (40 CAD) - indoor + summit views
