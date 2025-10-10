@@ -3,6 +3,7 @@ NOTE:
 
 
 Mapy: https://mapy.com/s/cevadoselu
+
 <img width="434" height="473" alt="image" src="https://github.com/user-attachments/assets/cfb42f18-f448-4ffc-b3a1-498d518072b9" />
 
 
