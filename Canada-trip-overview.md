@@ -1,18 +1,18 @@
 Přehled trasy
 * Winnipeg (2 dny) 
-*     ↓ [LET]
+↓ [LET]
 * Edmonton (půl dne)
-*     ↓ 360 km
+↓ 360 km
 * Jasper (5 dní) ← BACKPACKING 2 DNY
-*     ↓ 290 km [ICEFIELDS PARKWAY]
+↓ 290 km [ICEFIELDS PARKWAY]
 * Yoho NP (2 dny)
-*     ↓ 85 km
+↓ 85 km
 * Banff (5 dní) ← Lake Louise, Moraine Lake
-*     ↓ 130 km
+↓ 130 km
 * Radium Hot Springs (přejezd)
-*     ↓ 280 km
+↓ 280 km
 * Waterton Lakes NP (1.5 dne)
-*     ↓ 380 km
+ ↓ 380 km
 * Drumheller (1.5 dne)
-*     ↓ 140 km
+ ↓ 140 km
 * Calgary (půl dne) → ODLET
