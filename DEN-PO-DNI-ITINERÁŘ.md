@@ -17,7 +17,9 @@ Timeline:
 
 Odpoledne:
 12:30pm - Odjezd směr Jasper
-1:30pm - **ELK ISLAND NATIONAL PARK** (45 min od Edmontonu)
+1:30pm - **[ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)** (45 min od Edmontonu)
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/08f42b14-1d16-43de-9afa-e92bbc95927c" />
+
 
 Zastávka 1-2 hodiny
 Vidět bizony, jeleny v přírodě!
