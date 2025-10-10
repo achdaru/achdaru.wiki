@@ -4,8 +4,6 @@ Program:
 
 Vyzvednutí syna
 Organizace zavazadel
-Přebalení do "horského" módu
-Nákup základních potravin (trvanlivé)
 Rodinný čas
 
 # DEN 3: WINNIPEG → EDMONTON → JASPER
@@ -17,34 +15,25 @@ Timeline:
 10:30am - Vyzvednutí auta Edmonton Airport
 11:00am - Nákup potravin: Save-On-Foods nebo Superstore
 
-Zásoby na 5-6 dní
-Budget: 120-180 CAD
-
-
-
 Odpoledne:
-
 12:30pm - Odjezd směr Jasper
-1:30pm - ELK ISLAND NATIONAL PARK (45 min od Edmontonu)
+1:30pm - **ELK ISLAND NATIONAL PARK** (45 min od Edmontonu)
 
 Zastávka 1-2 hodiny
 Vidět bizony, jeleny v přírodě!
 Krátká procházka: Wood Bison Trail (3 km loop)
 
-
-
 Večer:
-
 4:00pm - Pokračování do Jasper
-6:00pm - Příjezd Jasper
-6:30pm - Check-in Whistlers Campground
+6:00pm - Příjezd **Jasper**
+6:30pm - Check-in **Whistlers Campground** 
 7:00pm - Nákup Parks Canada Discovery Pass (145 CAD)
 8:00pm - Setup kempu, večeře
 
-Accommodation: Whistlers Campground, Jasper (32 CAD)
-Daily Cost: 250 CAD let + 35 CAD camp + 180 CAD food + 145 CAD park pass + 30 CAD gas = 640 CAD
+Accommodation: Whistlers Campground, Jasper (32 CAD) (nebo jiné ubytování) 
 
-DEN 4: JASPER - AKLIMATIZACE
+
+# DEN 4: JASPER - AKLIMATIZACE
 🥾 Maligne Canyon + Pyramid Lake
 Dopoledne:
 
