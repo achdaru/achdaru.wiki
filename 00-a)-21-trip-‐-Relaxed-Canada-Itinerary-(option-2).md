@@ -328,12 +328,11 @@ Accommodation: ⛺ Wapiti Campground nor Budget motel, Canmore
 
 # DEN 14: CANMORE - Calm alternatives
 
-> * Ha Ling Peak – iconic summit above Canmore (5 km, 800 m elevation gain) 
-> * Grassi Lakes – short hike to turquoise lakes 
+> * [Ha Ling Peak](https://thebanffblog.com/ha-ling-peak-hike/) – iconic summit above Canmore (5 km, 800 m elevation gain) 
+> * [Grassi Lakes](https://thebanffblog.com/grassi-lakes-hike/) – short hike to turquoise lakes 
+<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/76a5a564-3e62-4ea5-bae9-8e756020fc7a" />
 
 > * Afternoon: Stroll through town, cafes, galleries
-
-6:00pm - Return to Canmore 
 
 Accommodation: ⛺ Wapiti Campground nor Budget motel, Canmore
 
@@ -344,7 +343,7 @@ Accommodation: ⛺ Wapiti Campground nor Budget motel, Canmore
 > * stunning views 
 > * Alternative: Tent Ridge Horseshoe – panoramic loop
 
-5:30pm - Return Canmore 
+5:30pm - Return Canmore
 
 Accommodation: ⛺ Wapiti Campground nor Budget motel, Canmore
 
@@ -353,6 +352,26 @@ Accommodation: ⛺ Wapiti Campground nor Budget motel, Canmore
 Morning: Departure from Canmore 
 Mid-morning: Marble Canyon + Paint Pots (short, beautiful trails) 
 Afternoon: Relaxation at Radium Hot Springs
+
+Kootenay: 9:00am - [MARBLE CANYON](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)⭐⭐⭐⭐
+
+1 km loop (30 min)
+Deep limestone canyon
+Turquoise water
+Easy boardwalk
+image
+9:45am - [PAINT POTS](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)⭐⭐⭐⭐
+
+2 km return (45 min)
+Orange/red mineral springs
+Ochre deposit - Indigenous people used for colors Unique
+image
+12:00pm - RADIUM HOT SPRINGS (town)
+
+Optional: Radium Hot Springs Pools (8.50 CAD)
+
+38-40°C mineral water
+1-2 hours of relaxation
 
 Accommodation: budget campground or motel in Radium Hot Springs
 
