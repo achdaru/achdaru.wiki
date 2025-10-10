@@ -35,7 +35,8 @@ MEDVĚDI - KRITICKÉ INFORMACE!
 > * Stříkat krátké bursts když medvěd 5-7m daleko
 
 **Další Wildlife:**
-ELK (Wapiti):
+
+**ELK (Wapiti):**
 > * Dangerous! Especially cows s mláďaty (červen-červenec)
 > * Minimum distance: 30m
 > * Nikdy neblokujte cestu
