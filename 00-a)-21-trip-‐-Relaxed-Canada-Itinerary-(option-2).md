@@ -1,5 +1,5 @@
 NOTE:
-**This is a maximalist option containing highlights (and there is a risk that there will be a lot of people + it will be expensive).**
+**This is an option that aims to avoid exposed areas.**
 
 
 Mapy: https://mapy.com/s/cevadoselu
