@@ -1,10 +1,10 @@
 NOTE: "Banff je turistická past, zejména v létě. Pojďme vytvořit alternativní itinerář zaměřený na klidnější, autentičtější místa s hotely místo kempů"
 English version + odkazy - TBD
 
-DEN 1-2: WINNIPEG
+# DEN 1-2: WINNIPEG
 Stejné jako předtím
 
-DEN 3: WINNIPEG → EDMONTON → JASPER
+# DEN 3: WINNIPEG → EDMONTON → JASPER
 Stejné jako předtím
 
 Let, auto, Elk Island NP
@@ -13,7 +13,7 @@ Accommodation: Best Western Jasper Inn (120-150 CAD)
 Nebo Whistlers Inn (100-130 CAD)
 PROČ HOTEL: Po dlouhém dni cestování lépe než stan
 
-DEN 4-8: JASPER (5 dní místo 6)
+# DEN 4-8: JASPER (5 dní místo 6)
 Velmi podobné, ale zkráceno o 1 den
 Den 4: Maligne Canyon, Pyramid Lake
 
@@ -25,7 +25,7 @@ Den 7: Backcountry camp
 Den 8: Návrat
 Hotel: Best Western Jasper Inn
 
-DEN 9: JASPER → GOLDEN 🌟
+# DEN 9: JASPER → GOLDEN 🌟
 🚗 230 km (3 hodiny) via Icefields Parkway START
 Ráno:
 
@@ -66,9 +66,9 @@ Swiss Village Inn (90-120 CAD)
 
 Daily Cost: 120 CAD hotel + 40 CAD food + 30 CAD gas = 190 CAD
 
-DEN 10: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
+# DEN 10: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
 🥾 Méně známé, spektakulární hiking!
-Dopoledne - OPTION A: MOUNT BURGESS
+## Dopoledne - OPTION A: MOUNT BURGESS
 
 Trailhead: 15 km from Golden
 Délka: 14 km return
@@ -78,7 +78,7 @@ Obtížnost: Strenuous ALE málotouristů!
 Highlight: Burgess Shale fossils area, alpine views
 VS. Moraine Lake: Stejná krása, NULA turistů! 🎉
 
-OPTION B: WAPTA FALLS (easy day)
+## OPTION B: WAPTA FALLS (easy day)
 
 Délka: 5 km return
 Čas: 1.5-2 hodiny
@@ -103,7 +103,7 @@ Nebo skip a ušetřit peníze
 Accommodation: Prestige Inn Golden (110-140 CAD)
 Daily Cost: 120 CAD hotel + 35 CAD food = 155 CAD
 
-DEN 11: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
+# DEN 11: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
 🚗 60 km do Yoho (ale návrat Golden)
 Celý den v Yoho, spát v Golden!
 Dopoledne:
@@ -127,7 +127,7 @@ Večer:
 
 5:00pm - Návrat Golden
 
-DEN 12: GOLDEN → FIELD → RADIUM 🌟
+# DEN 12: GOLDEN → FIELD → RADIUM 🌟
 🚗 130 km celkem (2.5h s Yoho zastávkami)
 Ráno v Yoho:
 
@@ -172,7 +172,7 @@ Best Western Radium (90-130 CAD)
 
 Daily Cost: 120 CAD hotel + 35 CAD food + 9 CAD hot springs = 164 CAD
 
-DEN 13: RADIUM - KOOTENAY NP DAY 1 🌟
+# DEN 13: RADIUM - KOOTENAY NP DAY 1 🌟
 🥾 PODCEŇOVANÝ PARK - málotouristů!
 Dopoledne:
 
@@ -185,8 +185,6 @@ Převýšení: 365m
 HIGHLIGHT: Ledovec close-up, 2003 fire regeneration
 TURISTŮ: Skoro žádní! 🎉
 
-
-
 Odpoledne:
 
 1:00pm - Oběd (piknik)
@@ -196,14 +194,12 @@ Odpoledne:
 Hluboký vápencový kaňon
 Tyrkysová voda
 
-
 3:00pm - PAINT POTS
 
 2 km return
 Oranžové minerální prameny
 Indigenous culturally important
 UNIKÁTNÍ!
-
 
 
 Večer:
@@ -215,7 +211,7 @@ Možná druhá návštěva hot springs? 😊
 Accommodation: Radium Resort (100-140 CAD)
 Daily Cost: 120 CAD hotel + 30 CAD food = 150 CAD
 
-DEN 14: RADIUM - KOOTENAY & LAZY DAY 🌟
+# DEN 14: RADIUM - KOOTENAY & LAZY DAY 🌟
 🥾 Easy hiking + odpočinek
 Ráno:
 
@@ -232,10 +228,9 @@ Easy, locals trail
 1-2 hodiny
 
 
-
 Odpoledne:
 
-OPTION A: Lazy beach day
+## OPTION A: Lazy beach day
 
 Columbia Lake (15 min drive)
 Nejdelší wetland v Severní Americe
@@ -243,15 +238,13 @@ Pláž, swim (teplá voda!)
 Piknik, relaxace
 
 
-OPTION B: Explore Panorama Resort area
-
+## OPTION B: Explore Panorama Resort area
 18 km from Radium
 Scenic drive
 Short hikes
 
 
-OPTION C: Downtown Radium
-
+## OPTION C: Downtown Radium
 Shopping, cafes
 Galleries
 Complete relaxace
@@ -259,7 +252,6 @@ Complete relaxace
 
 
 Večer:
-
 Hot springs večer
 Good dinner: The Springs Restaurant
 Sbalit pro Waterton zítra
@@ -267,7 +259,7 @@ Sbalit pro Waterton zítra
 Accommodation: Radium Resort (100-140 CAD)
 Daily Cost: 120 CAD hotel + 35 CAD food = 155 CAD
 
-DEN 15: RADIUM → WATERTON 🌟
+# DEN 15: RADIUM → WATERTON 🌟
 🚗 280 km (3.5 hodiny)
 Pokračování stejně jako původní itinerář
 Route: Radium → Cranbrook → Fort Macleod → Waterton
@@ -281,11 +273,11 @@ NEBO Bayshore Inn (130-180 CAD)
 Vs. camping: Po 3 dnech hotelů pokračovat v komfortu!
 
 
-DEN 16: WATERTON LAKES NP
+# DEN 16: WATERTON LAKES NP
 Stejné jako původní - Crypt Lake Trail
 Accommodation: Waterton Lakes Lodge (120-160 CAD)
 
-DEN 17: WATERTON → DRUMHELLER
+# DEN 17: WATERTON → DRUMHELLER
 Stejné jako původní
 Accommodation:
 
@@ -293,25 +285,11 @@ Drumheller Inn (90-130 CAD) - pohodlí!
 Vs. camping poslední 2 noci
 
 
-DEN 18: DRUMHELLER
+# DEN 18: DRUMHELLER
 Stejné - Royal Tyrrell Museum, Horsethief Canyon
 Accommodation: Drumheller Inn (90-130 CAD)
 
-DEN 19-20: LAKE LOUISE ALTERNATIVE (OPTIONAL)
-Pokud OPRAVDU chcete vidět Lake Louise/Moraine:
-Den 19: Drumheller → Lake Louise → Calgary
-
-6:00am - VELMI časný odjezd Drumheller
-8:30am - Příjezd Lake Louise (PŘED davy!)
-9:00am - Lake Louise shoreline - rychlé photos
-9:30am - Jízda Moraine Lake (nebo shuttle)
-10:00am - Moraine Lake - rychlé photos z Rockpile
-11:00am - PRYČ než přijdou davy!
-12:00pm - Jízda Calgary
-2:00pm - Calgary hotel u letiště
-
-NEBO (doporučuji) - SKIP Lake Louise úplně:
-Den 19: Drumheller → Calgary
+# Den 19: Drumheller → Calgary
 
 Relaxační jízda
 Návštěva Calgary (pokud čas)
