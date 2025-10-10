@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">CELKOVÝ ROZPOČET - FINÁLNÍ KALKULACE</h2>
+<!--StartFragment--><h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">ELKOVÝ ROZPOČET - FINÁLNÍ KALKULACE</h2>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>FIXNÍ NÁKLADY:</strong></h3>
 <pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
 Položka | Cena (CAD)
@@ -14,7 +14,7 @@ SUBTOTAL FIXNÍ | 1,390-2,090
 
 <html>
 <body>
-<!--StartFragment--><h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>VARIABILNÍ NÁKLADY (19 dní):</strong></h3>
+<!--StartFragment--><h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>ARIABILNÍ NÁKLADY (19 dní):</strong></h3>
 <pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
 Položka | Cena (CAD)
 -- | --
@@ -29,11 +29,10 @@ Boat shuttle (Crypt Lake) | 28
 Restaurant (2-3x po backpackingu) | 80-120
 SUBTOTAL VARIABILNÍ | 1,596-2,021
 
-</pre>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>CELKEM: 2,986-4,111 CAD</strong></h3>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>S 15% bufferem: 3,435-4,728 CAD</strong></h3><!--EndFragment-->
+</pre><!--EndFragment-->
 </body>
 </html>
+
 
 </pre>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5"><strong>CELKEM: 2,986-4,111 CAD</strong></h3>
