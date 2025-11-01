@@ -42,7 +42,7 @@ Morning 9:00am - MALIGNE CANYON [Maligne Canyon](https://parks.canada.ca/pn-np/a
 Deep 50m
 2-3 hours
 
-<img width="1370" height="800" alt="image" src="https://github.com/user-attachments/assets/09517b3f-9dca-46a4-b681-6150a7f5e10e" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/09517b3f-9dca-46a4-b681-6150a7f5e10e" />
 
 Afternoon
 
@@ -51,7 +51,7 @@ Short walk to the lake
 Photos with mountain reflections
 Canoe rental available (optional, CAD 35/hour)
 
-<img width="301" height="167" alt="image" src="https://github.com/user-attachments/assets/d888ffb3-4963-4498-9f8d-cde8e4c8770f" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/d888ffb3-4963-4498-9f8d-cde8e4c8770f" />
 
 
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
