@@ -29,9 +29,8 @@ Short walk: Wood Bison Trail (3 km loop)
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/eb14296a-8da6-49fd-a295-53ee2df5de81" />
 
 Evening:
-
-4:00pm - Travel to Jasper
 6:00pm - Arrival to Jasper
+
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper or find some cheaper accommodation in  [HINTON](https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)
 
 # **# DEN 4: JASPER - acclimatization**
