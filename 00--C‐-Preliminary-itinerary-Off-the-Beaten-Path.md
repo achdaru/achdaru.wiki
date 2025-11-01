@@ -5,14 +5,14 @@ NOTE: "Banff is a tourist trap, especially in the summer. Let's create an altern
 <img width="422" height="473" alt="image" src="https://github.com/user-attachments/assets/709136df-d411-4c76-bf65-08ee6f792336" />
 
 
-# DEN 1-2: WINNIPEG
+# **# DEN 1-2: WINNIPEG**
 📍 By Family
 
 Winnipeg sightseeing
 Human rights muzeum
 🏠 Accommodation: Winnipeg
 
-# DEN 3: WINNIPEG → EDMONTON → JASPER
+# **# DEN 3: WINNIPEG → EDMONTON → JASPER**
 ✈️🚗 Flight + 360 km (4h) + Elk Island NP
 
 7:00am - flight Winnipeg → **Edmonton **(2.5h let)
@@ -33,7 +33,7 @@ Evening:
 6:00pm - Arrival to Jasper
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper or find some cheaper accommodation in  [HINTON](https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)
 
-# DEN 4: JASPER - acclimatization
+# **# DEN 4: JASPER - acclimatization**
 🥾 MALIGNE CANYON + Pyramid Lake
 
 Morning 9:00am - MALIGNE CANYON [Maligne Canyon](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)
@@ -56,7 +56,7 @@ Canoe rental available (optional, CAD 35/hour)
 
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
-# DEN 5: JASPER - MALIGNE LAKE
+# **# DEN 5: JASPER - MALIGNE LAKE**
 
 🚗 96 km + 🥾 Hiking Morning:
 
@@ -76,6 +76,7 @@ Elevation: 495m
 Time : 4-5 hours
 Difficulty: Moderate-difficult
 Highlights: 360° view of Maligne Lake, alpine meadows, chance to see caribou!
+
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/013f180f-9241-407e-a064-09d45ab15cac" />
 
 
@@ -84,6 +85,7 @@ Length: 8.2 km loop
 Elevation: 460m
 Time: 3-4 hours
 Highlights: Alpine meadows, wildflowers (July-August)
+
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/19a13920-a21c-44cc-ba12-2bcf58927d29" />
 
 
@@ -95,7 +97,7 @@ Evening: 7:00pm - preparing for backpacking
 
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
-# DAY 6: JASPER - Easy hike
+# **# DAY 6: JASPER - Easy hike**
 
 🎒 Organization+ Easy hike
 
@@ -111,6 +113,7 @@ Afternoon:
 Five colorful lakes
 1.5-2 hours
 Easy, relaxing
+
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/2f6ab692-48ae-4722-a631-3aeb132a28c6" />
 
 Evening:
@@ -120,7 +123,7 @@ Evening:
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
 
-# DEN 7-8: BACKPACKING TRIP 🎒⛺
+# **# DEN 7-8: BACKPACKING TRIP 🎒⛺**
 
 ❓ Would you like to go backpacking? ☑️ Check onsite possibilities / weather condition ...
 
@@ -139,7 +142,7 @@ Returning the same way
 
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
-# DEN 9: JASPER → GOLDEN 🌟
+# **# DEN 9: JASPER → GOLDEN 🌟**
 🚗 230 km (3 hodiny) via Icefields Parkway START
 Ráno:
 7:00am - Check-out Jasper
@@ -210,7 +213,7 @@ Evening in Golden:
 🏠 Accommodation: Cabin /eg.  [Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)
 
 
-# DEN 10: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
+# **# DEN 10: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟**
 🥾 Lesser known, spectacular hiking!
 ## Morning- OPTION A: MOUNT BURGESS
 
@@ -250,194 +253,285 @@ Afternoon :
 
 🏠 Accommodation: Cabin /eg.  [Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)
 
-# DEN 11: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
-🚗 60 km do Yoho (ale návrat Golden)
-Celý den v Yoho, spát v Golden!
-Dopoledne:
+# **# DEN 11: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟**
+🚗 60 km to Yoho ( but return to Golden)
+Whole day in Yoho, overnight in Golden!
 
-8:00am - Jízda do Yoho NP
+**Morning**:
+
+8:00am - Travel to Yoho NP
 9:00am - EMERALD LAKE
 
-5.2 km easy loop
-Nebo půjčit kánoi (85 CAD) - WORTH IT!
-BEST TIME: Ráno = skoro sami!
+9:30am - [EMERALD LAKE LOOP](https://www.banfflakelouise.com/experiences/emerald-lake)
+> * 5.2 km around the lake
+> * Flat, easy 2 hours comfortably
+> * Incredible emerald color
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/2f305fac-02b6-49a3-81d5-921624e21b63" />
 
-Odpoledne:
+**Afternoon**:
 
-1:00pm - Jízda k Takakkaw Falls (30 min)
-2:00pm - ICELINE TRAIL (pokud jste ho ještě nedělali)
+1:00pm - Road to [Takakkaw Falls](https://www.banfflakelouise.com/experiences/takkakaw-falls)(30 min)
 
-Nebo YOHO VALLEY Trail (easy, 10 km)
-Point Lace Falls, Laughing Falls
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/62607f67-5f9e-4c17-97fe-69035b037b00" />
 
-Večer:
+2:00pm - ICELINE TRAIL or YOHO VALLEY Trail (easy, 10 km)
 
-5:00pm - Návrat Golden
+**Evening **:
+5:00pm - Return Golden
 
-# DEN 12: GOLDEN → FIELD → RADIUM 🌟
-🚗 130 km celkem (2.5h s Yoho zastávkami)
-Ráno v Yoho:
+🏠 Accommodation: Cabin /eg.  [Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)
+
+# **# DEN 12: GOLDEN → FIELD → RADIUM 🌟**
+🚗 130 km total (2.5h with Yoho stops)
 
 8:00am - Check-out Golden
-8:30am - Poslední Yoho aktivity:
+8:30am - Last Yoho aktivity:
 
 Natural Bridge (5 min stop)
-OPTIONAL: Pokud jste Iceline ještě nedělali, dnes!
+
+12:00pm - Road to FIELD, BC
+
+> * Smallest town in the NP (100 people!)
+> * Lunch: Truffle Pigs Bistro (AMAZING!)
+> * Cathedral Mountain Lodge (posh, but can see)
+> * 1 hour explore
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/ee48cc31-ae37-48f6-8a7e-2142604a595a" />
 
 
+Afternoon:
 
-Poledne:
-
-12:00pm - Jízda do FIELD, BC
-
-Nejmenší městečko v NP (100 lidí!)
-Lunch: Truffle Pigs Bistro (AMAZING!)
-Cathedral Mountain Lodge (posh, but can see)
-1 hodina explore
-
-
-
-Odpoledne:
-
-2:00pm - Jízda do Radium (80 km, 1h)
-3:00pm - Příjezd RADIUM HOT SPRINGS 🌟
+2:00pm - Drive to Radium (80 km, 1h)
+3:00pm - Arrive RADIUM HOT SPRINGS 🌟
 4:00pm - Check-in hotel
 5:00pm - RADIUM HOT SPRINGS POOLS!
 
-Vstup: 8.50 CAD
-38-40°C přírodní prameny
-MNOHEM KLIDNĚJŠÍ než Banff Upper Hot Springs!
-Locals spot, málo turistů
-2-3 hodiny relaxace
+> * 38-40°C natural springs
+> * MUCH QUIETER than Banff Upper Hot Springs!
+> * Locals spot, few tourists
+> * 2-3 hours of relaxation
 
-Večer:
-Accommodation:
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/94b8c206-b0a2-492b-9091-48e73d18ccf4" />
 
-Radium Resort (100-140 CAD) ⭐⭐⭐ Best!
-Prestige Radium Hot Springs (110-150 CAD)
-Best Western Radium (90-130 CAD)
+🏠Accommodation: eg.  [Gateway Mote](https://www.booking.com/Share-BcziXE)
 
-Daily Cost: 120 CAD hotel + 35 CAD food + 9 CAD hot springs = 164 CAD
+# **# DEN 13: RADIUM - KOOTENAY NP DAY 1 🌟**
 
-# DEN 13: RADIUM - KOOTENAY NP DAY 1 🌟
-🥾 PODCEŇOVANÝ PARK - málotouristů!
-Dopoledne:
+🥾 UNDERRATED PARK - few tourists
+**Morning**:
 
-8:00am - Jízda do Kootenay NP (20 min)
-8:30am - STANLEY GLACIER TRAIL
+8:00am - Road to Kootenay NP (20 min)
+8:30am -  [STANLEY GLACIER TRAI](https://www.banfflakelouise.com/experiences/stanley-glacier-trail)
 
-Délka: 8.8 km return
-Převýšení: 365m
-Čas: 3-4 hodiny
-HIGHLIGHT: Ledovec close-up, 2003 fire regeneration
-TURISTŮ: Skoro žádní! 🎉
+> * Length: 8.8 km return
+> * Elevation gain: 365m
+> * Time: 3-4 hours
+> * HIGHLIGHT: Glacier close-up, 2003 fire regeneration
+> * TURISTS: Almost none! 🎉
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/b2c8f9c5-6d05-428d-9f5c-65ce05bf0258" />
 
-Odpoledne:
+**Afternoon**:
 
-1:00pm - Oběd (piknik)
-2:00pm - MARBLE CANYON
+1:00pm - Lunch (piknik)
+2:00pm -  [MARBLE CANYON](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)
 
-1 km easy boardwalk
-Hluboký vápencový kaňon
-Tyrkysová voda
+> * 1 km easy boardwalk
+> * Deep limestone canyon
+> * Turquoise water
 
-3:00pm - PAINT POTS
-
-2 km return
-Oranžové minerální prameny
-Indigenous culturally important
-UNIKÁTNÍ!
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5851dd8d-9196-4787-ab71-6bd8702132a0" />
 
 
-Večer:
+3:00pm -  [PAINT POTS](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)
 
-5:00pm - Návrat Radium
-Volný večer, relaxace
-Možná druhá návštěva hot springs? 😊
+> * 2 km return
+> * Orange mineral springs
+> * Indigenous culturally important
+> * UNIQUE
 
-Accommodation: Radium Resort (100-140 CAD)
-Daily Cost: 120 CAD hotel + 30 CAD food = 150 CAD
+
+Evening:
+
+5:00pm - Return to Radium
+
+> * Free evening, relaxation
+> * Maybe a second visit to the hot springs? 😊
+
+🏠Accommodation: eg.  [Gateway Mote](https://www.booking.com/Share-BcziXE)
 
 # DEN 14: RADIUM - KOOTENAY & LAZY DAY 🌟
-🥾 Easy hiking + odpočinek
-Ráno:
+🥾 Easy hiking + relax
+Morning:
 
-Sleep in! (po 12 dnech intenzivního tripu)
-9:00am - Pozdní snídaně
+Sleep in! 
 
-Dopoledne - EASY HIKING:
+EASY HIKING:
 
-JUNIPER TRAIL (Radium)
+JUNIPER TRAIL (Radium) [JUNIPER TRAIL](https://adventuresofblondie.com/juniper-trail/)
 
-3.2 km loop
-Views na Columbia River valley
-Easy, locals trail
-1-2 hodiny
+> * 3.2 km loop
+> * Views na Columbia River valley
+> * Easy, locals trail
+> * 1-2 hodiny
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/e68f7290-6ee4-4e0b-8a17-440e12cd80c5" />
 
 
-Odpoledne:
+Afternoon:
 
 ## OPTION A: Lazy beach day
 
-Columbia Lake (15 min drive)
-Nejdelší wetland v Severní Americe
-Pláž, swim (teplá voda!)
-Piknik, relaxace
+> * Columbia Lake (15 min drive)
+> * Longest wetland in North America
+> * Beach, swim (warm water!)
+> * Picnic, relax
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/1645e368-3c37-4f41-803a-38d697eb6877" />
 
 
 ## OPTION B: Explore Panorama Resort area
-18 km from Radium
-Scenic drive
-Short hikes
+> * 18 km from Radium
+> * Scenic drive
+> * Short hikes
 
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/f986006b-3c4e-47ed-8b97-269535dddbd8" />
 
-## OPTION C: Downtown Radium
-Shopping, cafes
-Galleries
-Complete relaxace
-
-
-
-Večer:
-Hot springs večer
-Good dinner: The Springs Restaurant
-Sbalit pro Waterton zítra
-
-Accommodation: Radium Resort (100-140 CAD)
-Daily Cost: 120 CAD hotel + 35 CAD food = 155 CAD
+🏠Accommodation: eg.  [Gateway Mote](https://www.booking.com/Share-BcziXE)
 
 # DEN 15: RADIUM → WATERTON 🌟
-🚗 280 km (3.5 hodiny)
-Pokračování stejně jako původní itinerář
+🚗 280 km (3.5 hours)
+
 Route: Radium → Cranbrook → Fort Macleod → Waterton
 
-Beautiful scenic drive
-Landscape transformation
+> * Beautiful scenic drive
+> * Landscape transformation
 
-Accommodation: Waterton Lakes Lodge (120-160 CAD)
-
-NEBO Bayshore Inn (130-180 CAD)
-Vs. camping: Po 3 dnech hotelů pokračovat v komfortu!
+Accommodation: Waterton Townsite - ⛺ Campground
 
 
 # DEN 16: WATERTON LAKES NP
-Stejné jako původní - Crypt Lake Trail
-Accommodation: Waterton Lakes Lodge (120-160 CAD)
+🥾 Full day in the smallest but beautiful National Park! Morning - BIG HIKE
 
-# DEN 17: WATERTON → DRUMHELLER
-Stejné jako původní
-Accommodation:
+**OPTION A: [CRYPT LAKE](https://watertontourism.com/waterton-listing/crypt-lake/) ⭐⭐⭐⭐⭐ BEST HIKE IN CANADA!**
+* L> ength: 17.4 km return
+> * Elevation gain: 700m
+> * Time: 8-10 hours
+> * Difficulty: Strenuous SPECIAL:
+> * You need a boat shuttle! (28 CAD return)
+> * First loď: 8:30am nebo 9:00am
+> * Reservation : watertoncruise.com
 
-Drumheller Inn (90-130 CAD) - pohodlí!
-Vs. camping poslední 2 noci
+Highlights:
+
+> * Boat across Upper Waterton Lake
+> * Climb past waterfalls Tunnel through rock!
+> * Ladder
+> * Crypt Lake - cirque lake
+> * Border with USA (you can touch it!)
+> * Must have: Headlamp (the tunnel is dark)
+> * Reserve the boat IN ADVANCE!
+
+<img width="275" height="225" alt="image" src="https://github.com/user-attachments/assets/5cd5f750-5dc6-4eb3-b8de-ed50cc10a931" />
+
+
+## OPTION B: [BERTHA LAKE](https://watertontourism.com/waterton-listing/bertha-lake/)
+
+> * Length: 11.4 km return
+> * Elevation gain: 460m
+> * Time: 4-5 hours
+> * Difficulty: Moderate
+> * Beautiful alpine lake
+> * Popular but less extreme
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/16505fe4-fb54-466f-9353-26fa71125a58" />
+
+
+Afternoon 
+(Great for a shorter hike or if you still have energy after!): 
+
+2:00pm - [RED ROCK CANYON](https://watertontourism.com/waterton-listing/red-rock-canyon-parkway/)
+
+> * 15 km ride from townsite
+> * Red Rock Canyon Loop: 700m (15 min)
+> * Red argillite rocks
+> * Clear creek
+> * Easy, unique
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/f6872bc7-bcd5-4e88-94e6-fe02c4702493" />
+
+
+3:00pm - [CAMERON LAKE](https://watertontourism.com/waterton-listing/cameron-lakeshore/)
+
+> * 30-minute drive on scenic road
+> * At the border with the USA (Glacier NP)
+> * Walk along the shore
+> * Option to rent paddle boat (30 CAD/hour)
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/29b3a627-c7cc-4644-8a3e-a04c26688bd3" />
+
+
+**Evening**:
+
+6:00pm - Return to Townsite 8:00pm - Sunset walk lakeshore Packing
+
+Accommodation: Waterton Townsite - ⛺ Campground
+
+# DEN 17: WATERTON → Calgary
+
+Landscape transformation:
+
+Mountains → foothills → prairie → BADLANDS!
+Dramatic change of scenery
+
+**10:30am - HEAD-SMASHED-IN BUFFALO JUMP](https://headsmashedin.ca/) **
+
+> * UNESCO World Heritage Site
+> * 30 minutes from Waterton
+> * Indigenous history - buffalo hunting
+> * Museum: 12 CAD
+> * 1-hour visit
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/fde4b541-15d5-4ac4-9b8d-d6bc13e7e521" />
+
+
+12:00pm - FORT MACLEOD (lunch stop)
+
+> * Historic town Restaurants, gas station
 
 
 # DEN 18: DRUMHELLER
-Stejné - Royal Tyrrell Museum, Horsethief Canyon
-Accommodation: Drumheller Inn (90-130 CAD)
 
-# Den 19: Drumheller → Calgary
+2:00pm - DINOSAUR TRAIL scenic drive (48 km loop)
 
-Relaxační jízda
-Návštěva Calgary (pokud čas)
-Hotel u letiště
+## Horsethief Canyon Viewpoint [Horsethief Canyon Viewpoint ](https://www.travelalberta.com/listings/horsethief-canyon-1477)⭐⭐⭐⭐⭐
+
+> * 15 minutes walk
+> * SPECTACULAR views of the wilderness!
+> * Layered colors
+> * Orkney Viewpoint - panorama
+> * Hoodoos Trail - 20 min walk k bizarre rock formations
+> * Bleriot Ferry - free cable ferry across Red Deer River
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5bca5f36-c0cc-4c28-bc19-8a40f4181d6d" />
+
+
+🦕 Royal Tyrrell Museum [ROYAL TYRRELL MUSEUM ](https://www.tyrrellmuseum.com/)⭐⭐⭐⭐⭐
+
+> * One of the best dinosaur museums in the world!
+> * Admission: CAD 21/adult
+> * Plan on spending 3-4 hours!
+> * Main attractions:
+> * Dinosaur Hall (more than 40 assembled skeletons!)
+> * Alberta Cretaceous Garden
+> * T-Rex specimens
+> * Burgess Shale fossils
+> * Interactive exhibits
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/f01f8d5a-c1de-447b-92b1-6b2dae6d1a4a" />
+
+
+🏠Accommodation: hotel in Calgary
+
+# Den 19-20 :  Calgary
+
+🏠Accommodation: hotel in Calgary
+
