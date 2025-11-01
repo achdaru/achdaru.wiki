@@ -31,7 +31,7 @@
 ## Afternoon
 
 - 12:30pm - Driving
-- 1:30pm - [[ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)](https://parks.canada.ca/pn-np/ab/elkisland) (45 min from Edmonton)
+- 1:30pm - [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)(https://parks.canada.ca/pn-np/ab/elkisland) (45 min from Edmonton)
   - Break 1-2 hours
   - See bison and deer in the wild!
   - Short walk: Wood Bison Trail (3 km loop)
