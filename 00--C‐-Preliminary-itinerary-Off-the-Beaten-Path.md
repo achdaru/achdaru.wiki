@@ -1,5 +1,4 @@
-NOTE: "Banff je turistická past, zejména v létě. Pojďme vytvořit alternativní itinerář zaměřený na klidnější, autentičtější místa s hotely místo kempů"
-English version + odkazy - TBD
+NOTE: "Banff is a tourist trap, especially in the summer. Let's create an alternative itinerary focused on quieter, more authentic places with hotels instead of campgrounds"
 
 
 [MAP](https://mapy.com/s/buletatepo)
@@ -7,16 +6,32 @@ English version + odkazy - TBD
 
 
 # DEN 1-2: WINNIPEG
-Same as before
+📍 By Family
+
+Winnipeg sightseeing
+Human rights muzeum
+🏠 Accommodation: Winnipeg
 
 # DEN 3: WINNIPEG → EDMONTON → JASPER
-Stejné jako předtím
+✈️🚗 Flight + 360 km (4h) + Elk Island NP
 
-Let, auto, Elk Island NP
-Accommodation: Best Western Jasper Inn (120-150 CAD)
+7:00am - flight Winnipeg → **Edmonton **(2.5h let)
+10:30am - picking up a car at the airport Edmonton Airport
+Afternoon:
 
-Nebo Whistlers Inn (100-130 CAD)
-PROČ HOTEL: Po dlouhém dni cestování lépe než stan
+12:30pm - driving
+1:30pm - [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland) (45 min from Edmonton)
+break 1-2 hours
+See bison and deer in the wild!
+Short walk: Wood Bison Trail (3 km loop)
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/eb14296a-8da6-49fd-a295-53ee2df5de81" />
+
+Evening:
+
+4:00pm - Travel to Jasper
+6:00pm - Arrival to Jasper
+🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
 # DEN 4-8: JASPER (5 dní místo 6)
 Velmi podobné, ale zkráceno o 1 den
