@@ -31,60 +31,184 @@ Evening:
 
 4:00pm - Travel to Jasper
 6:00pm - Arrival to Jasper
+🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper or find some cheaper accommodation in  [HINTON](https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)
+
+# DEN 4: JASPER - acclimatization
+🥾 MALIGNE CANYON + Pyramid Lake
+
+Morning 9:00am - MALIGNE CANYON [Maligne Canyon](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)
+
+4 km loop over 6 bridges
+Deep 50m
+2-3 hours
+
+<img width="1370" height="800" alt="image" src="https://github.com/user-attachments/assets/09517b3f-9dca-46a4-b681-6150a7f5e10e" />
+
+Afternoon
+
+2:00pm - **PYRAMID & PATRICIA LAKES **(7 km from town)
+Short walk to the lake
+Photos with mountain reflections
+Canoe rental available (optional, CAD 35/hour)
+
+<img width="301" height="167" alt="image" src="https://github.com/user-attachments/assets/d888ffb3-4963-4498-9f8d-cde8e4c8770f" />
+
+
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
-# DEN 4-8: JASPER (5 dní místo 6)
-Velmi podobné, ale zkráceno o 1 den
-Den 4: Maligne Canyon, Pyramid Lake
+# DEN 5: JASPER - MALIGNE LAKE
+
+🚗 96 km + 🥾 Hiking Morning:
+
+7:00am - early wake up
+
+8:00am - Arriva MALIGNE [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)(48 km, 1h driving)
+
+The longest glacial lake in the Rockies
+
+<img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/107aad36-2307-4e5a-a1ef-51efd2c7b766" />
+
+HIKING OPTIONS (check onsite)
+
+OPTION A: BALD HILLS TRAIL [The Bald Hills hike](https://www.hikejasper.com/Hiking-Bald-Hills-in-Jasper.html) ⭐⭐⭐⭐⭐
+Length: 10.4 km return
+Elevation: 495m
+Time : 4-5 hours
+Difficulty: Moderate-difficult
+Highlights: 360° view of Maligne Lake, alpine meadows, chance to see caribou!
+<img width="304" height="166" alt="image" src="https://github.com/user-attachments/assets/013f180f-9241-407e-a064-09d45ab15cac" />
 
 
-Den 5: Maligne Lake, Bald Hills Trail
-Den 6: Příprava backpacking, Five Lakes
-Den 7-8: Skyline Trail backpacking (2 dny)
-Den 7: Backcountry camp
-Den 8: Návrat
-Hotel: Best Western Jasper Inn
+OPTION B: OPAL HILLS LOOP [The hike among Opal Hills](https://www.hikejasper.com/Hiking-Opal-Hills-in-Jasper.html)
+Length: 8.2 km loop
+Elevation: 460m
+Time: 3-4 hours
+Highlights: Alpine meadows, wildflowers (July-August)
+<img width="795" height="600" alt="image" src="https://github.com/user-attachments/assets/19a13920-a21c-44cc-ba12-2bcf58927d29" />
+
+
+Afternoon:
+
+1:30pm - picnic by the lake
+SPIRIT ISLAND boat cruise (OPTIONAL - 80 CAD)
+Evening: 7:00pm - preparing for backpacking
+
+🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
+
+# DAY 6: JASPER - Easy hike
+
+🎒 Organization+ Easy hike
+
+Morning:
+
+8:00am - Rest day before backpacking
+10:00am - Orgnization backpacking gear
+Afternoon:
+
+1:00pm - Easy hike: VALLEY OF THE FIVE LAKES [The Valley of the Five Lakes hike](https://www.hikejasper.com/Hiking-Valley-of-the-Five-Lakes-in-Jasper.html)
+
+4.5 km loop
+Five colorful lakes
+1.5-2 hours
+Easy, relaxing
+<img width="262" height="192" alt="image" src="https://github.com/user-attachments/assets/2f6ab692-48ae-4722-a631-3aeb132a28c6" />
+
+Evening:
+
+5:00pm - Shopping and packing
+8:00pm - Go to bed early!
+🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
+
+
+# DEN 7-8: BACKPACKING TRIP 🎒⛺
+
+❓ Would you like to go backpacking? ☑️ Check onsite possibilities / weather condition ...
+
+TONQUIN VALLEY [Tonquin Valley Trail](https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/tonquin)
+Day 1:
+
+Trailhead: Astoria River parking
+19 km to Amethyst Lakes
+450 m elevation gain
+Highlights: The Ramparts (dramatic peaks), turquoise lakes
+Camp by the lake Accommodation: ⛺ Backcountry campsite (10 CAD/person) Day 2:
+Exploring the surroundings in the morning
+Returning the same way
+19 km back
+<img width="2500" height="1666" alt="image" src="https://github.com/user-attachments/assets/5649b0fa-760a-48e0-97ac-8e0ac847ff1b" />
+
+🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
 # DEN 9: JASPER → GOLDEN 🌟
 🚗 230 km (3 hodiny) via Icefields Parkway START
 Ráno:
-
 7:00am - Check-out Jasper
-7:30am - START Icefields Parkway!
+7:30am - START [[Icefields Parkway](url)!](https://icefieldsparkway.com/)
 
 Zastávky (severní část):
 
-Athabasca Falls - 30 min
-Sunwapta Falls - 20 min
-Columbia Icefield viewpoint - 30 min (FREE views!)
-Big Bend - 10 min
-Weeping Wall - drive by
-12:00pm - Oběd u Saskatchewan Crossing
+## Athabasca Falls - 30 min
+8:00 a.m. - [ATHABASCA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/athabasca) (5 min from Jasper)
+> * Powerful waterfalls
+> * 30 min walk
+> * Multiple viewpoints
+<img width="271" height="186" alt="image" src="https://github.com/user-attachments/assets/b8387b14-d01f-417a-9834-72602d8356d6" />
 
-Odpoledne:
+*** 9:00am - [SUNWAPTA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)**
 
-1:00pm - Pokračování na jih
-2:00pm - Peyto Lake - 30 min (MUST!)
-2:45pm - Bow Lake - 20 min
-3:30pm - Odbočka na Trans-Canada Hwy 1 West
-4:30pm - Příjezd GOLDEN, BC 🌟
+> * 20 min stop
+> * Short trail to the lower waterfalls
+
+<img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/2f3c4008-cf9e-44ac-a63e-563d52ce777d" />
+
+
+## 10:00am - COLUMBIA ICEFIELD AREA [COLUMBIA ICEFIELD AREA](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)
+
+* > Athabasca Glacier viewpoint - FREE! (photos from the parking lot)
+> * ❌ SKIP Glacier Skywalk (35 CAD - not worth it)
+> * ❌ SKIP Ice Explorer (115 CAD - overpriced)
+
+<img width="286" height="176" alt="image" src="https://github.com/user-attachments/assets/7ed25c0d-3ce7-4f0f-8384-48cf7be990b0" />
+
+## 11:00am - BIG BEND
+
+> * Dramatic valley turnaround
+> * 5 min photo stop
+
+## 12:00pm - Lunch : SASKATCHEWAN RIVER CROSSING
+
+> * The only restaurant/shop on the route
+> * Or a picnic by the river
+
+Afternoon:
+
+## 2:00pm - [PEYTO LAKE VIEWPOINT](https://www.banfflakelouise.com/experiences/peyto-lake) ⭐⭐⭐⭐⭐ MUST-SEE!
+
+> * 15 min climb to the viewpoint
+> * The most photogenic lake in the Rockies
+> * Shaped like a wolf's head
+> * Incredible turquoise color
+> * 30 min here!
+<img width="301" height="167" alt="image" src="https://github.com/user-attachments/assets/cc9d5868-8c74-4f92-8eff-6bcf015aeaaf" />
+
+
+## 2:45pm - Bow Lake - 20 min
+> * Walk along the lake shore
+> * 20 minutes of relaxation
+
+<img width="277" height="182" alt="image" src="https://github.com/user-attachments/assets/0754740e-0a5e-4e5f-8a9b-34287258cbd2" />
+
+## 3:30pm - Odbočka na Trans-Canada Hwy 1 West
+## 4:30pm - Příjezd GOLDEN, BC 🌟[GOLDEN](https://www.tourismgolden.com/)
 
 Večer v Golden:
 
-Check-in hotel
-Explore downtown Golden - malé, autentické!
+> * Check-in hotel
+> * Explore downtown Golden - malé, autentické!
 
-11th Street (main street)
-Lokální restaurace: Whitetooth Bistro, Island Restaurant
-Brownie's Pub (locals hangout)
 
-Accommodation:
+🏠 Accommodation: Hotel 
 
-Prestige Inn Golden (110-140 CAD) ⭐⭐⭐
-Ramada Golden (100-130 CAD)
-Swiss Village Inn (90-120 CAD)
-
-Daily Cost: 120 CAD hotel + 40 CAD food + 30 CAD gas = 190 CAD
 
 # DEN 10: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
 🥾 Méně známé, spektakulární hiking!
