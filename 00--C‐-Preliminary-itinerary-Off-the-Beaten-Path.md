@@ -148,7 +148,7 @@
 
 # DEN 7-8: BACKPACKING TRIP 🎒⛺
 
-❓ Would you like to go backpacking? ☑️ Check onsite possibilities / weather condition...
+❓ Would you like to go backpacking? ☑️ Check onsite possibilities / weather condition...  -** I rather reject**
 
 ## TONQUIN VALLEY
 
@@ -177,7 +177,10 @@
 
 # DEN 9: JASPER → GOLDEN 🌟
 
-🚗 230 km (3 hours) via [Icefields Parkway](https://icefieldsparkway.com/) START
+🚗 230 km (3 hours) via [Icefields Parkway](https://icefieldsparkway.com/) 
+
+Note:   It is not possible to reach all the stops. They are only there as a choice.  
+I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with associated activities that are expensive and often overcrowded)
 
 ## Morning
 
@@ -265,7 +268,7 @@
 
 ## Morning
 
-### Option A: Mount Burgess
+### Option A: Mount Burgess (challenging, rather choose option B) 
 
 - Trailhead: 15 km from Golden
 - Length: 14 km return
@@ -477,7 +480,8 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 ## Morning - Big Hike
 
-### Option A: Crypt Lake ⭐⭐⭐⭐⭐ BEST HIKE IN CANADA!
+### Option A: Crypt Lake ⭐⭐⭐⭐⭐ BEST HIKE IN CANADA! 
+Note:  Challenging, logistically complicated, prefer option B
 
 [[CRYPT LAKE](https://watertontourism.com/waterton-listing/crypt-lake/)]
 - Length: 17.4 km return
@@ -574,11 +578,11 @@ Dramatic change of scenery
   - Historic town
   - Restaurants, gas station
 
+🏠 **Accommodation:** Hotel In calgary
 ---
 
-# DEN 18: DRUMHELLER
+# DEN 18: Calgary - DRUMHELLER - Calgary 
 
-## Afternoon
 
 ### Dinosaur Trail Scenic Drive
 
