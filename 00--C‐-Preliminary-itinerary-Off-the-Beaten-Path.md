@@ -7,7 +7,7 @@ English version + odkazy - TBD
 
 
 # DEN 1-2: WINNIPEG
-Stejné jako předtím
+Same as before
 
 # DEN 3: WINNIPEG → EDMONTON → JASPER
 Stejné jako předtím
