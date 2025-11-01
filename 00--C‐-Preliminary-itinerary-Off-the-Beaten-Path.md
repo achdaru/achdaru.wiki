@@ -76,7 +76,7 @@ Elevation: 495m
 Time : 4-5 hours
 Difficulty: Moderate-difficult
 Highlights: 360° view of Maligne Lake, alpine meadows, chance to see caribou!
-<img width="304" height="166" alt="image" src="https://github.com/user-attachments/assets/013f180f-9241-407e-a064-09d45ab15cac" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/013f180f-9241-407e-a064-09d45ab15cac" />
 
 
 OPTION B: OPAL HILLS LOOP [The hike among Opal Hills](https://www.hikejasper.com/Hiking-Opal-Hills-in-Jasper.html)
@@ -84,7 +84,7 @@ Length: 8.2 km loop
 Elevation: 460m
 Time: 3-4 hours
 Highlights: Alpine meadows, wildflowers (July-August)
-<img width="795" height="600" alt="image" src="https://github.com/user-attachments/assets/19a13920-a21c-44cc-ba12-2bcf58927d29" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/19a13920-a21c-44cc-ba12-2bcf58927d29" />
 
 
 Afternoon:
@@ -111,7 +111,7 @@ Afternoon:
 Five colorful lakes
 1.5-2 hours
 Easy, relaxing
-<img width="262" height="192" alt="image" src="https://github.com/user-attachments/assets/2f6ab692-48ae-4722-a631-3aeb132a28c6" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/2f6ab692-48ae-4722-a631-3aeb132a28c6" />
 
 Evening:
 
@@ -135,7 +135,7 @@ Camp by the lake Accommodation: ⛺ Backcountry campsite (10 CAD/person) Day 2:
 Exploring the surroundings in the morning
 Returning the same way
 19 km back
-<img width="2500" height="1666" alt="image" src="https://github.com/user-attachments/assets/5649b0fa-760a-48e0-97ac-8e0ac847ff1b" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5649b0fa-760a-48e0-97ac-8e0ac847ff1b" />
 
 🏠 Accommodation: Jasper e.g. Whistlers Campground, Jasper
 
@@ -152,14 +152,14 @@ Zastávky (severní část):
 > * Powerful waterfalls
 > * 30 min walk
 > * Multiple viewpoints
-<img width="271" height="186" alt="image" src="https://github.com/user-attachments/assets/b8387b14-d01f-417a-9834-72602d8356d6" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/b8387b14-d01f-417a-9834-72602d8356d6" />
 
 *** 9:00am - [SUNWAPTA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)**
 
 > * 20 min stop
 > * Short trail to the lower waterfalls
 
-<img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/2f3c4008-cf9e-44ac-a63e-563d52ce777d" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/2f3c4008-cf9e-44ac-a63e-563d52ce777d" />
 
 
 ## 10:00am - COLUMBIA ICEFIELD AREA [COLUMBIA ICEFIELD AREA](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)
@@ -168,7 +168,7 @@ Zastávky (severní část):
 > * ❌ SKIP Glacier Skywalk (35 CAD - not worth it)
 > * ❌ SKIP Ice Explorer (115 CAD - overpriced)
 
-<img width="286" height="176" alt="image" src="https://github.com/user-attachments/assets/7ed25c0d-3ce7-4f0f-8384-48cf7be990b0" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/7ed25c0d-3ce7-4f0f-8384-48cf7be990b0" />
 
 ## 11:00am - BIG BEND
 
@@ -189,63 +189,66 @@ Afternoon:
 > * Shaped like a wolf's head
 > * Incredible turquoise color
 > * 30 min here!
-<img width="301" height="167" alt="image" src="https://github.com/user-attachments/assets/cc9d5868-8c74-4f92-8eff-6bcf015aeaaf" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/cc9d5868-8c74-4f92-8eff-6bcf015aeaaf" />
 
 
 ## 2:45pm - Bow Lake - 20 min
 > * Walk along the lake shore
 > * 20 minutes of relaxation
 
-<img width="277" height="182" alt="image" src="https://github.com/user-attachments/assets/0754740e-0a5e-4e5f-8a9b-34287258cbd2" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/0754740e-0a5e-4e5f-8a9b-34287258cbd2" />
 
-## 3:30pm - Odbočka na Trans-Canada Hwy 1 West
-## 4:30pm - Příjezd GOLDEN, BC 🌟[GOLDEN](https://www.tourismgolden.com/)
+## 3:30pm - Turn away to Trans-Canada Hwy 1 West
+## 4:30pm - Arrival GOLDEN, BC 🌟[GOLDEN](https://www.tourismgolden.com/)
 
-Večer v Golden:
+Evening in Golden:
 
 > * Check-in hotel
-> * Explore downtown Golden - malé, autentické!
+> * Explore downtown Golden - small, authentic!
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/89d75117-3904-4677-8474-306bb117bfe4" />
 
-
-🏠 Accommodation: Hotel 
+🏠 Accommodation: Cabin /eg.  [Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)
 
 
 # DEN 10: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
-🥾 Méně známé, spektakulární hiking!
-## Dopoledne - OPTION A: MOUNT BURGESS
+🥾 Lesser known, spectacular hiking!
+## Morning- OPTION A: MOUNT BURGESS
 
-Trailhead: 15 km from Golden
-Délka: 14 km return
-Převýšení: 1,150m
-Čas: 6-8 hodin
-Obtížnost: Strenuous ALE málotouristů!
-Highlight: Burgess Shale fossils area, alpine views
-VS. Moraine Lake: Stejná krása, NULA turistů! 🎉
+> * Trailhead: 15 km from Golden
+> * Long : 14 km return
+> * Elevation : 1,150m
+> * Time: 6-8 hodin
+> * Obtížnost: Strenuous 
+> * Difficulty: Burgess Shale fossils area, alpine views
+> * VS. Moraine Lake: Same beauty, ZERO tourists!! 🎉
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/cc3d64e6-33d2-4590-8050-3bc54e4626ba" />
+
 
 ## OPTION B: WAPTA FALLS (easy day)
 
-Délka: 5 km return
-Čas: 1.5-2 hodiny
-Easy, krásný waterfall
-Pak odpoledne: Kicking Horse River walk
+> * Long: 5 km return
+> * Time: 1.5-2 hodiny
+> * Easy, nice waterfall
 
-Odpoledne (pokud energy):
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/0e72a24f-2d1a-45bb-a13a-07fbf821e500" />
 
-KICKING HORSE RIVER Trail
-10 km procházka podél řeky
-Locals spot, ZERO tourists
-Views na Purcell Mountains
+Afternoon :
 
-Večer:
-
-Golden Skybridge (optional, 40 CAD)
-
-Suspension bridges, views
-Nebo skip a ušetřit peníze
+## KICKING HORSE RIVER Trail
+> * 10 km river walk
+> * Locals spot, ZERO tourists
+> * Views of the Purcell Mountains
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/dcc89999-7f5f-40fa-83fe-0082cf906efb" />
 
 
-Accommodation: Prestige Inn Golden (110-140 CAD)
-Daily Cost: 120 CAD hotel + 35 CAD food = 155 CAD
+**Evening:**
+
+## Golden Skybridge (optional, 40 CAD)
+
+> * Suspension bridges, views
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/0e8ba5b8-52a2-4f02-8f10-5154d3e21399" />
+
+🏠 Accommodation: Cabin /eg.  [Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)
 
 # DEN 11: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
 🚗 60 km do Yoho (ale návrat Golden)
