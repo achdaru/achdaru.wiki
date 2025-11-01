@@ -8,8 +8,9 @@ NOTE: "Banff is a tourist trap, especially in the summer. Let's create an altern
 # **# DEN 1-2: WINNIPEG**
 📍 By Family
 
-Winnipeg sightseeing
-Human rights muzeum
+> * Winnipeg sightseeing
+> * Human rights muzeum
+
 🏠 Accommodation: Winnipeg
 
 # **# DEN 3: WINNIPEG → EDMONTON → JASPER**
