@@ -465,6 +465,7 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 - Beautiful scenic drive
 - Landscape transformation
+- Frank Slide Interpretive Centre [Frank Slide Interpretive Centre](https://frankslide.ca/)
 
 🏠 **Accommodation:** Waterton Townsite - ⛺ Campground
 
