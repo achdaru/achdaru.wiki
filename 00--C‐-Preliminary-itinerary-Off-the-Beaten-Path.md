@@ -31,7 +31,7 @@
 ## Afternoon
 
 - 12:30pm - Driving
-- 1:30pm - [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)(https://parks.canada.ca/pn-np/ab/elkisland) (45 min from Edmonton)
+- 1:30pm - [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)(45 min from Edmonton)
   - Break 1-2 hours
   - See bison and deer in the wild!
   - Short walk: Wood Bison Trail (3 km loop)
@@ -42,7 +42,7 @@
 
 - 6:00pm - Arrival to Jasper
 
-🏠 **Accommodation:** Jasper e.g. Whistlers Campground, Jasper or find some cheaper accommodation in [[HINTON](https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)](https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)
+🏠 **Accommodation:** Jasper e.g. Whistlers Campground, Jasper or find some cheaper accommodation in [[HINTON](https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)]
 
 ---
 
@@ -52,7 +52,7 @@
 
 ## Morning
 
-- 9:00am - [[MALIGNE CANYON](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)
+- 9:00am - [[MALIGNE CANYON](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)]
   - 4 km loop over 6 bridges
   - Deep 50m
   - 2-3 hours
@@ -86,7 +86,7 @@
 
 ### Hiking Options (check onsite)
 
-**OPTION A: BALD HILLS TRAIL** [[The Bald Hills hike](https://www.hikejasper.com/Hiking-Bald-Hills-in-Jasper.html)](https://www.hikejasper.com/Hiking-Bald-Hills-in-Jasper.html) ⭐⭐⭐⭐⭐
+**OPTION A: BALD HILLS TRAIL** [[The Bald Hills hike](https://www.hikejasper.com/Hiking-Bald-Hills-in-Jasper.html)]) ⭐⭐⭐⭐⭐
 
 - Length: 10.4 km return
 - Elevation: 495m
@@ -96,7 +96,7 @@
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/013f180f-9241-407e-a064-09d45ab15cac" />
 
-**OPTION B: OPAL HILLS LOOP** [[The hike among Opal Hills](https://www.hikejasper.com/Hiking-Opal-Hills-in-Jasper.html)](https://www.hikejasper.com/Hiking-Opal-Hills-in-Jasper.html)
+**OPTION B: OPAL HILLS LOOP** [[The hike among Opal Hills](https://www.hikejasper.com/Hiking-Opal-Hills-in-Jasper.html)])
 
 - Length: 8.2 km loop
 - Elevation: 460m
@@ -129,7 +129,7 @@
 
 ## Afternoon
 
-- 1:00pm - Easy hike: [[VALLEY OF THE FIVE LAKES](https://www.hikejasper.com/Hiking-Valley-of-the-Five-Lakes-in-Jasper.html)](https://www.hikejasper.com/Hiking-Valley-of-the-Five-Lakes-in-Jasper.html)
+- 1:00pm - Easy hike: [[VALLEY OF THE FIVE LAKES](https://www.hikejasper.com/Hiking-Valley-of-the-Five-Lakes-in-Jasper.html)]
   - 4.5 km loop
   - Five colorful lakes
   - 1.5-2 hours
@@ -152,7 +152,7 @@
 
 ## TONQUIN VALLEY
 
-[[Tonquin Valley Trail](https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/tonquin)](https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/tonquin)
+[[Tonquin Valley Trail](https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/tonquin)]
 
 ### Day 1
 
@@ -186,7 +186,7 @@
 
 ### Athabasca Falls - 30 min
 
-- 8:00am - [[ATHABASCA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/athabasca)](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/athabasca) (5 min from Jasper)
+- 8:00am - [[ATHABASCA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/athabasca)] (5 min from Jasper)
   - Powerful waterfalls
   - 30 min walk
   - Multiple viewpoints
@@ -195,7 +195,7 @@
 
 ### Sunwapta Falls
 
-- 9:00am - [[SUNWAPTA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)
+- 9:00am - [[SUNWAPTA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)]
   - 20 min stop
   - Short trail to the lower waterfalls
 
@@ -203,7 +203,7 @@
 
 ### Columbia Icefield Area
 
-- 10:00am - [[COLUMBIA ICEFIELD AREA](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)
+- 10:00am - [[COLUMBIA ICEFIELD AREA](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)]
   - Athabasca Glacier viewpoint - FREE! (photos from the parking lot)
   - ❌ SKIP Glacier Skywalk (35 CAD - not worth it)
   - ❌ SKIP Ice Explorer (115 CAD - overpriced)
@@ -226,7 +226,7 @@
 
 ### Peyto Lake Viewpoint
 
-- 2:00pm - [[PEYTO LAKE VIEWPOINT](https://www.banfflakelouise.com/experiences/peyto-lake)](https://www.banfflakelouise.com/experiences/peyto-lake) ⭐⭐⭐⭐⭐ MUST-SEE!
+- 2:00pm - [[PEYTO LAKE VIEWPOINT](https://www.banfflakelouise.com/experiences/peyto-lake) ⭐⭐⭐⭐⭐ MUST-SEE!
   - 15 min climb to the viewpoint
   - The most photogenic lake in the Rockies
   - Shaped like a wolf's head
@@ -246,7 +246,7 @@
 ### Arrival in Golden
 
 - 3:30pm - Turn away to Trans-Canada Hwy 1 West
-- 4:30pm - Arrival [[GOLDEN, BC](https://www.tourismgolden.com/)](https://www.tourismgolden.com/) 🌟
+- 4:30pm - Arrival [[GOLDEN, BC](https://www.tourismgolden.com/)] 🌟
 
 ## Evening in Golden
 
@@ -255,7 +255,7 @@
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/89d75117-3904-4677-8474-306bb117bfe4" />
 
-🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)](https://www.booking.com/Share-WJizSM)
+🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)]
 
 ---
 
@@ -303,7 +303,7 @@
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/0e8ba5b8-52a2-4f02-8f10-5154d3e21399" />
 
-🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)](https://www.booking.com/Share-WJizSM)
+🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)]
 
 ---
 
@@ -317,7 +317,7 @@ Whole day in Yoho, overnight in Golden!
 
 - 8:00am - Travel to Yoho NP
 - 9:00am - EMERALD LAKE
-- 9:30am - [[EMERALD LAKE LOOP](https://www.banfflakelouise.com/experiences/emerald-lake)](https://www.banfflakelouise.com/experiences/emerald-lake)
+- 9:30am - [[EMERALD LAKE LOOP](https://www.banfflakelouise.com/experiences/emerald-lake)]
   - 5.2 km around the lake
   - Flat, easy 2 hours comfortably
   - Incredible emerald color
@@ -326,7 +326,7 @@ Whole day in Yoho, overnight in Golden!
 
 ## Afternoon
 
-- 1:00pm - Road to [[Takakkaw Falls](https://www.banfflakelouise.com/experiences/takkakaw-falls)](https://www.banfflakelouise.com/experiences/takkakaw-falls) (30 min)
+- 1:00pm - Road to [[Takakkaw Falls](https://www.banfflakelouise.com/experiences/takkakaw-falls)] (30 min)
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/62607f67-5f9e-4c17-97fe-69035b037b00" />
 
@@ -336,7 +336,7 @@ Whole day in Yoho, overnight in Golden!
 
 - 5:00pm - Return Golden
 
-🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)](https://www.booking.com/Share-WJizSM)
+🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)]
 
 ---
 
@@ -369,7 +369,7 @@ Whole day in Yoho, overnight in Golden!
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/94b8c206-b0a2-492b-9091-48e73d18ccf4" />
 
-🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)](https://www.booking.com/Share-BcziXE)
+🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)]
 
 ---
 
@@ -380,7 +380,7 @@ Whole day in Yoho, overnight in Golden!
 ## Morning
 
 - 8:00am - Road to Kootenay NP (20 min)
-- 8:30am - [[STANLEY GLACIER TRAIL](https://www.banfflakelouise.com/experiences/stanley-glacier-trail)](https://www.banfflakelouise.com/experiences/stanley-glacier-trail)
+- 8:30am - [[STANLEY GLACIER TRAIL](https://www.banfflakelouise.com/experiences/stanley-glacier-trail)]
   - Length: 8.8 km return
   - Elevation gain: 365m
   - Time: 3-4 hours
@@ -392,14 +392,14 @@ Whole day in Yoho, overnight in Golden!
 ## Afternoon
 
 - 1:00pm - Lunch (picnic)
-- 2:00pm - [[MARBLE CANYON](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)
+- 2:00pm - [[MARBLE CANYON](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)]
   - 1 km easy boardwalk
   - Deep limestone canyon
   - Turquoise water
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5851dd8d-9196-4787-ab71-6bd8702132a0" />
 
-- 3:00pm - [[PAINT POTS](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)
+- 3:00pm - [[PAINT POTS](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)]
   - 2 km return
   - Orange mineral springs
   - Indigenous culturally important
@@ -411,7 +411,7 @@ Whole day in Yoho, overnight in Golden!
   - Free evening, relaxation
   - Maybe a second visit to the hot springs? 😊
 
-🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)](https://www.booking.com/Share-BcziXE)
+🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)]
 
 ---
 
@@ -425,7 +425,7 @@ Sleep in!
 
 ### Easy Hiking: Juniper Trail (Radium)
 
-[[JUNIPER TRAIL](https://adventuresofblondie.com/juniper-trail/)](https://adventuresofblondie.com/juniper-trail/)
+[[JUNIPER TRAIL](https://adventuresofblondie.com/juniper-trail/)]
 
 - 3.2 km loop
 - Views of Columbia River valley
@@ -453,7 +453,7 @@ Sleep in!
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/f986006b-3c4e-47ed-8b97-269535dddbd8" />
 
-🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)](https://www.booking.com/Share-BcziXE)
+🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)]
 
 ---
 
@@ -478,8 +478,7 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 ### Option A: Crypt Lake ⭐⭐⭐⭐⭐ BEST HIKE IN CANADA!
 
-[[CRYPT LAKE](https://watertontourism.com/waterton-listing/crypt-lake/)](https://watertontourism.com/waterton-listing/crypt-lake/)
-
+[[CRYPT LAKE](https://watertontourism.com/waterton-listing/crypt-lake/)]
 - Length: 17.4 km return
 - Elevation gain: 700m
 - Time: 8-10 hours
@@ -504,7 +503,7 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 ### Option B: Bertha Lake
 
-[[BERTHA LAKE](https://watertontourism.com/waterton-listing/bertha-lake/)](https://watertontourism.com/waterton-listing/bertha-lake/)
+[[BERTHA LAKE](https://watertontourism.com/waterton-listing/bertha-lake/)]
 
 - Length: 11.4 km return
 - Elevation gain: 460m
@@ -521,7 +520,7 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 ### Red Rock Canyon
 
-- 2:00pm - [[RED ROCK CANYON](https://watertontourism.com/waterton-listing/red-rock-canyon-parkway/)](https://watertontourism.com/waterton-listing/red-rock-canyon-parkway/)
+- 2:00pm - [[RED ROCK CANYON](https://watertontourism.com/waterton-listing/red-rock-canyon-parkway/)]
   - 15 km ride from townsite
   - Red Rock Canyon Loop: 700m (15 min)
   - Red argillite rocks
@@ -532,7 +531,7 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 ### Cameron Lake
 
-- 3:00pm - [[CAMERON LAKE](https://watertontourism.com/waterton-listing/cameron-lakeshore/)](https://watertontourism.com/waterton-listing/cameron-lakeshore/)
+- 3:00pm - [[CAMERON LAKE](https://watertontourism.com/waterton-listing/cameron-lakeshore/)]
   - 30-minute drive on scenic road
   - At the border with the USA (Glacier NP)
   - Walk along the shore
@@ -559,7 +558,7 @@ Dramatic change of scenery
 
 ### Head-Smashed-In Buffalo Jump
 
-- 10:30am - [[HEAD-SMASHED-IN BUFFALO JUMP](https://headsmashedin.ca/)](https://headsmashedin.ca/)
+- 10:30am - [[HEAD-SMASHED-IN BUFFALO JUMP](https://headsmashedin.ca/)]
   - UNESCO World Heritage Site
   - 30 minutes from Waterton
   - Indigenous history - buffalo hunting
@@ -586,8 +585,6 @@ Dramatic change of scenery
 
 ### [Horsethief Canyon Viewpoint](https://www.travelalberta.com/listings/horsethief-canyon-1477) ⭐⭐⭐⭐⭐
 
-[Horsethief Canyon Viewpoint](https://www.travelalberta.com/listings/horsethief-canyon-1477)
-
 - 15 minutes walk
 - SPECTACULAR views of the wilderness!
 - Layered colors
@@ -599,7 +596,7 @@ Dramatic change of scenery
 
 ### Royal Tyrrell Museum ⭐⭐⭐⭐⭐
 
-🦕 [[ROYAL TYRRELL MUSEUM](https://www.tyrrellmuseum.com/)](https://www.tyrrellmuseum.com/)
+🦕 [[ROYAL TYRRELL MUSEUM](https://www.tyrrellmuseum.com/)]
 
 - One of the best dinosaur museums in the world!
 - Admission: CAD 21/adult
