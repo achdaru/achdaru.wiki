@@ -19,34 +19,39 @@
 
 ---
 
-# DEN 3: WINNIPEG → EDMONTON → JASPER
+
+
+# DEN 3: WINNIPEG → EDMONTON
 
 ✈️🚗 Flight + 360 km (4h) + Elk Island NP
 
 ## Morning
 
 - 7:00am - Flight Winnipeg → **Edmonton** (2.5h let)
-- 10:30am - Picking up a car at the airport Edmonton Airport
+- 10:30am - Picking up a car at the airport Edmonton Airport + shopping 
 
 ## Afternoon
 
-- 12:30pm - Driving
-- 1:30pm - [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)(45 min from Edmonton)
+-- 1:30pm - [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)(45 min from Edmonton)
   - Break 1-2 hours
   - See bison and deer in the wild!
   - Short walk: Wood Bison Trail (3 km loop)
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/eb14296a-8da6-49fd-a295-53ee2df5de81" />
 
-## Evening
 
-- 6:00pm - Arrival to Jasper
 
-🏠 **Accommodation:** Jasper e.g. Whistlers Campground, Jasper or find some cheaper accommodation in [[HINTON](https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)]
+---
+# DEN 4: EDMONTON- JASPER
+
+driving from Edmonton to Jasper 
+
+
+🏠 **Accommodation:** Jasper e.g. Whistlers Campground, Jasper (https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)]
 
 ---
 
-# DEN 4: JASPER - ACCLIMATIZATION
+# DEN 5: JASPER - ACCLIMATIZATION
 
 🥾 Maligne Canyon + Pyramid Lake
 
@@ -72,7 +77,7 @@
 
 ---
 
-# DEN 5: JASPER - [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)
+# DEN 6: JASPER - [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)
 
 🚗 96 km + 🥾 Hiking
 
@@ -118,7 +123,7 @@
 
 ---
 
-# DEN 6: JASPER - EASY HIKE
+# DEN 7: JASPER - EASY HIKE
 
 🎒 Organization + Easy hike
 
@@ -146,7 +151,7 @@
 
 ---
 
-# DEN 7-8: BACKPACKING TRIP 🎒⛺
+# DEN 8-9: BACKPACKING TRIP 🎒⛺
 
 ❓ Would you like to go backpacking? ☑️ Check onsite possibilities / weather condition...  -** I rather reject**
 
@@ -175,7 +180,7 @@
 
 ---
 
-# DEN 9: JASPER → GOLDEN 🌟
+# DEN 10: JASPER → GOLDEN 🌟
 
 🚗 230 km (3 hours) via [Icefields Parkway](https://icefieldsparkway.com/) 
 
@@ -262,7 +267,7 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ---
 
-# DEN 10: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
+# DEN 11: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
 
 🥾 Lesser known, spectacular hiking!
 
@@ -310,7 +315,7 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ---
 
-# DEN 11: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
+# DEN 12: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
 
 🚗 60 km to Yoho (but return to Golden)
 
@@ -343,7 +348,7 @@ Whole day in Yoho, overnight in Golden!
 
 ---
 
-# DEN 12: GOLDEN → FIELD → RADIUM 🌟
+# DEN 13: GOLDEN → FIELD → RADIUM 🌟
 
 🚗 130 km total (2.5h with Yoho stops)
 
@@ -376,7 +381,7 @@ Whole day in Yoho, overnight in Golden!
 
 ---
 
-# DEN 13: RADIUM - KOOTENAY NP DAY 1 🌟
+# DEN 14: RADIUM - KOOTENAY NP DAY 1 🌟
 
 🥾 UNDERRATED PARK - few tourists
 
@@ -418,7 +423,7 @@ Whole day in Yoho, overnight in Golden!
 
 ---
 
-# DEN 14: RADIUM - KOOTENAY & LAZY DAY 🌟
+# DEN 15: RADIUM - KOOTENAY & LAZY DAY 🌟
 
 🥾 Easy hiking + relax
 
@@ -460,7 +465,7 @@ Sleep in!
 
 ---
 
-# DEN 15: RADIUM → WATERTON 🌟
+# DEN 16: RADIUM → WATERTON 🌟
 
 🚗 280 km (3.5 hours)
 
@@ -474,7 +479,7 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 ---
 
-# DEN 16: WATERTON LAKES NP
+# DEN 17: WATERTON LAKES NP
 
 🥾 Full day in the smallest but beautiful National Park!
 
@@ -554,7 +559,7 @@ Note:  Challenging, logistically complicated, prefer option B
 
 ---
 
-# DEN 17: WATERTON → CALGARY
+# DEN 18: WATERTON → CALGARY
 
 Landscape transformation: Mountains → foothills → prairie → BADLANDS!
 Dramatic change of scenery
@@ -581,7 +586,7 @@ Dramatic change of scenery
 🏠 **Accommodation:** Hotel In calgary
 ---
 
-# DEN 18: Calgary - DRUMHELLER - Calgary 
+# DEN 19: Calgary - DRUMHELLER - Calgary 
 
 
 ### Dinosaur Trail Scenic Drive
@@ -620,6 +625,6 @@ Dramatic change of scenery
 
 ---
 
-# DEN 19-20: CALGARY
+# DEN 20-21: CALGARY
 
 🏠 **Accommodation:** Hotel in Calgary
