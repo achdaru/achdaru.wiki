@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h3 data-path-to-node="2" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">📍 Přehled nocování (21 dní)</h3>
+<!--StartFragment--><html><head></head><body>
 Dny | Místo (Lokalita) | Počet nocí | Typ ubytování
 -- | -- | -- | --
 DEN 1–2 | Winnipeg | 2 noci | U rodiny
