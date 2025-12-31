@@ -610,7 +610,7 @@ Dramatic change of scenery
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5bca5f36-c0cc-4c28-bc19-8a40f4181d6d" />
 
 **###  [Horseshoe Canyon](https://www.kneehillcounty.com/2272/Horseshoe-Canyon)**
-<img width="1024" height="512" alt="image" src="https://github.com/user-attachments/assets/cf6019a4-da33-46e7-b7fb-5f525009cec2" />
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/cf6019a4-da33-46e7-b7fb-5f525009cec2" />
 
 
 ### Royal Tyrrell Museum ⭐⭐⭐⭐⭐
