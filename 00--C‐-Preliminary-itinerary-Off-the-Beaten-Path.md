@@ -332,6 +332,8 @@ Whole day in Yoho, overnight in Golden!
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/2f305fac-02b6-49a3-81d5-921624e21b63" />
 
+Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is already full of buses at 10:00 a.m. Be there at 7:30 a.m. or after 5:00 p.m.
+
 ## Afternoon
 
 - 1:00pm - Road to [[Takakkaw Falls](https://www.banfflakelouise.com/experiences/takkakaw-falls)] (30 min)
