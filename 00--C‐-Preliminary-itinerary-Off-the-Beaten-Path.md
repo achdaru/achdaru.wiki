@@ -230,6 +230,9 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
   - The only restaurant/shop on the route
   - Or a picnic by the river
 
+
+Mistaya Canyon Trail Head -  It's 10 minutes from the road and there are usually fewer people there than at Athabasca Falls.
+
 ## Afternoon
 
 ### Peyto Lake Viewpoint
