@@ -231,7 +231,10 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
   - Or a picnic by the river
 
 
-Mistaya Canyon Trail Head -  It's 10 minutes from the road and there are usually fewer people there than at Athabasca Falls.
+### Mistaya Canyon 
+ -  It's 10 minutes from the road and there are usually fewer people there than at Athabasca Falls.
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/06c0cd26-1b4e-4203-8d58-125479390fec" />
+
 
 ## Afternoon
 
