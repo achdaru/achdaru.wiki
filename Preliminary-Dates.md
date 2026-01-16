@@ -21,11 +21,11 @@
   <td>20.06.2025<br>21.06.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
-  <td>DEN 3: WINNIPEG → EDMONTON</td>
-  <td>25.06.2025</td>
-  <td>20.06.2025</td>
-  <td>21.06.2025</td>
-  <td>22.06.2025</td>
+  <td><strong>⭐ DEN 3: WINNIPEG → EDMONTON ⭐</strong></td>
+  <td><strong>25.06.2025</strong></td>
+  <td><strong>20.06.2025</strong></td>
+  <td><strong>21.06.2025</strong></td>
+  <td><strong>22.06.2025</strong></td>
 </tr>
 <tr>
   <td>DEN 4: Edmonton - JASPER</td>
@@ -133,11 +133,11 @@
   <td>08.07.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
-  <td>DEN 20: CALGARY</td>
-  <td>12.07.2025</td>
-  <td>07.07.2025</td>
-  <td>08.07.2025</td>
-  <td>09.07.2025</td>
+  <td><strong>⭐ DEN 20: CALGARY ⭐</strong></td>
+  <td><strong>12.07.2025</strong></td>
+  <td><strong>07.07.2025</strong></td>
+  <td><strong>08.07.2025</strong></td>
+  <td><strong>09.07.2025</strong></td>
 </tr>
 </table>
 
