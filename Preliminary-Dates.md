@@ -20,7 +20,7 @@
   <td>19.06.2025<br>20.06.2025</td>
   <td>20.06.2025<br>21.06.2025</td>
 </tr>
-<tr>
+<tr style="background-color: #ffeb9c;">
   <td>DEN 3: WINNIPEG → EDMONTON</td>
   <td>25.06.2025</td>
   <td>20.06.2025</td>
@@ -132,7 +132,7 @@
   <td>07.07.2025</td>
   <td>08.07.2025</td>
 </tr>
-<tr>
+<tr style="background-color: #ffeb9c;">
   <td>DEN 20: CALGARY</td>
   <td>12.07.2025</td>
   <td>07.07.2025</td>
@@ -143,4 +143,3 @@
 
 </body>
 </html>
-
