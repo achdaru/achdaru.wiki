@@ -21,42 +21,42 @@
   <td>20.06.2025<br>21.06.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
-  <td><strong>⭐ DEN 3: WINNIPEG → EDMONTON ⭐</strong></td>
+  <td><strong>⭐ DEN 3: WINNIPEG → EDMONTON ⭐ 🏙️</strong></td>
   <td><strong>25.06.2025</strong></td>
   <td><strong>20.06.2025</strong></td>
   <td><strong>21.06.2025</strong></td>
   <td><strong>22.06.2025</strong></td>
 </tr>
 <tr>
-  <td>DEN 4: Edmonton - JASPER</td>
+  <td>DEN 4: Edmonton - JASPER 🏔️</td>
   <td>26.06.2025</td>
   <td>21.06.2025</td>
   <td>22.06.2025</td>
   <td>23.06.2025</td>
 </tr>
 <tr>
-  <td>DEN 5: JASPER - ACCLIMATIZATION</td>
+  <td>DEN 5: JASPER - ACCLIMATIZATION 🏔️</td>
   <td>27.06.2025</td>
   <td>22.06.2025</td>
   <td>23.06.2025</td>
   <td>24.06.2025</td>
 </tr>
 <tr>
-  <td>DEN 6: JASPER - MALIGNE LAKE</td>
+  <td>DEN 6: JASPER - MALIGNE LAKE 🏔️</td>
   <td>28.06.2025</td>
   <td>23.06.2025</td>
   <td>24.06.2025</td>
   <td>25.06.2025</td>
 </tr>
 <tr>
-  <td>DEN 7: JASPER - EASY HIKE</td>
+  <td>DEN 7: JASPER - EASY HIKE🏔️</td>
   <td>29.06.2025</td>
   <td>24.06.2025</td>
   <td>25.06.2025</td>
   <td>26.06.2025</td>
 </tr>
 <tr>
-  <td>DEN 8-9: BACKPACKING TRIP JASPER 🎒⛺</td>
+  <td>DEN 8-9: BACKPACKING TRIP JASPER 🎒⛺ 🏔️</td>
   <td>30.06.2025<br>01.07.2025</td>
   <td>25.06.2025<br>26.06.2025</td>
   <td>26.06.2025<br>27.06.2025</td>
@@ -84,56 +84,56 @@
   <td>01.07.2025</td>
 </tr>
 <tr>
-  <td>DEN 13: GOLDEN → FIELD → RADIUM 🌟</td>
+  <td>DEN 13: GOLDEN → FIELD → RADIUM 💎</td>
   <td>05.07.2025</td>
   <td>30.06.2025</td>
   <td>01.07.2025</td>
   <td>02.07.2025</td>
 </tr>
 <tr>
-  <td>DEN 14: RADIUM - KOOTENAY NP DAY 1 🌟</td>
+  <td>DEN 14: RADIUM - KOOTENAY NP DAY 1 💎</td>
   <td>06.07.2025</td>
   <td>01.07.2025</td>
   <td>02.07.2025</td>
   <td>03.07.2025</td>
 </tr>
 <tr>
-  <td>DEN 15: RADIUM - KOOTENAY & LAZY DAY 🌟</td>
+  <td>DEN 15: RADIUM - KOOTENAY & LAZY DAY 💎</td>
   <td>07.07.2025</td>
   <td>02.07.2025</td>
   <td>03.07.2025</td>
   <td>04.07.2025</td>
 </tr>
 <tr>
-  <td>DEN 16: RADIUM → WATERTON 🌟</td>
+  <td>DEN 16: RADIUM → WATERTON 🌊</td>
   <td>08.07.2025</td>
   <td>03.07.2025</td>
   <td>04.07.2025</td>
   <td>05.07.2025</td>
 </tr>
 <tr>
-  <td>DEN 17: WATERTON LAKES NP</td>
+  <td>DEN 17: WATERTON LAKES NP 🌊</td>
   <td>09.07.2025</td>
   <td>04.07.2025</td>
   <td>05.07.2025</td>
   <td>06.07.2025</td>
 </tr>
 <tr>
-  <td>DEN 18: WATERTON → CALGARY</td>
+  <td>DEN 18: WATERTON → CALGARY  🏢</td>
   <td>10.07.2025</td>
   <td>05.07.2025</td>
   <td>06.07.2025</td>
   <td>07.07.2025</td>
 </tr>
 <tr>
-  <td>DEN 19: Calgary - DRUMHELLER - Calgary</td>
+  <td>DEN 19: Calgary - DRUMHELLER - Calgary 🏢</td>
   <td>11.07.2025</td>
   <td>06.07.2025</td>
   <td>07.07.2025</td>
   <td>08.07.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
-  <td><strong>⭐ DEN 20: CALGARY ⭐</strong></td>
+  <td><strong>⭐ DEN 20: CALGARY ⭐ 🏢</strong></td>
   <td><strong>12.07.2025</strong></td>
   <td><strong>07.07.2025</strong></td>
   <td><strong>08.07.2025</strong></td>
