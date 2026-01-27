@@ -10,7 +10,7 @@
   <th>DEN / AKTIVITA</th>
   <th>VARIANTA 1<br>DEN 3 = 25.06.</th>
   <th>VARIANTA 2<br>DEN 3 = 20.06.</th>
-  <th>VARIANTA 3<br>DEN 3 = 21.06.</th>
+  **<th>VARIANTA 3<br>DEN 3 = 21.06. / zvolena varianta</th>**
   <th>VARIANTA 4<br>DEN 3 = 22.06.</th>
 </tr>
 <tr>
