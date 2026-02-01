@@ -18,7 +18,7 @@
       <td>DAY 2: ✈️ Halifax, evening flight to Winnipeg</td>
       <td>17.06.2025</td>
       <td>🏨 Winnipeg</td>
-      <td>Flight ✈️ / City</td>
+      <td>Flight ✈️ / City🏙️</td>
     </tr>
     <tr>
       <td>DAY 3: WINNIPEG (Stay)</td>
