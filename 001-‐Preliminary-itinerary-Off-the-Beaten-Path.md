@@ -44,7 +44,7 @@ The times are only approximate, to make it clear that the activity takes place i
 driving from Edmonton to Jasper 
 
 
-🏠 **Accommodation:** Jasper e.g. Whistlers Campground, Jasper (https://maps.app.goo.gl/Vp2jdQrsJywXb9Ki6)]
+🏠 **Accommodation:** Jasper  [Whistlers Campground](https://maps.app.goo.gl/F3NF8jQdPm9qbqBi7)
 
 ---
 
