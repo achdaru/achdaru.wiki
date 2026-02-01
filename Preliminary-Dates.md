@@ -87,7 +87,7 @@
   <td>07.07.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
-  <td><strong> ✈️⭐ DAY 22: CALGARY ⭐  🏢</strong></td>
+  <td><strong> ✈️⭐ DAY 22:Flight from CALGARY to Prague ⭐  🏢</strong></td>
   <td><strong>08.07.2025</strong></td>
 </tr>
 </table>
