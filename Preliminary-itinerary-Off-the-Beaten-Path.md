@@ -54,7 +54,7 @@ driving from Edmonton to Jasper
 
 ## Morning
 
-- 9:00am - [[MALIGNE CANYON](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)]
+- [[MALIGNE CANYON](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/canyon-maligne)]
   - 4 km loop over 6 bridges
   - Deep 50m
   - 2-3 hours
@@ -63,7 +63,7 @@ driving from Edmonton to Jasper
 
 ## Afternoon
 
-- 2:00pm - **PYRAMID & PATRICIA LAKES** (7 km from town)
+ **PYRAMID & PATRICIA LAKES** (7 km from town)
   - Short walk to the lake
   - Photos with mountain reflections
   - Canoe rental available (optional, CAD 35/hour)
@@ -80,8 +80,8 @@ driving from Edmonton to Jasper
 
 ## Morning
 
-- 7:00am - Early wake up
-- 8:00am - Arrive [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne) (48 km, 1h driving)
+- Early wake up
+- Arrive [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne) (48 km, 1h driving)
   - The longest glacial lake in the Rockies
 
 <img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/107aad36-2307-4e5a-a1ef-51efd2c7b766" />
@@ -109,12 +109,12 @@ driving from Edmonton to Jasper
 
 ## Afternoon
 
-- 1:30pm - Picnic by the lake
+- Picnic by the lake
 - SPIRIT ISLAND boat cruise (OPTIONAL - 80 CAD)
 
 ## Evening
 
-- 7:00pm - Preparing for backpacking
+- Preparing for backpacking
 
 🏠 **Accommodation:** Jasper e.g. Whistlers Campground, Jasper
 
@@ -126,12 +126,12 @@ driving from Edmonton to Jasper
 
 ## Morning
 
-- 8:00am - Rest day before backpacking
-- 10:00am - Organization backpacking gear
+- Rest day before backpacking
+-  Organization backpacking gear
 
 ## Afternoon
 
-- 1:00pm - Easy hike: [[VALLEY OF THE FIVE LAKES](https://www.hikejasper.com/Hiking-Valley-of-the-Five-Lakes-in-Jasper.html)]
+- Easy hike: [[VALLEY OF THE FIVE LAKES](https://www.hikejasper.com/Hiking-Valley-of-the-Five-Lakes-in-Jasper.html)]
   - 4.5 km loop
   - Five colorful lakes
   - 1.5-2 hours
@@ -141,8 +141,7 @@ driving from Edmonton to Jasper
 
 ## Evening
 
-- 5:00pm - Shopping and packing
-- 8:00pm - Go to bed early!
+Go to bed early!
 
 🏠 **Accommodation:** Jasper e.g. Whistlers Campground, Jasper
 
@@ -186,12 +185,12 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ## Morning
 
-- 7:00am - Check-out Jasper
-- 7:30am - START [Icefields Parkway](https://icefieldsparkway.com/)
+- Check-out Jasper
+- START [Icefields Parkway](https://icefieldsparkway.com/)
 
 ### Athabasca Falls - 30 min
 
-- 8:00am - [[ATHABASCA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/athabasca)] (5 min from Jasper)
+- [[ATHABASCA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/athabasca)] (5 min from Jasper)
   - Powerful waterfalls
   - 30 min walk
   - Multiple viewpoints
@@ -200,7 +199,7 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ### Sunwapta Falls
 
-- 9:00am - [[SUNWAPTA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)]
+- [[SUNWAPTA FALLS](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/sunwapta)]
   - 20 min stop
   - Short trail to the lower waterfalls
 
@@ -208,7 +207,7 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ### Columbia Icefield Area
 
-- 10:00am - [[COLUMBIA ICEFIELD AREA](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)]
+- [[COLUMBIA ICEFIELD AREA](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca)]
   - Athabasca Glacier viewpoint - FREE! (photos from the parking lot)
   - ❌ SKIP Glacier Skywalk (35 CAD - not worth it)
   - ❌ SKIP Ice Explorer (115 CAD - overpriced)
@@ -217,13 +216,13 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ### Big Bend
 
-- 11:00am - BIG BEND
+- BIG BEND
   - Dramatic valley turnaround
   - 5 min photo stop
 
 ### Lunch Break
 
-- 12:00pm - SASKATCHEWAN RIVER CROSSING
+- SASKATCHEWAN RIVER CROSSING
   - The only restaurant/shop on the route
   - Or a picnic by the river
 
@@ -237,7 +236,7 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ### Peyto Lake Viewpoint
 
-- 2:00pm - [[PEYTO LAKE VIEWPOINT](https://www.banfflakelouise.com/experiences/peyto-lake) ⭐⭐⭐⭐⭐ MUST-SEE!
+- [[PEYTO LAKE VIEWPOINT](https://www.banfflakelouise.com/experiences/peyto-lake) ⭐⭐⭐⭐⭐ MUST-SEE!
   - 15 min climb to the viewpoint
   - The most photogenic lake in the Rockies
   - Shaped like a wolf's head
@@ -248,7 +247,7 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ### Bow Lake
 
-- 2:45pm - Bow Lake - 20 min
+- Bow Lake - 20 min
   - Walk along the lake shore
   - 20 minutes of relaxation
 
@@ -256,8 +255,7 @@ I suggest skipping some stops, like Sunwapta Falls and Columbia Icefield (with a
 
 ### Arrival in Golden
 
-- 3:30pm - Turn away to Trans-Canada Hwy 1 West
-- 4:30pm - Arrival [[GOLDEN, BC](https://www.tourismgolden.com/)] 🌟
+Arrival [[GOLDEN, BC](https://www.tourismgolden.com/)] 🌟
 
 ## Evening in Golden
 
@@ -326,9 +324,9 @@ Whole day in Yoho, overnight in Golden!
 
 ## Morning
 
-- 8:00am - Travel to Yoho NP
-- 9:00am - EMERALD LAKE
-- 9:30am - [[EMERALD LAKE LOOP](https://www.banfflakelouise.com/experiences/emerald-lake)]
+- Travel to Yoho NP
+- EMERALD LAKE
+- [[EMERALD LAKE LOOP](https://www.banfflakelouise.com/experiences/emerald-lake)]
   - 5.2 km around the lake
   - Flat, easy 2 hours comfortably
   - Incredible emerald color
@@ -339,15 +337,15 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ## Afternoon
 
-- 1:00pm - Road to [[Takakkaw Falls](https://www.banfflakelouise.com/experiences/takkakaw-falls)] (30 min)
+- Road to [[Takakkaw Falls](https://www.banfflakelouise.com/experiences/takkakaw-falls)] (30 min)
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/62607f67-5f9e-4c17-97fe-69035b037b00" />
 
-- 2:00pm - ICELINE TRAIL or YOHO VALLEY Trail (easy, 10 km)
+-  ICELINE TRAIL or YOHO VALLEY Trail (easy, 10 km)
 
 ## Evening
 
-- 5:00pm - Return Golden
+-  Return Golden
 
 🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)]
 
@@ -359,9 +357,9 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ## Morning
 
-- 8:00am - Check-out Golden
-- 8:30am - Last Yoho activity: Natural Bridge (5 min stop)
-- 12:00pm - Road to FIELD, BC
+- Check-out Golden
+- Last Yoho activity: Natural Bridge (5 min stop)
+-  Road to FIELD, BC
   - Smallest town in the NP (100 people!)
   - Lunch: Truffle Pigs Bistro (AMAZING!)
   - Cathedral Mountain Lodge (posh, but can see)
@@ -371,10 +369,10 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ## Afternoon
 
-- 2:00pm - Drive to Radium (80 km, 1h)
-- 3:00pm - Arrive RADIUM HOT SPRINGS 🌟
-- 4:00pm - Check-in hotel
-- 5:00pm - RADIUM HOT SPRINGS POOLS!
+- Drive to Radium (80 km, 1h)
+- Arrive RADIUM HOT SPRINGS 🌟
+-  Check-in hotel
+- RADIUM HOT SPRINGS POOLS!
   - 38-40°C natural springs
   - MUCH QUIETER than Banff Upper Hot Springs!
   - Locals spot, few tourists
@@ -392,8 +390,8 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ## Morning
 
-- 8:00am - Road to Kootenay NP (20 min)
-- 8:30am - [[STANLEY GLACIER TRAIL](https://www.banfflakelouise.com/experiences/stanley-glacier-trail)]
+- Road to Kootenay NP (20 min)
+-  [[STANLEY GLACIER TRAIL](https://www.banfflakelouise.com/experiences/stanley-glacier-trail)]
   - Length: 8.8 km return
   - Elevation gain: 365m
   - Time: 3-4 hours
@@ -404,15 +402,15 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ## Afternoon
 
-- 1:00pm - Lunch (picnic)
-- 2:00pm - [[MARBLE CANYON](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)]
+-  Lunch (picnic)
+-  [[MARBLE CANYON](https://parks.canada.ca/pn-np/bc/kootenay/activ/randonnee-hike/courte-short#marble)]
   - 1 km easy boardwalk
   - Deep limestone canyon
   - Turquoise water
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5851dd8d-9196-4787-ab71-6bd8702132a0" />
 
-- 3:00pm - [[PAINT POTS](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)]
+- [[PAINT POTS](https://parks.canada.ca/pn-np/bc/kootenay/activ/places)]
   - 2 km return
   - Orange mineral springs
   - Indigenous culturally important
@@ -420,7 +418,7 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ## Evening
 
-- 5:00pm - Return to Radium
+- Return to Radium
   - Free evening, relaxation
   - Maybe a second visit to the hot springs? 😊
 
@@ -535,7 +533,7 @@ Note:  Challenging, logistically complicated, prefer option B
 
 ### Red Rock Canyon
 
-- 2:00pm - [[RED ROCK CANYON](https://watertontourism.com/waterton-listing/red-rock-canyon-parkway/)]
+-  [[RED ROCK CANYON](https://watertontourism.com/waterton-listing/red-rock-canyon-parkway/)]
   - 15 km ride from townsite
   - Red Rock Canyon Loop: 700m (15 min)
   - Red argillite rocks
@@ -546,7 +544,7 @@ Note:  Challenging, logistically complicated, prefer option B
 
 ### Cameron Lake
 
-- 3:00pm - [[CAMERON LAKE](https://watertontourism.com/waterton-listing/cameron-lakeshore/)]
+- [[CAMERON LAKE](https://watertontourism.com/waterton-listing/cameron-lakeshore/)]
   - 30-minute drive on scenic road
   - At the border with the USA (Glacier NP)
   - Walk along the shore
@@ -556,9 +554,8 @@ Note:  Challenging, logistically complicated, prefer option B
 
 ## Evening
 
-- 6:00pm - Return to Townsite
-- 8:00pm - Sunset walk lakeshore
-- Packing
+-  Return to Townsite
+- Sunset walk lakeshore
 
 🏠 **Accommodation:** Waterton Townsite - ⛺ Campground
 
@@ -573,7 +570,7 @@ Dramatic change of scenery
 
 ### Head-Smashed-In Buffalo Jump
 
-- 10:30am - [[HEAD-SMASHED-IN BUFFALO JUMP](https://headsmashedin.ca/)]
+- [[HEAD-SMASHED-IN BUFFALO JUMP](https://headsmashedin.ca/)]
   - UNESCO World Heritage Site
   - 30 minutes from Waterton
   - Indigenous history - buffalo hunting
@@ -584,7 +581,7 @@ Dramatic change of scenery
 
 ### Fort Macleod (lunch stop)
 
-- 12:00pm - FORT MACLEOD
+-  FORT MACLEOD
   - Historic town
   - Restaurants, gas station
 
@@ -596,7 +593,7 @@ Dramatic change of scenery
 
 ### Dinosaur Trail Scenic Drive
 
-- 2:00pm - DINOSAUR TRAIL scenic drive (48 km loop)
+-  DINOSAUR TRAIL scenic drive (48 km loop)
 
 ### [Horsethief Canyon Viewpoint](https://www.travelalberta.com/listings/horsethief-canyon-1477) ⭐⭐⭐⭐⭐
 
