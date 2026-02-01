@@ -1,6 +1,7 @@
 # Canada Itinerary
 
 **NOTE:** "Banff is a tourist trap, especially in the summer. Let's create an alternative itinerary focused on quieter, more authentic places with hotels instead of campgrounds"
+The times are only approximate, to make it clear that the activity takes place in the morning or afternoon. 
 
 [[MAP](https://mapy.com/s/buletatepo)](https://mapy.com/s/buletatepo)
 
@@ -19,8 +20,6 @@
 
 ---
 
-
-
 # DEN 3: WINNIPEG → EDMONTON
 
 ✈️🚗 Flight + 360 km (4h) + Elk Island NP
@@ -38,8 +37,6 @@
   - Short walk: Wood Bison Trail (3 km loop)
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/eb14296a-8da6-49fd-a295-53ee2df5de81" />
-
-
 
 ---
 # DEN 4: EDMONTON- JASPER
