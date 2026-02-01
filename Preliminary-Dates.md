@@ -12,15 +12,15 @@
 </tr>
 <tr>
   <td>DAY 1: ✈️Departure from Prague, arrival in Halifax</td>
-  <td>17.06.2025</td>
+  <td>16.06.2025</td>
 </tr>
 <tr>
   <td>DAY 2: ✈️Halifax, evening flight to Winnipeg</td>
-  <td>18.06.2025</td>
+  <td>17.06.2025</td>
 </tr>
 <tr>
   <td>DAY 3, 4, 5: WINNIPEG (Stay)</td>
-  <td>19.06.2025<br>20.06.2025<br>21.06.2025</td>
+  <td>18.06.2025<br>19.06.2025<br>20.06.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
   <td><strong>⭐ ✈️FLIGHT WINNIPEG → EDMONTON ⭐ 🏙️</strong></td>
