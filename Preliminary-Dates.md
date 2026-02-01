@@ -15,8 +15,8 @@
 <tr>
   <th>DAY / ACTIVITY</th>
   <th>DATE</th>
-  <th>ACCOMMODATION (🏨 Hotel,⛺ Camp </th>
-  <th>PRIMARY ACTIVITY (🚗 long driving transfer,🥾 hiking/touristic, 🏙️ City  </th>
+  <th>ACCOMMODATION (🏨 Hotel,⛺ Camp) </th>
+  <th>PRIMARY ACTIVITY (🚗 long driving transfer,🥾 hiking/touristic, 🏙️ City)  </th>
 </tr>
 <tr>
   <td>DAY 1: ✈️ Departure from Prague, arrival in Halifax</td>
