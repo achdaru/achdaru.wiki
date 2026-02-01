@@ -9,7 +9,7 @@ The times are only approximate, to make it clear that the activity takes place i
 
 ---
 
-# DEN 1-2: WINNIPEG
+# DAY 1-2: WINNIPEG
 
 📍 By Family
 
@@ -20,7 +20,7 @@ The times are only approximate, to make it clear that the activity takes place i
 
 ---
 
-# DEN 3: WINNIPEG → EDMONTON
+# DAY  3: WINNIPEG → EDMONTON
 
 ✈️🚗 Flight + 360 km (4h) + Elk Island NP
 
@@ -39,7 +39,7 @@ The times are only approximate, to make it clear that the activity takes place i
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/eb14296a-8da6-49fd-a295-53ee2df5de81" />
 
 ---
-# DEN 4: EDMONTON- JASPER
+# DAY  4: EDMONTON- JASPER
 
 driving from Edmonton to Jasper 
 
@@ -48,7 +48,7 @@ driving from Edmonton to Jasper
 
 ---
 
-# DEN 5: JASPER - ACCLIMATIZATION
+# DAY 5: JASPER - ACCLIMATIZATION
 
 🥾 Maligne Canyon + Pyramid Lake
 
@@ -74,7 +74,7 @@ driving from Edmonton to Jasper
 
 ---
 
-# DEN 6: JASPER - [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)
+# DAY 6: JASPER - [MALIGNE LAKE](https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/lac-maligne)
 
 🚗 96 km + 🥾 Hiking
 
@@ -120,7 +120,7 @@ driving from Edmonton to Jasper
 
 ---
 
-# DEN 7: JASPER - EASY HIKE
+# DAY 7: JASPER - EASY HIKE
 
 🎒 Organization + Easy hike
 
@@ -147,7 +147,7 @@ Go to bed early!
 
 ---
 
-# DEN 8-9: BACKPACKING TRIP 🎒⛺
+# DAYS 8-9: BACKPACKING TRIP 🎒⛺
 
 ❓ Would you like to go backpacking? ☑️ Check onsite possibilities / weather condition...  -** I rather reject**
 
@@ -176,7 +176,7 @@ Go to bed early!
 
 ---
 
-# DEN 10: JASPER → GOLDEN 🌟
+# DAY 10: JASPER → GOLDEN 🌟
 
 🚗 230 km (3 hours) via [Icefields Parkway](https://icefieldsparkway.com/) 
 
@@ -268,7 +268,7 @@ Arrival [[GOLDEN, BC](https://www.tourismgolden.com/)] 🌟
 
 ---
 
-# DEN 11: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
+# DAY 11: GOLDEN - KICKING HORSE & BURGESS SHALE 🌟
 
 🥾 Lesser known, spectacular hiking!
 
@@ -316,7 +316,7 @@ Arrival [[GOLDEN, BC](https://www.tourismgolden.com/)] 🌟
 
 ---
 
-# DEN 12: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
+# DAY 12: GOLDEN - EMERALD LAKE & TAKAKKAW 🌟
 
 🚗 60 km to Yoho (but return to Golden)
 
@@ -351,7 +351,7 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ---
 
-# DEN 13: GOLDEN → FIELD → RADIUM 🌟
+# DAY 13: GOLDEN → FIELD → RADIUM 🌟
 
 🚗 130 km total (2.5h with Yoho stops)
 
@@ -384,7 +384,7 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ---
 
-# DEN 14: RADIUM - KOOTENAY NP DAY 1 🌟
+# DAY 14: RADIUM - KOOTENAY NP DAY 1 🌟
 
 🥾 UNDERRATED PARK - few tourists
 
@@ -426,7 +426,7 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ---
 
-# DEN 15: RADIUM - KOOTENAY & LAZY DAY 🌟
+# DAY 15: RADIUM - KOOTENAY & LAZY DAY 🌟
 
 🥾 Easy hiking + relax
 
@@ -468,7 +468,7 @@ Sleep in!
 
 ---
 
-# DEN 16: RADIUM → WATERTON 🌟
+# DAY 16: RADIUM → WATERTON 🌟
 
 🚗 280 km (3.5 hours)
 
@@ -482,7 +482,7 @@ Route: Radium → Cranbrook → Fort Macleod → Waterton
 
 ---
 
-# DEN 17: WATERTON LAKES NP
+# DAY 17: WATERTON LAKES NP
 
 🥾 Full day in the smallest but beautiful National Park!
 
@@ -561,7 +561,7 @@ Note:  Challenging, logistically complicated, prefer option B
 
 ---
 
-# DEN 18: WATERTON → CALGARY
+# DAY 18: WATERTON → CALGARY
 
 Landscape transformation: Mountains → foothills → prairie → BADLANDS!
 Dramatic change of scenery
@@ -588,7 +588,7 @@ Dramatic change of scenery
 🏠 **Accommodation:** Hotel In calgary
 ---
 
-# DEN 19: Calgary - DRUMHELLER - Calgary 
+# DAY 19: Calgary - DRUMHELLER - Calgary 
 
 
 ### Dinosaur Trail Scenic Drive
@@ -631,6 +631,6 @@ Dramatic change of scenery
 
 ---
 
-# DEN 20-21: CALGARY
+# DAY 20-21: CALGARY
 
 🏠 **Accommodation:** Hotel in Calgary
