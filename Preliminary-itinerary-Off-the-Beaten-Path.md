@@ -26,12 +26,12 @@ The times are only approximate, to make it clear that the activity takes place i
 
 ## Morning
 
-- 7:00am - Flight Winnipeg → **Edmonton** (2.5h let)
-- 10:30am - Picking up a car at the airport Edmonton Airport + shopping 
+-  Flight Winnipeg → **Edmonton** (2.5h let)
+-  Picking up a car at the airport Edmonton Airport + shopping 
 
 ## Afternoon
 
--- 1:30pm - [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)(45 min from Edmonton)
+--  [ELK ISLAND NATIONAL PARK](https://parks.canada.ca/pn-np/ab/elkisland)(45 min from Edmonton)
   - Break 1-2 hours
   - See bison and deer in the wild!
   - Short walk: Wood Bison Trail (3 km loop)
