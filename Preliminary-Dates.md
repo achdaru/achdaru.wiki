@@ -11,11 +11,11 @@
   <th>OPTION 3 (Selected)</th>
 </tr>
 <tr>
-  <td>DAY 1: Departure from Prague, arrival in Halifax</td>
+  <td>DAY 1: ✈️Departure from Prague, arrival in Halifax</td>
   <td>17.06.2025</td>
 </tr>
 <tr>
-  <td>DAY 2: Halifax, evening flight to Winnipeg</td>
+  <td>DAY 2: ✈️Halifax, evening flight to Winnipeg</td>
   <td>18.06.2025</td>
 </tr>
 <tr>
@@ -23,7 +23,7 @@
   <td>19.06.2025<br>20.06.2025<br>21.06.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
-  <td><strong>⭐ FLIGHT WINNIPEG → EDMONTON ⭐ 🏙️</strong></td>
+  <td><strong>⭐ ✈️FLIGHT WINNIPEG → EDMONTON ⭐ 🏙️</strong></td>
   <td><strong>21.06.2025</strong></td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
   <td>07.07.2025</td>
 </tr>
 <tr style="background-color: #ffeb9c;">
-  <td><strong>⭐ DAY 22: CALGARY ⭐ 🏢</strong></td>
+  <td><strong> ✈️⭐ DAY 22: CALGARY ⭐  🏢</strong></td>
   <td><strong>08.07.2025</strong></td>
 </tr>
 </table>
