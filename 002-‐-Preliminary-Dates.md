@@ -1,215 +1,28 @@
-<table border="1" cellpadding="8" cellspacing="0" style="width: 100%; font-family: Arial, sans-serif; border-collapse: collapse;">
-  <thead>
-    <tr style="background-color: #f2f2f2;">
-      <th align="left" style="width: 25%;">DAY / ACTIVITY</th>
-      <th align="left">DATE</th>
-      <th align="left">ACCOMMODATION</th>
-      <th align="left">PRIMARY ACTIVITY</th>
-      <th align="left" style="background-color: #e8f4fd;">DETAILS & NOTES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>DAY 1: ✈️ Prague → Halifax</td>
-      <td>16.06.2025</td>
-      <td>🏨 Halifax</td>
-      <td>Flight ✈️</td>
-      <td>---</td>
-    </tr>
-    <tr>
-      <td>DAY 2: ✈️ Halifax → Winnipeg</td>
-      <td>17.06.2025</td>
-      <td>🏨 Winnipeg</td>
-      <td>Flight ✈️ / City 🏙️</td>
-      <td>
-        - Maritime Museum of the Atlantic<br>
-        - Sightseeing
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 3: WINNIPEG</td>
-      <td>18.06.2025</td>
-      <td>🏨 Winnipeg</td>
-      <td>City 🏙️</td>
-      <td>- Sightseeing</td>
-    </tr>
-    <tr>
-      <td>DAY 4: WINNIPEG</td>
-      <td>19.06.2025</td>
-      <td>🏨 Winnipeg</td>
-      <td>City 🏙️</td>
-      <td>- Sightseeing</td>
-    </tr>
-    <tr>
-      <td>DAY 5: WINNIPEG</td>
-      <td>20.06.2025</td>
-      <td>🏨 Winnipeg</td>
-      <td>City 🏙️</td>
-      <td>- Sightseeing</td>
-    </tr>
-    <tr style="background-color: #ffeb9c; font-weight: bold;">
-      <td>DAY 6 ⭐ WINNIPEG → EDMONTON ⭐</td>
-      <td>21.06.2025</td>
-      <td>🏨 Edmonton</td>
-      <td>Flight ✈️</td>
-      <td>- Elk Island National Park</td>
-    </tr>
-    <tr>
-      <td>DAY 7: 🚗 Edmonton → JASPER</td>
-      <td>22.06.2025</td>
-      <td>⛺ Jasper</td>
-      <td>Car 🚗</td>
-      <td>---</td>
-    </tr>
-    <tr>
-      <td>DAY 8: 🥾 JASPER - ACCLIMATIZATION</td>
-      <td>23.06.2025</td>
-      <td>⛺ Jasper</td>
-      <td>Hiking 🥾</td>
-      <td>
-        - Maligne Canyon<br>
-        - Pyramid & Patricia Lakes
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 9: 🥾 JASPER - MALIGNE LAKE</td>
-      <td>24.06.2025</td>
-      <td>⛺ Jasper</td>
-      <td>Hiking 🥾</td>
-      <td>
-        - Maligne Lake<br>
-        - Bald Hills Trail OR Opal Hills Loop
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 10: 🥾 JASPER - EASY HIKE</td>
-      <td>25.06.2025</td>
-      <td>⛺ Jasper</td>
-      <td>Hiking 🥾</td>
-      <td>- Valley of the Five Lakes</td>
-    </tr>
-    <tr>
-      <td>DAY 11: 🥾 BACKPACKING TRIP</td>
-      <td>26.06.2025</td>
-      <td>⛺ Backcountry</td>
-      <td>Backpacking 🎒</td>
-      <td>- Backpacking Trip (Day 1)</td>
-    </tr>
-    <tr>
-      <td>DAY 12: 🥾 BACKPACKING TRIP</td>
-      <td>27.06.2025</td>
-      <td>⛺ Jasper</td>
-      <td>Backpacking 🎒</td>
-      <td>- Backpacking Trip (Day 2)</td>
-    </tr>
-    <tr>
-      <td>DAY 13: 🚗 JASPER → GOLDEN</td>
-      <td>28.06.2025</td>
-      <td>🏨/⛺ Golden</td>
-      <td>Car 🚗</td>
-      <td>
-        - Athabasca & Sunwapta Falls<br>
-        - Columbia Icefield Area<br>
-        - Saskatchewan River Crossing<br>
-        - Mistaya Canyon, Peyto Lake, Bow Lake
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 14: 🥾 GOLDEN - YOHO NP</td>
-      <td>29.06.2025</td>
-      <td>🏨/⛺ Golden</td>
-      <td>Hiking 🥾</td>
-      <td>
-        - Burgess Shale (Mount Burgess)<br>
-        - OR Wapta Falls, Golden Skybridge, Kicking Horse River Trail
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 15: 🥾 GOLDEN - YOHO NP</td>
-      <td>30.06.2025</td>
-      <td>🏨/⛺ Golden</td>
-      <td>Hiking 🥾</td>
-      <td>
-        - Emerald Lake<br>
-        - Takakkaw Falls
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 16: 🚗 GOLDEN → RADIUM</td>
-      <td>01.07.2025</td>
-      <td>🏨 Radium Hot Springs</td>
-      <td>Car 🚗</td>
-      <td>
-        - Natural Bridge<br>
-        - Field<br>
-        - Radium Hot Springs
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 17: 🥾 RADIUM - KOOTENAY NP</td>
-      <td>02.07.2025</td>
-      <td>🏨 Radium Hot Springs</td>
-      <td>Hiking 🥾</td>
-      <td>
-        - Stanley Glacier Trail<br>
-        - Marble Canyon<br>
-        - Paint Pots
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 18: 🥾 RADIUM - KOOTENAY</td>
-      <td>03.07.2025</td>
-      <td>🏨 Radium Hot Springs</td>
-      <td>Hiking 🥾</td>
-      <td>- Juniper Trail</td>
-    </tr>
-    <tr>
-      <td>DAY 19: 🚗 RADIUM → WATERTON</td>
-      <td>04.07.2025</td>
-      <td>⛺ Waterton</td>
-      <td>Car 🚗</td>
-      <td>
-        - Cranbrook<br>
-        - Frank Slide Interpretive Centre
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 20: 🥾 WATERTON LAKES NP</td>
-      <td>05.07.2025</td>
-      <td>⛺ Waterton</td>
-      <td>Hiking 🥾</td>
-      <td>
-        - Crypt Lake OR Bertha Lake<br>
-        - Red Rock Canyon, Cameron Lake
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 21: 🚗 WATERTON → CALGARY</td>
-      <td>06.07.2025</td>
-      <td>🏨 Calgary</td>
-      <td>Car 🚗</td>
-      <td>
-        - Head-Smashed-In Buffalo Jump<br>
-        - Fort Macleod
-      </td>
-    </tr>
-    <tr>
-      <td>DAY 22: 🚗 CALGARY - DRUMHELLER</td>
-      <td>07.07.2025</td>
-      <td>🏨 Calgary</td>
-      <td>Sightseeing</td>
-      <td>
-        - Dinosaur Trail Scenic Drive<br>
-        - Horsethief & Horseshoe Canyon<br>
-        - Royal Tyrrell Museum
-      </td>
-    </tr>
-    <tr style="background-color: #ffeb9c; font-weight: bold;">
-      <td>✈️ ⭐ DAY 23: Calgary → Prague ⭐</td>
-      <td>08.07.2025</td>
-      <td>✈️ Onboard</td>
-      <td>Flight ✈️</td>
-      <td>- Calgary City / Departure</td>
-    </tr>
-  </tbody>
-</table>
+## 🇨🇦 Travel Itinerary - Canada 2025
+
+| DAY / ACTIVITY | DATE | ACCOMMODATION | PRIMARY ACTIVITY | DETAILS & NOTES |
+| :--- | :--- | :--- | :--- | :--- |
+| **DAY 1:** ✈️ Prague → Halifax | 16.06.2025 | 🏨 Halifax | Flight ✈️ | --- |
+| **DAY 2:** ✈️ Halifax → Winnipeg | 17.06.2025 | 🏨 Winnipeg | Flight ✈️ / City 🏙️ | Maritime Museum of the Atlantic, Sightseeing |
+| **DAY 3:** WINNIPEG | 18.06.2025 | 🏨 Winnipeg | City 🏙️ | Sightseeing |
+| **DAY 4:** WINNIPEG | 19.06.2025 | 🏨 Winnipeg | City 🏙️ | Sightseeing |
+| **DAY 5:** WINNIPEG | 20.06.2025 | 🏨 Winnipeg | City 🏙️ | Sightseeing |
+| **DAY 6: ⭐ WINNIPEG → EDMONTON ⭐** | 21.06.2025 | 🏨 Edmonton | Flight ✈️ | Elk Island National Park |
+| **DAY 7:** 🚗 Edmonton → JASPER | 22.06.2025 | ⛺ Jasper (camp reservation) | Car 🚗 | --- |
+| **DAY 8:** 🥾 JASPER - ACCLIMATIZATION | 23.06.2025 | ⛺ Jasper (camp reservation)  | Hiking 🥾 | Maligne Canyon, Pyramid & Patricia Lakes |
+| **DAY 9:** 🥾 JASPER - MALIGNE LAKE | 24.06.2025 | ⛺ Jasper (camp reservation)  | Hiking 🥾 | Maligne Lake, Bald Hills Trail OR Opal Hills Loop |
+| **DAY 10:** 🥾 JASPER - EASY HIKE | 25.06.2025 | ⛺ Jasper (camp reservation)  | Hiking 🥾 | Valley of the Five Lakes |
+| **DAY 11:** 🥾 BACKPACKING TRIP | 26.06.2025 | ⛺ Backcountry (TBD)  (camp reservation)| Backpacking   🎒 | Backpacking Trip (Day 1) |
+| **DAY 12:** 🥾 BACKPACKING TRIP | 27.06.2025 | ⛺ Jasper (camp reservation) | Backpacking 🎒 | Backpacking Trip (Day 2) |
+| **DAY 13:** 🚗 JASPER → GOLDEN | 28.06.2025 | 🏨/⛺ Golden | Car 🚗 | Athabasca & Sunwapta Falls, Columbia Icefield, Peyto Lake, Bow Lake |
+| **DAY 14:** 🥾 GOLDEN - YOHO NP | 29.06.2025 | 🏨/⛺ Golden | Hiking 🥾 | Burgess Shale (Mount Burgess) OR Wapta Falls |
+| **DAY 15:** 🥾 GOLDEN - YOHO NP | 30.06.2025 | 🏨/⛺ Golden | Hiking 🥾 | Emerald Lake, Takakkaw Falls |
+| **DAY 16:** 🥾 GOLDEN - EXTRA DAY | 01.07.2025 | 🏨/⛺ Golden | Hiking/Rest 🥾 | **Added Day:** Local exploration, Glacier NP or Rest |
+| **DAY 17:** 🚗 GOLDEN → RADIUM | 02.07.2025 | 🏨 Radium Hot Springs | Car 🚗 | Natural Bridge, Field, Radium Hot Springs |
+| **DAY 18:** 🥾 RADIUM - KOOTENAY NP | 03.07.2025 | 🏨 Radium Hot Springs | Hiking 🥾 | Stanley Glacier Trail, Marble Canyon, Paint Pots |
+| **DAY 19:** 🥾 RADIUM - KOOTENAY | 04.07.2025 | 🏨 Radium Hot Springs | Hiking 🥾 | Juniper Trail |
+| **DAY 20:** 🚗 RADIUM → WATERTON | 05.07.2025 | ⛺ Waterton  (camp reservation) | Car 🚗 | Cranbrook, Frank Slide Interpretive Centre |
+| **DAY 21:** 🥾 WATERTON LAKES NP | 06.07.2025 | ⛺ Waterton (camp reservation) | Hiking 🥾 | Crypt Lake OR Bertha Lake, Red Rock Canyon |
+| **DAY 22:** 🚗 WATERTON → CALGARY | 07.07.2025 | 🏨 Calgary | Car 🚗 | Head-Smashed-In Buffalo Jump, Fort Macleod |
+| **DAY 23:** 🚗 CALGARY - DRUMHELLER | 08.07.2025 | 🏨 Calgary | Sightseeing | Dinosaur Trail Scenic Drive, Royal Tyrrell Museum |
+| **DAY 24: ⭐ CALGARY → PRAGUE ⭐** | 09.07.2025 | ✈️ Onboard | Flight ✈️ | Calgary City / Departure |
