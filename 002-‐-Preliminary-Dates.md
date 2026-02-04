@@ -1,6 +1,6 @@
 ## 🇨🇦 Travel Itinerary - Canada 2025
 
-| DAY / ACTIVITY | DATE | ACCOMMODATION     (🏨 Hotel/ ⛺ camp)| PRIMARY ACTIVITY | DETAILS & NOTES |
+| DAY / ACTIVITY | DATE | ACCOMMODATION            (🏨 Hotel/ ⛺ camp)| PRIMARY ACTIVITY | DETAILS & NOTES |
 | :--- | :--- | :--- | :--- | :--- |
 | **DAY 1:** ✈️ Prague → Halifax | 16.06.2025 | 🏨 Halifax | Flight ✈️ | --- |
 | **DAY 2:** ✈️ Halifax → Winnipeg | 17.06.2025 | 🏨 Winnipeg | Flight ✈️ / City 🏙️ | Maritime Museum of the Atlantic, Sightseeing |
