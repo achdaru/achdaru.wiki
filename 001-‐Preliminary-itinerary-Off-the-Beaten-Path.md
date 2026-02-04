@@ -350,6 +350,8 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 🏠 **Accommodation:** Cabin / e.g. [[Rocky Mountain Cabins and Home](https://www.booking.com/Share-WJizSM)]
 
 ---
++ 1 day in Golden
+---
 
 # DAY 13: GOLDEN → FIELD → RADIUM 🌟
 
