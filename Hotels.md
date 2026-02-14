@@ -12,7 +12,7 @@
 
 5.7. - 7.7.   Waterton - [Townsite Campground](https://parks.canada.ca/pn-np/ab/waterton/activ/camping/townsite-camping)
 
-7.7. - 9.7.   Calgary  - TBD
+7.7. - 9.7.   Calgary  -  [Applause Hotel Calgary Airport by CLIQUE](https://www.booking.com/Share-Jtih9X)
 
 
 
