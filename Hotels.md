@@ -6,7 +6,7 @@
 
 22.6. - 28.6. Jasper -  [Whistlers camp](https://parks.canada.ca/pn-np/ab/jasper/visit/depliants-brochures/whistlers-cg)
 
-28.6. - 2.7.  Golden - [Glacier Mountaineer Lodge](https://www.booking.com/Share-hCPc03i)
+28.6. - 2.7.  Golden - [Carriage House - 2 suites- HIKE & REST - EV plug](https://www.booking.com/Share-Yd0sXK)
 
 2.7. - 5.7.   Radium - [Gateway Motel](https://www.booking.com/Share-a7yLFZ)
 
