@@ -14,10 +14,10 @@
 | **DAY 10:** 🥾 JASPER - EASY HIKE | 25.06.2025 | ⛺ Jasper (camp reservation)  | Hiking 🥾 | Valley of the Five Lakes |
 | **DAY 11:** 🥾 BACKPACKING TRIP | 26.06.2025 | ⛺ Backcountry (TBD)  (camp reservation)| Backpacking   🎒 | Backpacking Trip (Day 1) |
 | **DAY 12:** 🥾 BACKPACKING TRIP | 27.06.2025 | ⛺ Jasper (camp reservation) | Backpacking 🎒 | Backpacking Trip (Day 2) |
-| **DAY 13:** 🚗 JASPER → GOLDEN | 28.06.2025 | 🏨/⛺ Golden | Car 🚗 | Athabasca & Sunwapta Falls, Columbia Icefield, Peyto Lake, Bow Lake |
-| **DAY 14:** 🥾 GOLDEN - YOHO NP | 29.06.2025 | 🏨/⛺ Golden | Hiking 🥾 | Burgess Shale (Mount Burgess) OR Wapta Falls |
-| **DAY 15:** 🥾 GOLDEN - YOHO NP | 30.06.2025 | 🏨/⛺ Golden | Hiking 🥾 | Emerald Lake, Takakkaw Falls |
-| **DAY 16:** 🥾 GOLDEN - EXTRA DAY | 01.07.2025 | 🏨/⛺ Golden | Hiking/Rest 🥾 | **Added Day:** Local exploration, Glacier NP or Rest |
+| **DAY 13:** 🚗 JASPER → GOLDEN | 28.06.2025 | 🏨 Golden | Car 🚗 | Athabasca & Sunwapta Falls, Columbia Icefield, Peyto Lake, Bow Lake |
+| **DAY 14:** 🥾 GOLDEN - YOHO NP | 29.06.2025 | 🏨 Golden | Hiking 🥾 | Burgess Shale (Mount Burgess) OR Wapta Falls |
+| **DAY 15:** 🥾 GOLDEN - YOHO NP | 30.06.2025 | 🏨 Golden | Hiking 🥾 | Emerald Lake, Takakkaw Falls |
+| **DAY 16:** 🥾 GOLDEN - EXTRA DAY | 01.07.2025 | 🏨 Golden | Hiking/Rest 🥾 | **Added Day:** Local exploration, Glacier NP or Rest |
 | **DAY 17:** 🚗 GOLDEN → Invermere| 02.07.2025 | 🏨 Invermere | Car 🚗 | Natural Bridge, Field, Radium Hot Springs |
 | **DAY 18:** 🥾 Invermere - KOOTENAY NP | 03.07.2025 | 🏨 Invermere | Hiking 🥾 | Stanley Glacier Trail, Marble Canyon, Paint Pots |
 | **DAY 19:** 🥾 Invermere - KOOTENAY | 04.07.2025 | 🏨 Invermere | Hiking 🥾 | Juniper Trail |
