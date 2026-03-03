@@ -18,10 +18,10 @@
 | **DAY 14:** 🥾 GOLDEN - YOHO NP | 29.06.2025 | 🏨/⛺ Golden | Hiking 🥾 | Burgess Shale (Mount Burgess) OR Wapta Falls |
 | **DAY 15:** 🥾 GOLDEN - YOHO NP | 30.06.2025 | 🏨/⛺ Golden | Hiking 🥾 | Emerald Lake, Takakkaw Falls |
 | **DAY 16:** 🥾 GOLDEN - EXTRA DAY | 01.07.2025 | 🏨/⛺ Golden | Hiking/Rest 🥾 | **Added Day:** Local exploration, Glacier NP or Rest |
-| **DAY 17:** 🚗 GOLDEN → RADIUM | 02.07.2025 | 🏨 Radium Hot Springs | Car 🚗 | Natural Bridge, Field, Radium Hot Springs |
-| **DAY 18:** 🥾 RADIUM - KOOTENAY NP | 03.07.2025 | 🏨 Radium Hot Springs | Hiking 🥾 | Stanley Glacier Trail, Marble Canyon, Paint Pots |
-| **DAY 19:** 🥾 RADIUM - KOOTENAY | 04.07.2025 | 🏨 Radium Hot Springs | Hiking 🥾 | Juniper Trail |
-| **DAY 20:** 🚗 RADIUM → WATERTON | 05.07.2025 | ⛺ Waterton  (camp reservation) | Car 🚗 | Cranbrook, Frank Slide Interpretive Centre |
+| **DAY 17:** 🚗 GOLDEN → Invermere| 02.07.2025 | 🏨 Invermere | Car 🚗 | Natural Bridge, Field, Radium Hot Springs |
+| **DAY 18:** 🥾 Invermere - KOOTENAY NP | 03.07.2025 | 🏨 Invermere | Hiking 🥾 | Stanley Glacier Trail, Marble Canyon, Paint Pots |
+| **DAY 19:** 🥾 Invermere - KOOTENAY | 04.07.2025 | 🏨 Invermere | Hiking 🥾 | Juniper Trail |
+| **DAY 20:** 🚗 Invermere → WATERTON | 05.07.2025 | ⛺ Waterton  (camp reservation) | Car 🚗 | Cranbrook, Frank Slide Interpretive Centre |
 | **DAY 21:** 🥾 WATERTON LAKES NP | 06.07.2025 | ⛺ Waterton (camp reservation) | Hiking 🥾 | Crypt Lake OR Bertha Lake, Red Rock Canyon |
 | **DAY 22:** 🚗 WATERTON → CALGARY | 07.07.2025 | 🏨 Calgary | Car 🚗 | Head-Smashed-In Buffalo Jump, Fort Macleod |
 | **DAY 23:** 🚗 CALGARY - DRUMHELLER | 08.07.2025 | 🏨 Calgary | Sightseeing | Dinosaur Trail Scenic Drive, Royal Tyrrell Museum |
