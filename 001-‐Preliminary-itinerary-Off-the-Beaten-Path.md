@@ -353,7 +353,7 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 + 1 day in Golden
 ---
 
-# DAY 13: GOLDEN → FIELD → RADIUM 🌟
+# DAY 13: GOLDEN → FIELD → Invermere🌟
 
 🚗 130 km total (2.5h with Yoho stops)
 
@@ -382,11 +382,11 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/94b8c206-b0a2-492b-9091-48e73d18ccf4" />
 
-🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)]
+🏠 **Accommodation:** Invermere
 
 ---
 
-# DAY 14: RADIUM - KOOTENAY NP DAY 1 🌟
+# DAY 14: Invermere - KOOTENAY NP DAY 1 🌟
 
 🥾 UNDERRATED PARK - few tourists
 
@@ -420,15 +420,11 @@ Beware of Emerald Lake: Even if you try to avoid exposed places, Emerald Lake is
 
 ## Evening
 
-- Return to Radium
-  - Free evening, relaxation
-  - Maybe a second visit to the hot springs? 😊
-
-🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)]
+🏠 **Accommodation:** Invermere
 
 ---
 
-# DAY 15: RADIUM - KOOTENAY & LAZY DAY 🌟
+# DAY 15: Invermere - KOOTENAY & LAZY DAY 🌟
 
 🥾 Easy hiking + relax
 
@@ -460,21 +456,21 @@ Sleep in!
 
 ### Option B: Explore Panorama Resort area
 
-- 18 km from Radium
+- 18 km from Invermere
 - Scenic drive
 - Short hikes
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/f986006b-3c4e-47ed-8b97-269535dddbd8" />
 
-🏠 **Accommodation:** e.g. [[Gateway Motel](https://www.booking.com/Share-BcziXE)]
+🏠 **Accommodation:** Invermere
 
 ---
 
-# DAY 16: RADIUM → WATERTON 🌟
+# DAY 16: Invermere → WATERTON 🌟
 
 🚗 280 km (3.5 hours)
 
-Route: Radium → Cranbrook → Fort Macleod → Waterton
+Route: Invermere → Cranbrook → Fort Macleod → Waterton
 
 - Beautiful scenic drive
 - Landscape transformation
@@ -633,6 +629,8 @@ Dramatic change of scenery
 
 ---
 
-# DAY 20-21: CALGARY
+# DAY 20: CALGARY
+
+Calgary Stampede 
 
 🏠 **Accommodation:** Hotel in Calgary
